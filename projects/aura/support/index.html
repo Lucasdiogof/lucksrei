@@ -6,8 +6,8 @@
 <meta name="theme-color" content="#040405">
 <script src="/assets/js/theme-boot.js"></script>
 <script src="/assets/js/i18n-boot.js"></script>
-<title>Support — Aprovaura | Lucksrei</title>
-<meta name="description" content="Aprovaura support: password recovery by code, essay grading, questions, account deletion and contact.">
+<title>Support — AprovaAura | Lucksrei</title>
+<meta name="description" content="AprovaAura support: password recovery, subscription, essay grading, questions, account deletion and contact.">
 <link rel="canonical" href="https://lucksrei.com/projects/aura/support/">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
@@ -15,15 +15,27 @@
 <link rel="stylesheet" href="/assets/css/style.css">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Lucksrei">
-<meta property="og:title" content="Support — Aprovaura">
-<meta property="og:description" content="Aprovaura support: password recovery by code, essay grading, questions, account deletion and contact.">
+<meta property="og:title" content="Support — AprovaAura">
+<meta property="og:description" content="AprovaAura support: password recovery, subscription, essay grading, questions, account deletion and contact.">
 <meta property="og:url" content="https://lucksrei.com/projects/aura/support/">
 <meta name="twitter:card" content="summary">
+<!-- Titles/descriptions PT and ES (the site i18n.js only swaps data-i18n keys; legal blocks switch by html[lang]):
+ PT: Suporte — Aprovaura | Suporte do Aprovaura: recuperação de senha, assinatura, correção de redações, questões, exclusão de conta e contato.
+ ES: Soporte — Aprovaura | Soporte de Aprovaura: recuperación de contraseña, suscripción, corrección de redacciones, preguntas, eliminación de cuenta y contacto. -->
 <style>
 html[lang="pt-BR"] [data-legal]:not([data-legal="pt-BR"]),
 html[lang="en"] [data-legal]:not([data-legal="en"]),
 html[lang="es"] [data-legal]:not([data-legal="es"]){ display:none; }
 .legal-draft{ font-size:13px; color:var(--text-dim); border:1px solid var(--border); border-radius:var(--radius-sm); background:var(--panel); padding:10px 14px; margin-bottom:24px; }
+.plans{ display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; margin:16px 0 8px; }
+.plan{ border:1px solid var(--border); border-radius:var(--radius-sm); background:var(--panel); padding:18px; }
+.plan strong{ display:block; font-size:1.5rem; margin:4px 0; }
+.plan small{ color:var(--text-dim); }
+.ilus{ border:1px dashed var(--border); border-radius:var(--radius-sm); padding:14px 16px; margin:16px 0; background:var(--panel); }
+.ilus table{ width:100%; border-collapse:collapse; margin-top:8px; }
+.ilus td,.ilus th{ text-align:left; padding:6px 4px; border-bottom:1px solid var(--border); }
+.pend{ font-weight:600; }
+@media (max-width:560px){ .ilus td,.ilus th{ font-size:14px; } }
 </style>
 </head>
 <body>
@@ -68,87 +80,99 @@ html[lang="es"] [data-legal]:not([data-legal="es"]){ display:none; }
 <div data-legal="en" lang="en">
   <section class="page-hero lk-grid">
     <div class="container">
-      <div class="breadcrumb"><a href="/">Lucksrei</a> / Aprovaura / Support</div>
-      <span class="eyebrow">Legal</span>
-      <h1>Support — Aprovaura</h1>
-      <p class="lead">Help using Aprovaura and how to reach us.</p>
+      <div class="breadcrumb"><a href="/">Lucksrei</a> / <a href="/projects/aura/">AprovaAura</a> / Support</div>
+      <span class="eyebrow">AprovaAura</span>
+      <h1>Support — AprovaAura</h1>
+      <p class="lead">Help using AprovaAura and how to reach us.</p>
     </div>
   </section>
   <section>
     <div class="container legal-body" style="max-width:760px">
-      <p class="legal-draft">Updated October 22, 2026. It describes how the app works today and is not legal advice.</p>
+      <p class="legal-draft">Updated December 1, 2026.</p>
 
 <h2>Contact us</h2>
-<p>Write to <a href="mailto:marketing@lucksrei.com?subject=Aprovaura%20support">marketing@lucksrei.com</a>. Tell us what happened, your device and system (Android, iOS or web) and the app version, if you know it. <strong>Never send your password.</strong></p>
+<p>Official support channel: marketing@lucksrei.com. Tell us what happened, your device and system (Android, iOS or web) and the app version, if you know it. <strong>Never send your password.</strong></p>
 <h2>I forgot my password</h2>
-<p>On the sign-in screen, use password recovery: we send a 6-digit code to the account e-mail, you type it in the app and set the new password. If the code does not arrive, check your spam folder and that the account e-mail is right.</p>
+<p>On the sign-in screen, use password recovery: we send a code to the account e-mail, you type it in the app and set the new password. If the code does not arrive, check your spam folder and that the account e-mail is right.</p>
+<h2>Subscription, trial and billing</h2>
+<p>See <a href="/projects/aura/subscriptions/">Subscriptions</a>: how to subscribe, cancel, the 7-day withdrawal and restoring purchases.</p>
 <h2>Essay grading</h2>
-<p>Essay grading is generated automatically by artificial intelligence and may contain mistakes: it is a study aid and does not replace the official evaluation of any exam. Do not write personal data in the essay text. Essays saved only as drafts are not sent for grading.</p>
+<p>Grading is generated automatically by artificial intelligence and may contain mistakes: it is a study aid and does not replace the official evaluation of any exam. Do not write personal data in the text. Essays saved only as drafts are not sent.</p>
 <h2>Question with a mistake</h2>
-<p>If you find a problem in a question, use the report option inside the app. If you prefer, write to us with the subject and the question statement.</p>
-<h2>Language</h2>
-<p>Aprovaura is available in Portuguese, English and Spanish. Change the language in the profile settings.</p>
+<p>Use the report option inside the app or write to support with the subject and the question statement.</p>
+<h2>Language and theme</h2>
+<p>Portuguese, English and Spanish; light and dark theme. Change them in the profile settings.</p>
 <h2>Delete my account or my data</h2>
 <p>See <a href="/projects/aura/data-deletion/">how to delete your account and data</a>.</p>
-<div class="hero-ctas" style="margin-top:32px"><a class="btn btn-ghost" href="/projects/aura/privacy/">Privacy policy</a><a class="btn btn-ghost" href="/projects/aura/data-deletion/">Account and data deletion</a></div>
+<h2>I am a teacher</h2>
+<p>See <a href="/projects/aura/partners/">For partner teachers</a>.</p>
+<div class="hero-ctas" style="margin-top:32px"><a class="btn btn-ghost" href="/projects/aura/terms/">Terms of Use</a><a class="btn btn-ghost" href="/projects/aura/privacy/">Privacy policy</a><a class="btn btn-ghost" href="/projects/aura/data-deletion/">Account and data deletion</a><a class="btn btn-ghost" href="/projects/aura/subscriptions/">Subscriptions</a></div>
     </div>
   </section>
 </div>
 <div data-legal="pt-BR" lang="pt-BR">
   <section class="page-hero lk-grid">
     <div class="container">
-      <div class="breadcrumb"><a href="/">Lucksrei</a> / Aprovaura / Suporte</div>
-      <span class="eyebrow">Legal</span>
-      <h1>Suporte — Aprovaura</h1>
-      <p class="lead">Ajuda para usar o Aprovaura e como falar com a gente.</p>
+      <div class="breadcrumb"><a href="/">Lucksrei</a> / <a href="/projects/aura/">AprovaAura</a> / Suporte</div>
+      <span class="eyebrow">AprovaAura</span>
+      <h1>Suporte — AprovaAura</h1>
+      <p class="lead">Ajuda para usar o AprovaAura e como falar com a gente.</p>
     </div>
   </section>
   <section>
     <div class="container legal-body" style="max-width:760px">
-      <p class="legal-draft">Atualizado em 22 de outubro de 2026. Descreve como o app funciona hoje e não substitui orientação jurídica.</p>
+      <p class="legal-draft">Atualizado em 1º de dezembro de 2026.</p>
 
 <h2>Fale com a gente</h2>
-<p>Escreva para <a href="mailto:marketing@lucksrei.com?subject=Aprovaura%20suporte">marketing@lucksrei.com</a>. Conte o que aconteceu, o aparelho e o sistema (Android, iOS ou web) e a versão do app, se souber. <strong>Nunca envie sua senha.</strong></p>
+<p>Canal oficial de suporte: marketing@lucksrei.com. Conte o que aconteceu, o aparelho e o sistema (Android, iOS ou web) e a versão do app, se souber. <strong>Nunca envie sua senha.</strong></p>
 <h2>Esqueci a senha</h2>
-<p>Na tela de entrada, use a recuperação de senha: enviamos um código de 6 dígitos para o e-mail da conta, você o digita no app e define a nova senha. Se o código não chegar, olhe a caixa de spam e confira se o e-mail da conta está certo.</p>
+<p>Na tela de entrada, use a recuperação de senha: enviamos um código para o e-mail da conta, você o digita no app e define a nova senha. Se o código não chegar, olhe a caixa de spam e confira se o e-mail da conta está certo.</p>
+<h2>Assinatura, teste e cobrança</h2>
+<p>Veja <a href="/projects/aura/subscriptions/">Assinaturas</a>: como assinar, cancelar, arrependimento em 7 dias e restaurar compras.</p>
 <h2>Correção de redações</h2>
-<p>A correção das redações é gerada automaticamente por inteligência artificial e pode conter erros: serve de apoio ao estudo e não substitui a avaliação oficial de nenhuma prova. Não escreva dados pessoais no texto da redação. Redações salvas só como rascunho não são enviadas para correção.</p>
+<p>A correção é gerada automaticamente por inteligência artificial e pode conter erros: é um apoio ao estudo e não substitui a avaliação oficial de nenhuma prova. Não escreva dados pessoais no texto. Redações salvas só como rascunho não são enviadas.</p>
 <h2>Questão com erro</h2>
-<p>Se encontrar um problema numa questão, use a opção de reportar dentro do app. Se preferir, escreva para nós com a matéria e o enunciado.</p>
-<h2>Idioma</h2>
-<p>O Aprovaura está em português, inglês e espanhol. Troque o idioma nas configurações do perfil.</p>
+<p>Use a opção de reportar dentro do app ou escreva ao suporte com a matéria e o enunciado.</p>
+<h2>Idioma e tema</h2>
+<p>Português, inglês e espanhol; tema claro e escuro. Mude nas configurações do perfil.</p>
 <h2>Excluir minha conta ou meus dados</h2>
 <p>Veja <a href="/projects/aura/data-deletion/">como excluir sua conta e seus dados</a>.</p>
-<div class="hero-ctas" style="margin-top:32px"><a class="btn btn-ghost" href="/projects/aura/privacy/">Política de privacidade</a><a class="btn btn-ghost" href="/projects/aura/data-deletion/">Exclusão de conta e dados</a></div>
+<h2>Sou professor</h2>
+<p>Veja <a href="/projects/aura/partners/">Para professores parceiros</a>.</p>
+<div class="hero-ctas" style="margin-top:32px"><a class="btn btn-ghost" href="/projects/aura/terms/">Termos de uso</a><a class="btn btn-ghost" href="/projects/aura/privacy/">Política de privacidade</a><a class="btn btn-ghost" href="/projects/aura/data-deletion/">Exclusão de conta e dados</a><a class="btn btn-ghost" href="/projects/aura/subscriptions/">Assinaturas</a></div>
     </div>
   </section>
 </div>
 <div data-legal="es" lang="es">
   <section class="page-hero lk-grid">
     <div class="container">
-      <div class="breadcrumb"><a href="/">Lucksrei</a> / Aprovaura / Soporte</div>
-      <span class="eyebrow">Legal</span>
-      <h1>Soporte — Aprovaura</h1>
-      <p class="lead">Ayuda para usar Aprovaura y cómo contactarnos.</p>
+      <div class="breadcrumb"><a href="/">Lucksrei</a> / <a href="/projects/aura/">AprovaAura</a> / Soporte</div>
+      <span class="eyebrow">AprovaAura</span>
+      <h1>Soporte — AprovaAura</h1>
+      <p class="lead">Ayuda para usar AprovaAura y cómo contactarnos.</p>
     </div>
   </section>
   <section>
     <div class="container legal-body" style="max-width:760px">
-      <p class="legal-draft">Actualizado el 22 de octubre de 2026. Describe cómo funciona la app hoy y no sustituye el asesoramiento jurídico.</p>
+      <p class="legal-draft">Actualizado el 1 de diciembre de 2026.</p>
 
 <h2>Contáctanos</h2>
-<p>Escribe a <a href="mailto:marketing@lucksrei.com?subject=Aprovaura%20soporte">marketing@lucksrei.com</a>. Cuéntanos qué pasó, tu dispositivo y sistema (Android, iOS o web) y la versión de la app, si la sabes. <strong>Nunca envíes tu contraseña.</strong></p>
+<p>Canal oficial de soporte: marketing@lucksrei.com. Cuéntanos qué pasó, tu dispositivo y sistema (Android, iOS o web) y la versión de la app, si la sabes. <strong>Nunca envíes tu contraseña.</strong></p>
 <h2>Olvidé mi contraseña</h2>
-<p>En la pantalla de acceso, usa la recuperación de contraseña: enviamos un código de 6 dígitos al correo de la cuenta, lo escribes en la app y defines la nueva contraseña. Si el código no llega, revisa la carpeta de spam y que el correo de la cuenta sea correcto.</p>
+<p>En la pantalla de acceso, usa la recuperación de contraseña: enviamos un código al correo de la cuenta, lo escribes en la app y defines la nueva contraseña. Si el código no llega, revisa el spam y que el correo de la cuenta sea correcto.</p>
+<h2>Suscripción, prueba y cobro</h2>
+<p>Consulta <a href="/projects/aura/subscriptions/">Suscripciones</a>: cómo suscribirte, cancelar, el arrepentimiento en 7 días y restaurar compras.</p>
 <h2>Corrección de redacciones</h2>
-<p>La corrección de las redacciones se genera automáticamente con inteligencia artificial y puede contener errores: sirve de apoyo al estudio y no sustituye la evaluación oficial de ningún examen. No escribas datos personales en el texto de la redacción. Las redacciones guardadas solo como borrador no se envían a corrección.</p>
+<p>La corrección se genera automáticamente con inteligencia artificial y puede contener errores: es un apoyo al estudio y no sustituye la evaluación oficial de ningún examen. No escribas datos personales en el texto. Las redacciones guardadas solo como borrador no se envían.</p>
 <h2>Pregunta con un error</h2>
-<p>Si encuentras un problema en una pregunta, usa la opción de reportar dentro de la app. Si prefieres, escríbenos con la materia y el enunciado.</p>
-<h2>Idioma</h2>
-<p>Aprovaura está en portugués, inglés y español. Cambia el idioma en los ajustes del perfil.</p>
+<p>Usa la opción de reportar dentro de la app o escribe a soporte con la materia y el enunciado.</p>
+<h2>Idioma y tema</h2>
+<p>Portugués, inglés y español; tema claro y oscuro. Cámbialos en los ajustes del perfil.</p>
 <h2>Eliminar mi cuenta o mis datos</h2>
 <p>Consulta <a href="/projects/aura/data-deletion/">cómo eliminar tu cuenta y tus datos</a>.</p>
-<div class="hero-ctas" style="margin-top:32px"><a class="btn btn-ghost" href="/projects/aura/privacy/">Política de privacidad</a><a class="btn btn-ghost" href="/projects/aura/data-deletion/">Eliminación de cuenta y datos</a></div>
+<h2>Soy profesor</h2>
+<p>Consulta <a href="/projects/aura/partners/">Para profesores socios</a>.</p>
+<div class="hero-ctas" style="margin-top:32px"><a class="btn btn-ghost" href="/projects/aura/terms/">Términos de uso</a><a class="btn btn-ghost" href="/projects/aura/privacy/">Política de privacidad</a><a class="btn btn-ghost" href="/projects/aura/data-deletion/">Eliminación de cuenta y datos</a><a class="btn btn-ghost" href="/projects/aura/subscriptions/">Suscripciones</a></div>
     </div>
   </section>
 </div>
@@ -167,7 +191,7 @@ html[lang="es"] [data-legal]:not([data-legal="es"]){ display:none; }
         <p class="footer-title" data-i18n="nav.projects">Projects</p>
         <ul>
           <li><a href="/projects/fan-hub/">Goiás App</a></li>
-          <li><a href="/projects/aura/">Aprovaura</a></li>
+          <li><a href="/projects/aura/">AprovaAura</a></li>
           <li><a href="/projects/la-pelve/">La Pelve</a></li>
           <li><a href="/projects/match-queue/">Match Queue</a></li>
           <li><a href="/projects/orbijob/">OrbiJob</a></li>
