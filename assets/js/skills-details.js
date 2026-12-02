@@ -348,11 +348,6 @@
       "pt-BR": ["Monitoramento de erros e performance.","Plataforma de monitoramento que captura erros, stack traces e dados de performance de apps e backends, com alertas e acompanhamento por versão.","Monitoramento na Toro Investimentos e integração Sentry Flutter no Goiás App."],
       es: ["Monitoreo de errores y rendimiento.","Plataforma de monitoreo que captura errores, stack traces y datos de rendimiento de apps y backends, con alertas y seguimiento por versión.","Monitoreo en Toro Investimentos e integración Sentry Flutter en Goiás App."]
     },
-    gemini: {
-      en: ["Google's generative AI models via API.", "The Gemini API gives access to Google's multimodal models for text generation, analysis and structured output.", "Essay grading in AprovAura: the text is sent from a backend function and comes back as an estimated score with feedback per ENEM competency."],
-      "pt-BR": ["Modelos de IA generativa do Google via API.", "A API do Gemini dá acesso aos modelos multimodais do Google para geração de texto, análise e saída estruturada.", "Correção de redação no AprovAura: o texto sai de uma função no backend e volta como nota estimada com devolutiva por competência do ENEM."],
-      es: ["Modelos de IA generativa de Google vía API.", "La API de Gemini da acceso a los modelos multimodales de Google para generación de texto, análisis y salida estructurada.", "Corrección de redacción en AprovAura: el texto sale de una función del backend y vuelve como nota estimada con devolución por competencia del ENEM."]
-    },
     "app-store-connect": {
       en: ["Publishing and testing on the App Store.","Apple's portal for app records, builds, TestFlight beta testing, review submissions and App Store releases.","Store releases of Cooper Pay products, Match Queue, La Pelve and AprovAura, excluding apps not yet published."],
       "pt-BR": ["Publicação e testes na App Store.","Portal da Apple para cadastro de apps, builds, testes beta no TestFlight, envio para revisão e publicação na App Store.","Publicações de Cooper Pay, Match Queue, La Pelve e AprovAura, sem contar apps ainda não lançados."],

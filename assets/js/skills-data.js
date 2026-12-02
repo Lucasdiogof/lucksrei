@@ -102,7 +102,6 @@
 { id: "facebook-login", name: "Facebook Login", exp: ["iza"], projects: ["iza"], related: ["firebase-auth", "flutter"] },
 { id: "sentry", name: "Sentry", exp: ["toro"], projects: ["toro", "fan-hub"], related: ["crashlytics"] },
 { id: "firebase-rtdb", name: "Firebase Realtime", text: true, exp: ["freelance"], projects: ["vai"], related: ["firebase", "firestore"] },
-{ id: "gemini", name: "Gemini API", exp: [], projects: ["aprovaura"], related: ["supabase", "rest-api"] },
 { id: "ml-kit", name: "Google ML Kit", exp: [], projects: ["orbijob", "bebometro"], related: ["flutter", "offline-first"] },
 { id: "deep-links", name: "Deep Links", wide: true, exp: [], projects: ["match-queue", "beard", "tabela-fone"], related: ["flutter", "web-pwa"] },
 { id: "i18n", name: "i18n", label: { en: "Localization (i18n)", "pt-BR": "Idiomas (i18n)", es: "Idiomas (i18n)" }, exp: [], projects: ["aprovaura", "orbijob", "bebometro", "beard", "busaogyn"], related: ["flutter", "dart"] },
@@ -141,7 +140,7 @@
     { id: "backend", name: { en: "Backend and cloud", "pt-BR": "Backend e nuvem", es: "Backend y nube" }, skills: "rest-api supabase firebase firebase-auth firebase-messaging remote-config graphql rls jwt onesignal cloudflare-workers".split(" ") },
     { id: "delivery", name: { en: "Delivery and process", "pt-BR": "Entrega e processo", es: "Entrega y proceso" }, skills: "google-play-console app-store-connect github-actions codemagic fastlane git github gitlab azure-devops scrum".split(" ") },
     { id: "databases", name: { en: "Databases", "pt-BR": "Bancos de dados", es: "Bases de datos" }, skills: "sqlite firestore postgresql sql hive sembast firebase-rtdb".split(" ") },
-    { id: "integrations", name: { en: "Integrations", "pt-BR": "Integrações", es: "Integraciones" }, skills: "in-app-purchases i18n google-maps gps biometrics barcode-scanning ml-kit gemini pdf whatsapp-api resend facebook-login zendesk mapbox maplibre".split(" ") },
+    { id: "integrations", name: { en: "Integrations", "pt-BR": "Integrações", es: "Integraciones" }, skills: "in-app-purchases i18n google-maps gps biometrics barcode-scanning ml-kit pdf whatsapp-api resend facebook-login zendesk mapbox maplibre".split(" ") },
     { id: "web", name: { en: "Web", "pt-BR": "Web", es: "Web" }, skills: "typescript react nextjs tailwind javascript".split(" ") }
   ];
 

@@ -58,7 +58,7 @@
         downloads: null, rating: null, reviewCount: null, technologies: ['Flutter', 'Supabase Realtime', 'RLS', 'Firebase'], caseUrl: '/projects/match-queue/' },
       { id: 'aprovaura', name: 'AprovAura', subtitle: { en: 'Study for entrance exams and tests', 'pt-BR': 'Estudo para vestibulares e provas', es: 'Estudio para exámenes de ingreso y pruebas' }, group: 'own', sector: 'education',
         logo: '/assets/img/apps/aprovaura.webp', platforms: ['android', 'ios', 'web'], androidUrl: 'https://play.google.com/store/apps/details?id=com.lucasdiogof.aprovaura', iosUrl: 'https://apps.apple.com/br/app/aprovaura/id6817047910', webUrl: 'https://aprovaura.lucksrei.com',
-        downloads: null, rating: null, reviewCount: null, technologies: ['Flutter', 'Supabase', 'Gemini', 'Edge Functions', 'Offline cache'], caseUrl: '/projects/aura/' },
+        downloads: null, rating: null, reviewCount: null, technologies: ['Flutter', 'Supabase', 'Groq', 'Cloudflare Workers AI', 'Edge Functions', 'Offline cache'], caseUrl: '/projects/aura/' },
       { id: 'la-pelve', name: 'La Pelve', subtitle: { en: 'Clinical management for pelvic physiotherapy', 'pt-BR': 'Gestão clínica para fisioterapia pélvica', es: 'Gestión clínica para fisioterapia pélvica' }, group: 'own', sector: 'health',
         logo: '/assets/img/apps/la-pelve.webp', platforms: ['android', 'ios', 'web'], androidUrl: 'https://play.google.com/store/apps/details?id=com.lucasdiogof.lapelve', iosUrl: 'https://apps.apple.com/br/app/la-pelve/id6811234099', webUrl: 'https://lapelve.lucksrei.com',
         downloads: null, rating: null, reviewCount: null, technologies: ['Flutter', 'Supabase', 'Offline-first', 'Encrypted SQLite', 'WhatsApp API'], caseUrl: '/projects/la-pelve/' },

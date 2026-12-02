@@ -11,7 +11,7 @@ var D = require(path.join(root, "assets/js/skills-data.js"));
 var T = require(path.join(root, "assets/js/skills-details.js"));
 var LOCALES = ["en", "pt-BR", "es"];
 
-var EXPECTED = ["flutter","dart","android","ios","clean-architecture","bloc","tdd","automated-testing","playwright","dependency-injection","get-it","go-router","freezed","getx","solid","rest-api","graphql","supabase","offline-first","sqlite","postgresql","firebase","firebase-auth","fastlane","codemagic","github-actions","app-store-connect","google-play-console","in-app-purchases","git","github","rls","modular-packages","cloudflare-workers","crashlytics","remote-config","firebase-messaging","onesignal","resend","firestore","whatsapp-api","zendesk","facebook-login","sentry","firebase-rtdb","gemini","ml-kit","deep-links","i18n","gps","google-maps","mapbox","maplibre","web-pwa","pdf","flavors","webview","barcode-scanning","biometrics","hive","sembast","micro-frontends","jwt","scrum","azure-devops","gitlab","sql","provider","typescript","javascript","react","nextjs","tailwind"];
+var EXPECTED = ["flutter","dart","android","ios","clean-architecture","bloc","tdd","automated-testing","playwright","dependency-injection","get-it","go-router","freezed","getx","solid","rest-api","graphql","supabase","offline-first","sqlite","postgresql","firebase","firebase-auth","fastlane","codemagic","github-actions","app-store-connect","google-play-console","in-app-purchases","git","github","rls","modular-packages","cloudflare-workers","crashlytics","remote-config","firebase-messaging","onesignal","resend","firestore","whatsapp-api","zendesk","facebook-login","sentry","firebase-rtdb","ml-kit","deep-links","i18n","gps","google-maps","mapbox","maplibre","web-pwa","pdf","flavors","webview","barcode-scanning","biometrics","hive","sembast","micro-frontends","jwt","scrum","azure-devops","gitlab","sql","provider","typescript","javascript","react","nextjs","tailwind"];
 check(JSON.stringify(D.ORDER.map(function (s) { return s.id; })) === JSON.stringify(EXPECTED), "ordem da grade diferente da esperada (por importância)");
 
 // Conceitos e produtos sem logotipo distinto confiável devem usar a apresentação sem imagem.
@@ -127,7 +127,7 @@ check(order.every(function (v, i) { return v > 0 && (i === 0 || v > order[i - 1]
 
 
 // Inventário revisado a partir de /apps/: todas as novas competências devem apontar para projetos reais.
-check(D.ORDER.length === 73, "total de skills esperado: 73");
+check(D.ORDER.length === 72, "total de skills esperado: 72");
 // Agrupamento por stack: cada skill em exatamente um grupo, com nome nos 3 idiomas.
 (function () {
   var seen = {};

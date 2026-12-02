@@ -24,7 +24,8 @@ const publicTag = {
   "Firebase": ["firebase"],
   "Cloudflare Workers": ["cloudflare-workers"],
   "TypeScript": ["typescript"],
-  "Gemini": ["gemini"],
+  "Groq": [],
+  "Cloudflare Workers AI": [],
   "Edge Functions": ["supabase"],
   "Offline cache": [], // caching does not by itself prove Offline-first
   "Offline-first": ["offline-first"],
@@ -125,7 +126,7 @@ check(known.flutter.projects.includes("cooper-pay"), "Cooper Pay Flutter experie
 check(known["firebase-auth"].projects.every(x => ["vai", "gpol"].includes(x)),
   "Do not infer Firebase Authentication from Firebase Messaging");
 const summaries = D.ORDER.length;
-check(summaries === 73, "All 73 skills must remain in inventory");
+check(summaries === 72, "All 72 skills must remain in inventory");
 if (errors.length) {
   console.error("FAIL:\n - " + errors.join("\n - "));
   process.exit(1);
