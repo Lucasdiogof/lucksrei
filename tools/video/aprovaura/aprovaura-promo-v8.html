@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Aprovaura — promo film v2</title>
+<title>AprovAura — promo film v2</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:720px;height:720px;overflow:hidden;background:#0B0F1A}
@@ -338,7 +338,7 @@ function qLayer(subj,prompt,opts){
   const os=opts.map((o,j)=>el(`<div class="opt" style="top:${212+j*64}px"><div class="ob">${'ABCD'[j]}</div><div class="ot">${o}</div><div class="ov ovG"></div><div class="ov ovG2"></div><div class="ov ovR"></div><div class="obb obG">${ic('check','#fff',17,3)}</div><div class="obb obR">${ic('x','#fff',15,3)}</div></div>`,lay));
   return {lay,chips,words:[...pr.querySelectorAll('.pw')],opts:os.map(o=>({e:o,g:o.querySelector('.ovG'),g2:o.querySelector('.ovG2'),r:o.querySelector('.ovR'),bg:o.querySelector('.obG'),br:o.querySelector('.obR')}))};
 }
-// Real questions and answers from the Aprovaura bank (supabase/i18n_questions_*.sql + fix_gabarito_distribuicao.sql)
+// Real questions and answers from the AprovAura bank (supabase/i18n_questions_*.sql + fix_gabarito_distribuicao.sql)
 const q1=qLayer('math',TX('q1.prompt'),['9','12','3','6']);           // correct: D
 const q2=qLayer('bio',TX('q2.prompt'),[TX('q2.o1'),TX('q2.o2'),TX('q2.o3'),TX('q2.o4')]); // correct: A
 const fb1=el(`<div style="position:absolute;left:28px;top:476px;width:568px;height:52px;border-radius:15px;background:rgba(34,197,94,.11);display:flex;align-items:center;gap:12px;padding:0 16px;opacity:0"><span style="width:26px;height:26px;border-radius:50%;background:#22C55E;display:flex;align-items:center;justify-content:center">${ic('check','#fff',15,3)}</span><b style="color:#4ADE80;font-size:18px">${TX('fb.ok')}</b><span style="color:#A5B4C8;font-size:16px">3! = 3 × 2 × 1 = 6</span></div>`,qin);
