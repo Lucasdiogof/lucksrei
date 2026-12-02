@@ -39,7 +39,7 @@
     "match-queue": { name: "Match Queue", href: "/projects/match-queue/", caseStudy: true },
     "fan-hub": { name: "Goiás App", href: "/projects/fan-hub/", caseStudy: true },
     "la-pelve": { name: "La Pelve", href: "/projects/la-pelve/", caseStudy: true },
-    "aprovaura": { name: "Aprovaura", href: "/projects/aura/", caseStudy: true },
+    "aprovaura": { name: "AprovAura", href: "/projects/aura/", caseStudy: true },
     "tabela-fone": { name: "Tabela Fone", href: "/apps/#professional" },
     "vai": { name: "Vai", href: "/apps/#professional" },
     "gpol": { name: "GPOL", href: "/apps/#professional" },

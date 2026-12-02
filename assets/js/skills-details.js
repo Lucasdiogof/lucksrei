@@ -14,9 +14,9 @@
 
   return {
     "go-router": {
-      en: ["Declarative routing for Flutter.","Defines nested routes, URL parameters, redirections and deep-link navigation using Flutter Router APIs.","Declarative navigation in Tabela Fone, Match Queue, Goiás App, La Pelve and Aprovaura."],
-      "pt-BR": ["Navegação declarativa no Flutter.","Define rotas aninhadas, parâmetros, redirecionamentos e deep links com as APIs Router do Flutter.","Navegação declarativa no Tabela Fone, Match Queue, Goiás App, La Pelve e Aprovaura."],
-      es: ["Navegación declarativa en Flutter.","Define rutas anidadas, parámetros, redirecciones y enlaces profundos con las API Router de Flutter.","Navegación declarativa en Tabela Fone, Match Queue, Goiás App, La Pelve y Aprovaura."]
+      en: ["Declarative routing for Flutter.","Defines nested routes, URL parameters, redirections and deep-link navigation using Flutter Router APIs.","Declarative navigation in Tabela Fone, Match Queue, Goiás App, La Pelve and AprovAura."],
+      "pt-BR": ["Navegação declarativa no Flutter.","Define rotas aninhadas, parâmetros, redirecionamentos e deep links com as APIs Router do Flutter.","Navegação declarativa no Tabela Fone, Match Queue, Goiás App, La Pelve e AprovAura."],
+      es: ["Navegación declarativa en Flutter.","Define rutas anidadas, parámetros, redirecciones y enlaces profundos con las API Router de Flutter.","Navegación declarativa en Tabela Fone, Match Queue, Goiás App, La Pelve y AprovAura."]
     },
     "freezed": {
       en: ["Immutable models and unions in Dart.","Generates copyWith, equality, serialization helpers and sealed union-style data models for Dart applications.","Used for models and state handling in Tabela Fone."],
@@ -199,9 +199,9 @@
       es: ["Hablar con backends por HTTP.","Estilo arquitectónico de servicios web que expone recursos por HTTP, normalmente intercambiando JSON.","Integraciones HTTP y JSON con servicios de backend, incluidas las aplicaciones públicas EMATER-GO Mobi y AGR Fiscal."]
     },
     supabase: {
-      en: ["Open-source backend on top of PostgreSQL.","A backend platform with a Postgres database, authentication, storage and real-time features.","Backend for Match Queue, Goiás App, La Pelve, Aprovaura, OrbiJob, Bebômetro and Tabela Fone."],
-      "pt-BR": ["Backend open source sobre PostgreSQL.","Plataforma de backend com banco Postgres, autenticação, storage e recursos em tempo real.","Backend de Match Queue, Goiás App, La Pelve, Aprovaura, OrbiJob, Bebômetro e Tabela Fone."],
-      es: ["Backend de código abierto sobre PostgreSQL.","Plataforma de backend con base de datos Postgres, autenticación, storage y funciones en tiempo real.","Backend de Match Queue, Goiás App, La Pelve, Aprovaura, OrbiJob, Bebômetro y Tabela Fone."]
+      en: ["Open-source backend on top of PostgreSQL.","A backend platform with a Postgres database, authentication, storage and real-time features.","Backend for Match Queue, Goiás App, La Pelve, AprovAura, OrbiJob, Bebômetro and Tabela Fone."],
+      "pt-BR": ["Backend open source sobre PostgreSQL.","Plataforma de backend com banco Postgres, autenticação, storage e recursos em tempo real.","Backend de Match Queue, Goiás App, La Pelve, AprovAura, OrbiJob, Bebômetro e Tabela Fone."],
+      es: ["Backend de código abierto sobre PostgreSQL.","Plataforma de backend con base de datos Postgres, autenticación, storage y funciones en tiempo real.","Backend de Match Queue, Goiás App, La Pelve, AprovAura, OrbiJob, Bebômetro y Tabela Fone."]
     },
     postgresql: {
       en: ["Relational database.","An open-source relational database known for reliability, SQL compliance and extensibility.","Relational storage underlying seven Supabase-based apps, including Tabela Fone and OrbiJob."],
@@ -299,9 +299,9 @@
       es: ["Correo transaccional por API.", "Servicio de envío de correo con API simple y SMTP, usado en mensajes de cuenta e invitación con dominio de envío verificado.", "Correos de activación de cuenta e invitación enviados por las Edge Functions de Beard System."]
     },
     "web-pwa": {
-      en: ["Flutter apps that also run in the browser.","Flutter Web runs Dart in the browser. Installable PWA support requires extra app-specific configuration.","Web builds for Match Queue, Goiás App, La Pelve, Aprovaura, BusãoGyn, OrbiJob and Bebômetro, at different release stages."],
-      "pt-BR": ["Apps Flutter que também rodam no navegador.","Flutter Web executa Dart no navegador. A instalação como PWA exige configuração específica em cada aplicativo.","Builds Web de Match Queue, Goiás App, La Pelve, Aprovaura, BusãoGyn, OrbiJob e Bebômetro, em diferentes fases de publicação."],
-      es: ["Apps Flutter que también funcionan en el navegador.","Flutter Web ejecuta Dart en el navegador. La instalación como PWA exige configuración específica de cada aplicación.","Builds Web de Match Queue, Goiás App, La Pelve, Aprovaura, BusãoGyn, OrbiJob y Bebômetro, en distintas etapas de publicación."]
+      en: ["Flutter apps that also run in the browser.","Flutter Web runs Dart in the browser. Installable PWA support requires extra app-specific configuration.","Web builds for Match Queue, Goiás App, La Pelve, AprovAura, BusãoGyn, OrbiJob and Bebômetro, at different release stages."],
+      "pt-BR": ["Apps Flutter que também rodam no navegador.","Flutter Web executa Dart no navegador. A instalação como PWA exige configuração específica em cada aplicativo.","Builds Web de Match Queue, Goiás App, La Pelve, AprovAura, BusãoGyn, OrbiJob e Bebômetro, em diferentes fases de publicação."],
+      es: ["Apps Flutter que también funcionan en el navegador.","Flutter Web ejecuta Dart en el navegador. La instalación como PWA exige configuración específica de cada aplicación.","Builds Web de Match Queue, Goiás App, La Pelve, AprovAura, BusãoGyn, OrbiJob y Bebômetro, en distintas etapas de publicación."]
     },
     "deep-links": {
       en: ["Links that open a specific screen of the app.","Android App Links and iOS Universal Links route a URL straight into the right screen, with a web fallback when the app is not installed.","Team invite links in Match Queue and app navigation in Tabela Fone."],
@@ -309,9 +309,9 @@
       es: ["Enlaces que abren una pantalla específica de la app.","Android App Links e iOS Universal Links llevan una URL directo a la pantalla correcta, con la versión web como alternativa cuando la app no está instalada.","Enlaces de invitación de equipos en Match Queue y navegación en Tabela Fone."]
     },
     i18n: {
-      en: ["Apps in more than one language.","Internationalization prepares the code for several languages and localization delivers the translated texts, formats and content.","Localized Flutter interfaces in Aprovaura, BusãoGyn, OrbiJob and Bebômetro."],
-      "pt-BR": ["Apps em mais de um idioma.","Internacionalização prepara o código para vários idiomas e a localização entrega os textos, formatos e conteúdos traduzidos.","Interfaces Flutter localizadas no Aprovaura, BusãoGyn, OrbiJob e Bebômetro."],
-      es: ["Apps en más de un idioma.","La internacionalización prepara el código para varios idiomas y la localización entrega los textos, formatos y contenidos traducidos.","Interfaces Flutter localizadas en Aprovaura, BusãoGyn, OrbiJob y Bebômetro."]
+      en: ["Apps in more than one language.","Internationalization prepares the code for several languages and localization delivers the translated texts, formats and content.","Localized Flutter interfaces in AprovAura, BusãoGyn, OrbiJob and Bebômetro."],
+      "pt-BR": ["Apps em mais de um idioma.","Internacionalização prepara o código para vários idiomas e a localização entrega os textos, formatos e conteúdos traduzidos.","Interfaces Flutter localizadas no AprovAura, BusãoGyn, OrbiJob e Bebômetro."],
+      es: ["Apps en más de un idioma.","La internacionalización prepara el código para varios idiomas y la localización entrega los textos, formatos y contenidos traducidos.","Interfaces Flutter localizadas en AprovAura, BusãoGyn, OrbiJob y Bebômetro."]
     },
     gps: {
       en: ["Device location in mobile apps.","Location services read the device position through GPS and the network, with runtime permissions on Android and iOS.","Location flows at Cooper Tec and in freelance work including AGR Fiscal and Vai, plus Bebômetro."],
@@ -324,9 +324,9 @@
       es: ["Reglas de acceso aplicadas por la base de datos.","Función de PostgreSQL que filtra filas por usuario con políticas, para que cada uno solo lea y escriba sus propios datos, sin importar lo que envíe el cliente.","Las políticas de PostgreSQL protegen datos de usuarios y empresas en Match Queue, La Pelve, OrbiJob y Bebômetro, además de la interfaz."]
     },
     "cloudflare-workers": {
-      en: ["Serverless code at the edge.","Cloudflare's serverless platform runs JavaScript/TypeScript close to the user, with storage options such as KV and D1.","Web hosting and edge work for Match Queue, Goiás App, La Pelve, Aprovaura, BusãoGyn, OrbiJob and Bebômetro."],
-      "pt-BR": ["Código serverless na borda.","Plataforma serverless da Cloudflare que roda JavaScript/TypeScript perto do usuário, com opções de armazenamento como KV e D1.","Hospedagem Web e serviços edge para Match Queue, Goiás App, La Pelve, Aprovaura, BusãoGyn, OrbiJob e Bebômetro."],
-      es: ["Código serverless en el borde.","Plataforma serverless de Cloudflare que ejecuta JavaScript/TypeScript cerca del usuario, con opciones de almacenamiento como KV y D1.","Hospedaje Web y servicios edge para Match Queue, Goiás App, La Pelve, Aprovaura, BusãoGyn, OrbiJob y Bebômetro."]
+      en: ["Serverless code at the edge.","Cloudflare's serverless platform runs JavaScript/TypeScript close to the user, with storage options such as KV and D1.","Web hosting and edge work for Match Queue, Goiás App, La Pelve, AprovAura, BusãoGyn, OrbiJob and Bebômetro."],
+      "pt-BR": ["Código serverless na borda.","Plataforma serverless da Cloudflare que roda JavaScript/TypeScript perto do usuário, com opções de armazenamento como KV e D1.","Hospedagem Web e serviços edge para Match Queue, Goiás App, La Pelve, AprovAura, BusãoGyn, OrbiJob e Bebômetro."],
+      es: ["Código serverless en el borde.","Plataforma serverless de Cloudflare que ejecuta JavaScript/TypeScript cerca del usuario, con opciones de almacenamiento como KV y D1.","Hospedaje Web y servicios edge para Match Queue, Goiás App, La Pelve, AprovAura, BusãoGyn, OrbiJob y Bebômetro."]
     },
     crashlytics: {
       en: ["Crash reports from real users.","Firebase's crash reporting tool: groups crashes and errors with stack traces, device data and the affected app version.","Crashlytics in Match Queue dependencies, plus Toro Investimentos and the Agrosmart ecosystem."],
@@ -349,14 +349,14 @@
       es: ["Monitoreo de errores y rendimiento.","Plataforma de monitoreo que captura errores, stack traces y datos de rendimiento de apps y backends, con alertas y seguimiento por versión.","Monitoreo en Toro Investimentos e integración Sentry Flutter en Goiás App."]
     },
     gemini: {
-      en: ["Google's generative AI models via API.", "The Gemini API gives access to Google's multimodal models for text generation, analysis and structured output.", "Essay grading in Aprovaura: the text is sent from a backend function and comes back as an estimated score with feedback per ENEM competency."],
-      "pt-BR": ["Modelos de IA generativa do Google via API.", "A API do Gemini dá acesso aos modelos multimodais do Google para geração de texto, análise e saída estruturada.", "Correção de redação no Aprovaura: o texto sai de uma função no backend e volta como nota estimada com devolutiva por competência do ENEM."],
-      es: ["Modelos de IA generativa de Google vía API.", "La API de Gemini da acceso a los modelos multimodales de Google para generación de texto, análisis y salida estructurada.", "Corrección de redacción en Aprovaura: el texto sale de una función del backend y vuelve como nota estimada con devolución por competencia del ENEM."]
+      en: ["Google's generative AI models via API.", "The Gemini API gives access to Google's multimodal models for text generation, analysis and structured output.", "Essay grading in AprovAura: the text is sent from a backend function and comes back as an estimated score with feedback per ENEM competency."],
+      "pt-BR": ["Modelos de IA generativa do Google via API.", "A API do Gemini dá acesso aos modelos multimodais do Google para geração de texto, análise e saída estruturada.", "Correção de redação no AprovAura: o texto sai de uma função no backend e volta como nota estimada com devolutiva por competência do ENEM."],
+      es: ["Modelos de IA generativa de Google vía API.", "La API de Gemini da acceso a los modelos multimodales de Google para generación de texto, análisis y salida estructurada.", "Corrección de redacción en AprovAura: el texto sale de una función del backend y vuelve como nota estimada con devolución por competencia del ENEM."]
     },
     "app-store-connect": {
-      en: ["Publishing and testing on the App Store.","Apple's portal for app records, builds, TestFlight beta testing, review submissions and App Store releases.","Store releases of Cooper Pay products, Match Queue, La Pelve and Aprovaura, excluding apps not yet published."],
-      "pt-BR": ["Publicação e testes na App Store.","Portal da Apple para cadastro de apps, builds, testes beta no TestFlight, envio para revisão e publicação na App Store.","Publicações de Cooper Pay, Match Queue, La Pelve e Aprovaura, sem contar apps ainda não lançados."],
-      es: ["Publicación y pruebas en la App Store.","Portal de Apple para el registro de apps, builds, pruebas beta en TestFlight, envío a revisión y publicación en la App Store.","Publicaciones de Cooper Pay, Match Queue, La Pelve y Aprovaura, sin contar apps todavía sin lanzar."]
+      en: ["Publishing and testing on the App Store.","Apple's portal for app records, builds, TestFlight beta testing, review submissions and App Store releases.","Store releases of Cooper Pay products, Match Queue, La Pelve and AprovAura, excluding apps not yet published."],
+      "pt-BR": ["Publicação e testes na App Store.","Portal da Apple para cadastro de apps, builds, testes beta no TestFlight, envio para revisão e publicação na App Store.","Publicações de Cooper Pay, Match Queue, La Pelve e AprovAura, sem contar apps ainda não lançados."],
+      es: ["Publicación y pruebas en la App Store.","Portal de Apple para el registro de apps, builds, pruebas beta en TestFlight, envío a revisión y publicación en la App Store.","Publicaciones de Cooper Pay, Match Queue, La Pelve y AprovAura, sin contar apps todavía sin lanzar."]
     },
     "google-play-console": {
       en: ["Publishing on Google Play.","Google's console for app listings, release tracks (internal, closed, production), store policies and Android vitals.","Play Console releases of Cooper Pay apps at Cooper Tec; preparing a listing is not a published release."],
