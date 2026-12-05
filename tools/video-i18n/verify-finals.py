@@ -6,7 +6,7 @@ import json, subprocess, sys, os
 from fractions import Fraction
 
 D = os.path.join(os.path.dirname(__file__), '..', '..', 'assets', 'video')
-NAMES = {'goias-app': 27.0, 'aprovaura': 50.0, 'la-pelve': 35.566667, 'match-queue': 47.3, 'bebometro': 35.3, 'orbijob': 43.0, 'busaogyn': 42.0, 'stockport': 43.9}
+NAMES = {'goias-app': 27.0, 'aprovaura': 50.0, 'la-pelve': 35.566667, 'match-queue': 47.3, 'bebometro': 35.3, 'orbijob': 43.0, 'busaogyn': 42.0, 'jardim-feliz': 50.0, 'stockport': 43.9}
 LOCALES = ['pt-BR', 'en', 'es']
 
 def probe(path):

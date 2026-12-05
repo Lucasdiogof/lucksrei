@@ -1,0 +1,875 @@
+{
+ "video": "jardim-feliz",
+ "title": "Jardim Feliz",
+ "origin": "pt-BR",
+ "sources": [
+  "tools/video-jardim-feliz/index.html"
+ ],
+ "protected": [
+  "Jardim Feliz"
+ ],
+ "keep": [
+  "Jardim Feliz (marca)",
+  "nomes científicos",
+  "Acerola, Echeveria, Phalaenopsis, São Paulo",
+  "* destaca a palavra; | quebra a linha do título"
+ ],
+ "strings": [
+  {
+   "id": "s01",
+   "t": "",
+   "pt-BR": "Todas",
+   "en": "All",
+   "es": "Todas",
+   "from": "app~"
+  },
+  {
+   "id": "s02",
+   "t": "",
+   "pt-BR": "Todas as suas plantas. | *Em um só lugar.*",
+   "en": "All your plants. | *In one place.*",
+   "es": "Todas tus plantas. | *En un solo lugar.*",
+   "from": "proposta"
+  },
+  {
+   "id": "s03",
+   "t": "",
+   "pt-BR": "Descubra pela *foto.*",
+   "en": "Find out from a *photo.*",
+   "es": "Descúbrela con una *foto.*",
+   "from": "proposta"
+  },
+  {
+   "id": "s04",
+   "t": "",
+   "pt-BR": "Entenda os *sinais* das suas plantas.",
+   "en": "Read the *signs* of your plants.",
+   "es": "Entiende las *señales* de tus plantas.",
+   "from": "proposta"
+  },
+  {
+   "id": "s05",
+   "t": "",
+   "pt-BR": "Um universo de plantas | para *explorar.*",
+   "en": "A world of plants | to *explore.*",
+   "es": "Un universo de plantas | para *explorar.*",
+   "from": "proposta"
+  },
+  {
+   "id": "s06",
+   "t": "",
+   "pt-BR": "Descubra o que cada | alimento *oferece.*",
+   "en": "Discover what each | food *offers.*",
+   "es": "Descubre lo que cada | alimento *ofrece.*",
+   "from": "proposta"
+  },
+  {
+   "id": "s07",
+   "t": "",
+   "pt-BR": "Aprender também pode ser *divertido.*",
+   "en": "Learning can be *fun* too.",
+   "es": "Aprender también es *divertido.*",
+   "from": "proposta"
+  },
+  {
+   "id": "s08",
+   "t": "",
+   "pt-BR": "Cada folha conta uma *história.*",
+   "en": "Every leaf tells a *story.*",
+   "es": "Cada hoja cuenta una *historia.*",
+   "from": "proposta"
+  },
+  {
+   "id": "s09",
+   "t": "",
+   "pt-BR": "Cuidados no tempo *certo.*",
+   "en": "Care at the *right time.*",
+   "es": "Cuidados en el momento *justo.*",
+   "from": "proposta"
+  },
+  {
+   "id": "s10",
+   "t": "",
+   "pt-BR": "Seu jardim merece mais *cuidado.*",
+   "en": "Your garden deserves more *care.*",
+   "es": "Tu jardín merece más *cuidado.*",
+   "from": "proposta"
+  },
+  {
+   "id": "s11",
+   "t": "",
+   "pt-BR": "Cultive bons *momentos.*",
+   "en": "Grow good *moments.*",
+   "es": "Cultiva buenos *momentos.*",
+   "from": "proposta"
+  },
+  {
+   "id": "s12",
+   "t": "",
+   "pt-BR": "Meu Jardim",
+   "en": "My Garden",
+   "es": "Mi Jardín",
+   "from": "app~"
+  },
+  {
+   "id": "s13",
+   "t": "",
+   "pt-BR": "Identificação por foto",
+   "en": "Photo identification",
+   "es": "Identificación por foto",
+   "from": "app~"
+  },
+  {
+   "id": "s14",
+   "t": "",
+   "pt-BR": "Saúde da planta",
+   "en": "Plant health",
+   "es": "Salud de la planta",
+   "from": "app~"
+  },
+  {
+   "id": "s15",
+   "t": "",
+   "pt-BR": "Explorar",
+   "en": "Explore",
+   "es": "Explorar",
+   "from": "app~"
+  },
+  {
+   "id": "s16",
+   "t": "",
+   "pt-BR": "Frutas e alimentos",
+   "en": "Fruits and foods",
+   "es": "Frutas y alimentos",
+   "from": "app~"
+  },
+  {
+   "id": "s17",
+   "t": "",
+   "pt-BR": "Jogos",
+   "en": "Games",
+   "es": "Juegos",
+   "from": "app~"
+  },
+  {
+   "id": "s18",
+   "t": "",
+   "pt-BR": "Diário e crescimento",
+   "en": "Journal and growth",
+   "es": "Diario y crecimiento",
+   "from": "app~"
+  },
+  {
+   "id": "s19",
+   "t": "",
+   "pt-BR": "Calendário e lembretes",
+   "en": "Calendar and reminders",
+   "es": "Calendario y recordatorios",
+   "from": "app~"
+  },
+  {
+   "id": "s20",
+   "t": "",
+   "pt-BR": "Dona Costela",
+   "en": "Miss Monstera",
+   "es": "Doña Monstera",
+   "from": "app~"
+  },
+  {
+   "id": "s21",
+   "t": "",
+   "pt-BR": "Costela-de-adão",
+   "en": "Swiss cheese plant",
+   "es": "Costilla de Adán",
+   "from": "app~"
+  },
+  {
+   "id": "s22",
+   "t": "",
+   "pt-BR": "Tudo bem",
+   "en": "All good",
+   "es": "Todo bien",
+   "from": "app~"
+  },
+  {
+   "id": "s23",
+   "t": "",
+   "pt-BR": "Dona Samambaia",
+   "en": "Miss Fern",
+   "es": "Doña Helecho",
+   "from": "app~"
+  },
+  {
+   "id": "s24",
+   "t": "",
+   "pt-BR": "Samambaia",
+   "en": "Boston fern",
+   "es": "Helecho",
+   "from": "app~"
+  },
+  {
+   "id": "s25",
+   "t": "",
+   "pt-BR": "Regar hoje",
+   "en": "Water today",
+   "es": "Regar hoy",
+   "from": "app~"
+  },
+  {
+   "id": "s26",
+   "t": "",
+   "pt-BR": "Regada hoje",
+   "en": "Watered today",
+   "es": "Regada hoy",
+   "from": "app~"
+  },
+  {
+   "id": "s27",
+   "t": "",
+   "pt-BR": "Sol da Varanda",
+   "en": "Balcony Sun",
+   "es": "Sol del Balcón",
+   "from": "app~"
+  },
+  {
+   "id": "s28",
+   "t": "",
+   "pt-BR": "Sol direto",
+   "en": "Direct sun",
+   "es": "Sol directo",
+   "from": "app~"
+  },
+  {
+   "id": "s29",
+   "t": "",
+   "pt-BR": "Orquídea Rosa",
+   "en": "Pink Orchid",
+   "es": "Orquídea Rosa",
+   "from": "app~"
+  },
+  {
+   "id": "s30",
+   "t": "",
+   "pt-BR": "Manjericão",
+   "en": "Basil",
+   "es": "Albahaca",
+   "from": "app~"
+  },
+  {
+   "id": "s31",
+   "t": "",
+   "pt-BR": "Verificar solo",
+   "en": "Check soil",
+   "es": "Revisar suelo",
+   "from": "app~"
+  },
+  {
+   "id": "s32",
+   "t": "",
+   "pt-BR": "Adicionar planta",
+   "en": "Add plant",
+   "es": "Añadir planta",
+   "from": "app~"
+  },
+  {
+   "id": "s33",
+   "t": "",
+   "pt-BR": "5 plantas · 1 cuidado para hoje",
+   "en": "5 plants · 1 task for today",
+   "es": "5 plantas · 1 cuidado para hoy",
+   "from": "app~"
+  },
+  {
+   "id": "s34",
+   "t": "",
+   "pt-BR": "5 plantas · tudo em dia ✓",
+   "en": "5 plants · all up to date ✓",
+   "es": "5 plantas · todo al día ✓",
+   "from": "app~"
+  },
+  {
+   "id": "s35",
+   "t": "",
+   "pt-BR": "Analisando folha…",
+   "en": "Analyzing leaf…",
+   "es": "Analizando hoja…",
+   "from": "app~"
+  },
+  {
+   "id": "s36",
+   "t": "",
+   "pt-BR": "Mais provável",
+   "en": "Most likely",
+   "es": "Más probable",
+   "from": "app~"
+  },
+  {
+   "id": "s37",
+   "t": "",
+   "pt-BR": "Semelhança",
+   "en": "Similarity",
+   "es": "Similitud",
+   "from": "app~"
+  },
+  {
+   "id": "s38",
+   "t": "",
+   "pt-BR": "Alta",
+   "en": "High",
+   "es": "Alta",
+   "from": "app~"
+  },
+  {
+   "id": "s39",
+   "t": "",
+   "pt-BR": "Rega",
+   "en": "Water",
+   "es": "Riego",
+   "from": "app~"
+  },
+  {
+   "id": "s40",
+   "t": "",
+   "pt-BR": "Moderada",
+   "en": "Moderate",
+   "es": "Moderado",
+   "from": "app~"
+  },
+  {
+   "id": "s41",
+   "t": "",
+   "pt-BR": "Luz",
+   "en": "Light",
+   "es": "Luz",
+   "from": "app~"
+  },
+  {
+   "id": "s42",
+   "t": "",
+   "pt-BR": "Indireta",
+   "en": "Indirect",
+   "es": "Indirecta",
+   "from": "app~"
+  },
+  {
+   "id": "s43",
+   "t": "",
+   "pt-BR": "Pets",
+   "en": "Pets",
+   "es": "Mascotas",
+   "from": "app~"
+  },
+  {
+   "id": "s44",
+   "t": "",
+   "pt-BR": "Tóxica",
+   "en": "Toxic",
+   "es": "Tóxica",
+   "from": "app~"
+  },
+  {
+   "id": "s45",
+   "t": "",
+   "pt-BR": "Cadastrar no meu jardim",
+   "en": "Add to my garden",
+   "es": "Añadir a mi jardín",
+   "from": "app~"
+  },
+  {
+   "id": "s46",
+   "t": "",
+   "pt-BR": "Adicionada ao jardim",
+   "en": "Added to your garden",
+   "es": "Añadida al jardín",
+   "from": "app~"
+  },
+  {
+   "id": "s47",
+   "t": "",
+   "pt-BR": "O que você está vendo?",
+   "en": "What are you seeing?",
+   "es": "¿Qué estás viendo?",
+   "from": "app~"
+  },
+  {
+   "id": "s48",
+   "t": "",
+   "pt-BR": "Folhas amareladas",
+   "en": "Yellowing leaves",
+   "es": "Hojas amarillentas",
+   "from": "app~"
+  },
+  {
+   "id": "s49",
+   "t": "",
+   "pt-BR": "Pontas secas",
+   "en": "Dry tips",
+   "es": "Puntas secas",
+   "from": "app~"
+  },
+  {
+   "id": "s50",
+   "t": "",
+   "pt-BR": "Folhas caídas",
+   "en": "Drooping leaves",
+   "es": "Hojas caídas",
+   "from": "app~"
+  },
+  {
+   "id": "s51",
+   "t": "",
+   "pt-BR": "Manchas",
+   "en": "Spots",
+   "es": "Manchas",
+   "from": "app~"
+  },
+  {
+   "id": "s52",
+   "t": "",
+   "pt-BR": "Falta de água",
+   "en": "Lack of water",
+   "es": "Falta de agua",
+   "from": "app~"
+  },
+  {
+   "id": "s53",
+   "t": "",
+   "pt-BR": "Também possível",
+   "en": "Also possible",
+   "es": "También posible",
+   "from": "app~"
+  },
+  {
+   "id": "s54",
+   "t": "",
+   "pt-BR": "Pouca luz",
+   "en": "Low light",
+   "es": "Poca luz",
+   "from": "app~"
+  },
+  {
+   "id": "s55",
+   "t": "",
+   "pt-BR": "Regue quando o solo estiver seco ao toque.",
+   "en": "Water when the soil feels dry to the touch.",
+   "es": "Riega cuando el suelo esté seco al tacto.",
+   "from": "app~"
+  },
+  {
+   "id": "s56",
+   "t": "",
+   "pt-BR": "Folhagens",
+   "en": "Foliage",
+   "es": "Follaje",
+   "from": "app~"
+  },
+  {
+   "id": "s57",
+   "t": "",
+   "pt-BR": "Suculentas",
+   "en": "Succulents",
+   "es": "Suculentas",
+   "from": "app~"
+  },
+  {
+   "id": "s58",
+   "t": "",
+   "pt-BR": "Flores",
+   "en": "Flowers",
+   "es": "Flores",
+   "from": "app~"
+  },
+  {
+   "id": "s59",
+   "t": "",
+   "pt-BR": "Ervas",
+   "en": "Herbs",
+   "es": "Hierbas",
+   "from": "app~"
+  },
+  {
+   "id": "s60",
+   "t": "",
+   "pt-BR": "Frequente",
+   "en": "Frequent",
+   "es": "Frecuente",
+   "from": "app~"
+  },
+  {
+   "id": "s61",
+   "t": "",
+   "pt-BR": "Segura",
+   "en": "Safe",
+   "es": "Segura",
+   "from": "app~"
+  },
+  {
+   "id": "s62",
+   "t": "",
+   "pt-BR": "Orquídea",
+   "en": "Orchid",
+   "es": "Orquídea",
+   "from": "app~"
+  },
+  {
+   "id": "s63",
+   "t": "",
+   "pt-BR": "Pouca",
+   "en": "Low",
+   "es": "Poco",
+   "from": "app~"
+  },
+  {
+   "id": "s64",
+   "t": "",
+   "pt-BR": "Sol pleno",
+   "en": "Full sun",
+   "es": "Pleno sol",
+   "from": "app~"
+  },
+  {
+   "id": "s65",
+   "t": "",
+   "pt-BR": "Jiboia",
+   "en": "Pothos",
+   "es": "Potus",
+   "from": "app~"
+  },
+  {
+   "id": "s66",
+   "t": "",
+   "pt-BR": "Espada-de-são-jorge",
+   "en": "Snake plant",
+   "es": "Lengua de suegra",
+   "from": "app~"
+  },
+  {
+   "id": "s67",
+   "t": "",
+   "pt-BR": "Sol ou sombra",
+   "en": "Sun or shade",
+   "es": "Sol o sombra",
+   "from": "app~"
+  },
+  {
+   "id": "s68",
+   "t": "",
+   "pt-BR": "Fruta",
+   "en": "Fruit",
+   "es": "Fruta",
+   "from": "app~"
+  },
+  {
+   "id": "s69",
+   "t": "",
+   "pt-BR": "por 100 g",
+   "en": "per 100 g",
+   "es": "por 100 g",
+   "from": "app~"
+  },
+  {
+   "id": "s70",
+   "t": "",
+   "pt-BR": "Carboidratos",
+   "en": "Carbs",
+   "es": "Carbohidratos",
+   "from": "app~"
+  },
+  {
+   "id": "s71",
+   "t": "",
+   "pt-BR": "7,7 g",
+   "en": "7.7 g",
+   "es": "7,7 g",
+   "from": "app~"
+  },
+  {
+   "id": "s72",
+   "t": "",
+   "pt-BR": "Fibras",
+   "en": "Fiber",
+   "es": "Fibra",
+   "from": "app~"
+  },
+  {
+   "id": "s73",
+   "t": "",
+   "pt-BR": "1,1 g",
+   "en": "1.1 g",
+   "es": "1,1 g",
+   "from": "app~"
+  },
+  {
+   "id": "s74",
+   "t": "",
+   "pt-BR": "Proteínas",
+   "en": "Protein",
+   "es": "Proteínas",
+   "from": "app~"
+  },
+  {
+   "id": "s75",
+   "t": "",
+   "pt-BR": "0,4 g",
+   "en": "0.4 g",
+   "es": "0,4 g",
+   "from": "app~"
+  },
+  {
+   "id": "s76",
+   "t": "",
+   "pt-BR": "Rica em vitamina C",
+   "en": "Rich in vitamin C",
+   "es": "Rica en vitamina C",
+   "from": "app~"
+  },
+  {
+   "id": "s77",
+   "t": "",
+   "pt-BR": "Guardiões do Jardim",
+   "en": "Garden Guardians",
+   "es": "Guardianes del Jardín",
+   "from": "app~"
+  },
+  {
+   "id": "s78",
+   "t": "",
+   "pt-BR": "Defenda o jardim das sombras.",
+   "en": "Defend the garden from the Shadows.",
+   "es": "Defiende el jardín de las Sombras.",
+   "from": "app~"
+  },
+  {
+   "id": "s79",
+   "t": "",
+   "pt-BR": "Raízes",
+   "en": "Roots",
+   "es": "Raíces",
+   "from": "app~"
+  },
+  {
+   "id": "s80",
+   "t": "",
+   "pt-BR": "Gire as peças e leve água à planta.",
+   "en": "Turn the pieces and bring water to the plant.",
+   "es": "Gira las piezas y lleva agua a la planta.",
+   "from": "app~"
+  },
+  {
+   "id": "s81",
+   "t": "",
+   "pt-BR": "Qual destas guarda água nas folhas?",
+   "en": "Which one stores water in its leaves?",
+   "es": "¿Cuál guarda agua en sus hojas?",
+   "from": "app~"
+  },
+  {
+   "id": "s82",
+   "t": "",
+   "pt-BR": "Suculenta",
+   "en": "Succulent",
+   "es": "Suculenta",
+   "from": "app~"
+  },
+  {
+   "id": "s83",
+   "t": "",
+   "pt-BR": "Isso mesmo!",
+   "en": "That's right!",
+   "es": "¡Correcto!",
+   "from": "app~"
+  },
+  {
+   "id": "s84",
+   "t": "",
+   "pt-BR": "Desafio Botânico",
+   "en": "Botany Challenge",
+   "es": "Desafío Botánico",
+   "from": "app~"
+  },
+  {
+   "id": "s85",
+   "t": "",
+   "pt-BR": "Teste o que você sabe sobre plantas.",
+   "en": "Test what you know about plants.",
+   "es": "Pon a prueba lo que sabes de plantas.",
+   "from": "app~"
+  },
+  {
+   "id": "s86",
+   "t": "",
+   "pt-BR": "Nível",
+   "en": "Level",
+   "es": "Nivel",
+   "from": "app~"
+  },
+  {
+   "id": "s87",
+   "t": "",
+   "pt-BR": "Subiu para o nível 5!",
+   "en": "You reached level 5!",
+   "es": "¡Subiste al nivel 5!",
+   "from": "app~"
+  },
+  {
+   "id": "s88",
+   "t": "",
+   "pt-BR": "12 set",
+   "en": "Sep 12",
+   "es": "12 sept",
+   "from": "app~"
+  },
+  {
+   "id": "s89",
+   "t": "",
+   "pt-BR": "Plantei hoje",
+   "en": "Planted today",
+   "es": "Plantada hoy",
+   "from": "app~"
+  },
+  {
+   "id": "s90",
+   "t": "",
+   "pt-BR": "03 out",
+   "en": "Oct 3",
+   "es": "3 oct",
+   "from": "app~"
+  },
+  {
+   "id": "s91",
+   "t": "",
+   "pt-BR": "Nova folha",
+   "en": "New leaf",
+   "es": "Hoja nueva",
+   "from": "app~"
+  },
+  {
+   "id": "s92",
+   "t": "",
+   "pt-BR": "28 out",
+   "en": "Oct 28",
+   "es": "28 oct",
+   "from": "app~"
+  },
+  {
+   "id": "s93",
+   "t": "",
+   "pt-BR": "Crescendo",
+   "en": "Growing",
+   "es": "Creciendo",
+   "from": "app~"
+  },
+  {
+   "id": "s94",
+   "t": "",
+   "pt-BR": "21 nov",
+   "en": "Nov 21",
+   "es": "21 nov",
+   "from": "app~"
+  },
+  {
+   "id": "s95",
+   "t": "",
+   "pt-BR": "Que linda!",
+   "en": "So pretty!",
+   "es": "¡Qué linda!",
+   "from": "app~"
+  },
+  {
+   "id": "s96",
+   "t": "",
+   "pt-BR": "Altura da Dona Costela",
+   "en": "Miss Monstera's height",
+   "es": "Altura de Doña Monstera",
+   "from": "app~"
+  },
+  {
+   "id": "s97",
+   "t": "",
+   "pt-BR": "+22 cm em 70 dias",
+   "en": "+22 cm in 70 days",
+   "es": "+22 cm en 70 días",
+   "from": "app~"
+  },
+  {
+   "id": "s98",
+   "t": "",
+   "pt-BR": "Dezembro",
+   "en": "December",
+   "es": "Diciembre",
+   "from": "app~"
+  },
+  {
+   "id": "s99",
+   "t": "",
+   "pt-BR": "Regar",
+   "en": "Water",
+   "es": "Regar",
+   "from": "app~"
+  },
+  {
+   "id": "s100",
+   "t": "",
+   "pt-BR": "Adubar",
+   "en": "Feed",
+   "es": "Abonar",
+   "from": "app~"
+  },
+  {
+   "id": "s101",
+   "t": "",
+   "pt-BR": "Podar",
+   "en": "Prune",
+   "es": "Podar",
+   "from": "app~"
+  },
+  {
+   "id": "s102",
+   "t": "",
+   "pt-BR": "Jardim Feliz · agora",
+   "en": "Jardim Feliz · now",
+   "es": "Jardim Feliz · ahora",
+   "from": "app~"
+  },
+  {
+   "id": "s103",
+   "t": "",
+   "pt-BR": "Hora de regar a Dona Samambaia",
+   "en": "Time to water Miss Fern",
+   "es": "Hora de regar a Doña Helecho",
+   "from": "app~"
+  },
+  {
+   "id": "s104",
+   "t": "",
+   "pt-BR": "Jardim Feliz · segunda, 08:00",
+   "en": "Jardim Feliz · Monday, 8:00 AM",
+   "es": "Jardim Feliz · lunes, 08:00",
+   "from": "app~"
+  },
+  {
+   "id": "s105",
+   "t": "",
+   "pt-BR": "Adubar a Orquídea Rosa",
+   "en": "Feed the Pink Orchid",
+   "es": "Abonar la Orquídea Rosa",
+   "from": "app~"
+  },
+  {
+   "id": "s106",
+   "t": "",
+   "pt-BR": "Clima de hoje",
+   "en": "Today's weather",
+   "es": "Clima de hoy",
+   "from": "app~"
+  },
+  {
+   "id": "s107",
+   "t": "",
+   "pt-BR": "Ensolarado · umidade 58%",
+   "en": "Sunny · 58% humidity",
+   "es": "Soleado · humedad 58%",
+   "from": "app~"
+  }
+ ]
+}

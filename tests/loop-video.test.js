@@ -9,7 +9,9 @@ function read(p) { return fs.readFileSync(path.join(root, p), "utf8"); }
 
 var LV = require(path.join(root, "assets/js/loop-video.js"));
 var LOCALES = ["en", "pt-BR", "es"];
-var NAMES = ["goias-app", "aprovaura", "la-pelve", "match-queue", "bebometro", "orbijob", "busaogyn"];
+var NAMES = ["goias-app", "aprovaura", "la-pelve", "match-queue", "bebometro", "orbijob", "busaogyn", "jardim-feliz"];
+// vídeos que estrearam já por idioma: não há original publicado para manter
+var NO_ORIGINAL = ["jardim-feliz"];
 
 check(JSON.stringify(LV.SUPPORTED) === JSON.stringify(LOCALES), "locales do player devem ser en, pt-BR, es");
 check(LV.norm("fr") === "en" && LV.norm("pt-BR") === "pt-BR", "locale desconhecido cai para en");
@@ -21,7 +23,7 @@ check(Math.abs(LV.wrapDiff(0.1, 41.9, 42) - 0.2) < 1e-9, "wrapDiff atravessa o f
 check(Math.abs(LV.wrapDiff(41.9, 0.1, 42) + 0.2) < 1e-9, "wrapDiff negativo");
 check(Math.abs(LV.wrapDiff(10, 10, 42)) < 1e-9, "wrapDiff zero");
 
-// arquivos finais: 8 vídeos × 3 idiomas × (H.264, AV1, pôster)
+// arquivos finais: 9 vídeos × 3 idiomas × (H.264, AV1, pôster)
 NAMES.forEach(function (n) {
   LOCALES.forEach(function (l) {
     [LV.urls(n, l, false).src, LV.urls(n, l, true).src, LV.urls(n, l).poster].forEach(function (f) {
@@ -29,11 +31,11 @@ NAMES.forEach(function (n) {
     });
   });
   // os originais publicados continuam no lugar (rollback)
-  check(fs.existsSync(path.join(root, "assets/video/" + n + "-loop.mp4")), "original removido: " + n + "-loop.mp4");
+  if (NO_ORIGINAL.indexOf(n) < 0) check(fs.existsSync(path.join(root, "assets/video/" + n + "-loop.mp4")), "original removido: " + n + "-loop.mp4");
 });
 
 // markup: todas as páginas usam só data-loop-video="<nome>" (sem src/poster fixos) e o mesmo script central
-var pages = ["index.html", "projects/aura/index.html", "projects/bebometro/index.html", "projects/busaogyn/index.html", "projects/fan-hub/index.html", "projects/la-pelve/index.html", "projects/match-queue/index.html", "projects/orbijob/index.html"];
+var pages = ["index.html", "projects/aura/index.html", "projects/bebometro/index.html", "projects/busaogyn/index.html", "projects/fan-hub/index.html", "projects/jardim-feliz/index.html", "projects/la-pelve/index.html", "projects/match-queue/index.html", "projects/orbijob/index.html"];
 var seen = {};
 pages.forEach(function (p) {
   var h = read(p);

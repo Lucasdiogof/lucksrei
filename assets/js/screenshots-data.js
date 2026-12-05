@@ -4446,6 +4446,27 @@
           ]
         }
       },
+      "health": {
+        "locales": [
+          "pt-BR",
+          "en",
+          "es"
+        ],
+        "dims": {
+          "pt-BR": [
+            738,
+            1640
+          ],
+          "en": [
+            738,
+            1640
+          ],
+          "es": [
+            738,
+            1640
+          ]
+        }
+      },
       "identify": {
         "locales": [
           "pt-BR",
@@ -4468,6 +4489,27 @@
         }
       },
       "learn": {
+        "locales": [
+          "pt-BR",
+          "en",
+          "es"
+        ],
+        "dims": {
+          "pt-BR": [
+            738,
+            1640
+          ],
+          "en": [
+            738,
+            1640
+          ],
+          "es": [
+            738,
+            1640
+          ]
+        }
+      },
+      "foods": {
         "locales": [
           "pt-BR",
           "en",
@@ -4537,13 +4579,15 @@
         "new-plant"
       ],
       "j2": [
-        "plant-detail"
+        "plant-detail",
+        "health"
       ],
       "j3": [
         "identify"
       ],
       "j4": [
         "learn",
+        "foods",
         "games",
         "calendar"
       ]

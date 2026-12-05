@@ -465,6 +465,7 @@ section{ padding: 88px 0; }
 .work-item[data-product="bebometro"] .work-plate.has-video{ background: #050403; }
 .work-item[data-product="orbijob"] .work-plate.has-video{ background: #0d111b; }
 .work-item[data-product="busaogyn"] .work-plate.has-video{ background: #0b0a08; }
+.work-item[data-product="jardim-feliz"] .work-plate.has-video{ background: #E2E9D9; }
 /* desktop: card compacto: placa quadrada de 230px (em vez de metade do card), título menor e resumo maior */
 @media (min-width: 901px){
   .work-item:has(.work-plate.has-video){ grid-template-columns: minmax(0,1fr) 230px; }
