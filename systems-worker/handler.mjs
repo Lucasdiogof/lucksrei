@@ -20,12 +20,12 @@ import { API_HEADERS, overLimit } from "../worker/security.mjs";
 
 export const ALLOWED_ORIGIN = "https://sistemas.lucksrei.com";
 const EVENTS = new Set(["pv", "plans", "checkout"]);
-const PRODUCTS = new Set(["beard"]);
+const PRODUCTS = new Set(["beard", "tech", "pata"]);
 const SOURCES = new Set(["meta", "google", "teste"]);
 const MEDIUMS = new Set(["paid", "cpc"]);
 // shortcut: campaign and ad-angle names are an allow-list edited here; unknown ones show up as "other". Add new campaigns to this list on launch.
-const CAMPAIGNS = new Set(["bd-teste1", "bd-search1"]);
-const CONTENTS = new Set(["comissao", "preco", "sistema"]);
+const CAMPAIGNS = new Set(["bd-teste1", "bd-search1", "bd01", "tc01", "pt01"]);
+const CONTENTS = new Set(["comissao", "preco", "sistema", "cr01", "cr02", "cr03"]);
 const REFS = new Set(["facebook", "google", "other"]);
 const DAYS = new Set([30, 90, 180, 365]);
 const MAX_BODY = 400;
