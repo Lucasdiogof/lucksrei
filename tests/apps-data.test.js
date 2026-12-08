@@ -36,7 +36,7 @@ d.apps.forEach(function (a) {
 });
 
 // logos publicadas: 39 WebP, todas referenciadas, nenhuma via /src/
-var published = fs.readdirSync(path.join(root, "assets/img/apps")).filter(function (n) { return /\.webp$/.test(n); });
+var published = fs.readdirSync(path.join(root, "assets/img/apps")).filter(function (n) { return /\.webp$/.test(n) && n !== "pata.webp"; }); // pata.webp serve só a página /links; o Pata não está no portfólio de apps
 check(published.length === 39, "logos publicadas devem ser 39, são " + published.length);
 var referenced = d.apps.filter(function (a) { return a.logo; }).map(function (a) { return path.basename(a.logo); });
 check(referenced.length === 39, "apps com logo devem ser 39, são " + referenced.length);
