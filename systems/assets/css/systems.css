@@ -1,4 +1,4 @@
-/* Lucksrei Systems showcase. One stylesheet, three identities via [data-theme] tokens (lucksrei | beard | tech).
+/* Lucksrei Systems showcase. One stylesheet, four identities via [data-theme] tokens (lucksrei | beard | tech | pata).
    CSP: no inline styles, own font. */
 @font-face{font-family:'Outfit';font-style:normal;font-weight:400 800;font-display:swap;src:url(/assets/fonts/outfit-latin.woff2) format('woff2')}
 :root{--ease:cubic-bezier(.16,1,.3,1);--radius:14px;--wrap:1200px}
@@ -8,6 +8,7 @@ body[data-theme="lucksrei"],.product-card[data-theme="lucksrei"]{--ink:#17181A;-
 body[data-theme="beard"],.product-card[data-theme="beard"]{--ink:#17181A;--bar:#17181A;--bar-ink:#fff;--accent:#B87333;--accent-ink:#8A5424;--on-accent:#fff;--bg:#F8F5EF;--surface:#fff;--muted:#55524D;--line:rgba(120,106,90,.25);--btn:#17181A;--btn-ink:#fff;--bar-btn:#C98A4B;--bar-btn-ink:#17181A}
 /* Tech: azul-marinho, branco e ciano */
 body[data-theme="tech"],.product-card[data-theme="tech"]{--ink:#0B1636;--bar:#031554;--bar-ink:#fff;--accent:#01BCFD;--accent-ink:#0078B8;--on-accent:#031554;--bg:#F4F7FC;--surface:#fff;--muted:#4C5878;--line:rgba(3,21,84,.16);--btn:#031554;--btn-ink:#fff;--bar-btn:#01BCFD;--bar-btn-ink:#031554}
+body[data-theme="pata"],.product-card[data-theme="pata"]{--ink:#0F2A27;--bar:#042425;--bar-ink:#fff;--accent:#4DB894;--accent-ink:#1F6B58;--on-accent:#042425;--bg:#F3F8F5;--surface:#fff;--muted:#4A605A;--line:rgba(4,36,37,.16);--btn:#194E46;--btn-ink:#fff;--bar-btn:#ABF6DA;--bar-btn-ink:#042425}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:5rem}
 body{font-family:'Outfit',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;overflow-x:hidden;-webkit-text-size-adjust:100%}

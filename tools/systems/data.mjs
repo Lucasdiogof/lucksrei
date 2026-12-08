@@ -222,5 +222,82 @@ export const PRODUCTS = [
       ["Como funciona o reembolso?", "O reembolso segue as regras da plataforma em que você comprou (na Hotmart, o prazo para solicitação é de 7 dias) e os direitos previstos em lei, como o de desistência em compras feitas fora do estabelecimento (art. 49 do Código de Defesa do Consumidor). Veja os <a href=\"https://lucksrei.com/projects/tech/terms/\">Termos de Uso</a>."],
       ["Como falar com o suporte?", "Pelo e-mail <a href=\"mailto:tech@lucksrei.com\">tech@lucksrei.com</a>, informando o e-mail usado na compra em caso de dúvida de pagamento. Veja também a <a href=\"https://lucksrei.com/projects/tech/support/\">página de suporte</a>."]
     ]
+  },
+  {
+    // pending: true = page is generated (noindex) but kept out of the catalog, nav and sitemap, and the plan buttons are not purchase links.
+    // To go live: create the Hotmart product, then set checkout + offers (30/90/180/365, same order as PLANS), drop `pending`, and add the tests in tests/systems.test.js.
+    slug: "pata", theme: "pata", name: "Pata System", pending: true,
+    tagline: "Gestão completa para pet shops",
+    audience: "Pet shops e banho e tosa",
+    store: { android: "https://play.google.com/store/apps/details?id=com.lucksrei.pata_system" },
+    supportEmail: "pata@lucksrei.com",
+    platforms: "Aplicativo Android (iPhone em breve)",
+    title: "Pata System: sistema para pet shop com agenda, atendimentos, estoque e financeiro | Lucksrei Systems",
+    description: "Software de gestão para pet shop e banho e tosa: agenda, atendimentos, clientes e pets, vendas, caixa, estoque e financeiro. Licença de 30 a 365 dias, pagamento único, sem renovação automática.",
+    ogTitle: "Pata System: gestão completa para pet shops",
+    ogDescription: "Agenda, atendimentos, pets, vendas, caixa, estoque e financeiro em um só sistema. Licenças de 30, 90, 180 e 365 dias, pagamento único.",
+    logo: { src: "logo.webp", w: 190, h: 44 },
+    og: "og.png", ogW: 1200, ogH: 628,
+    hero: {
+      h1: "Seu pet shop em um só sistema.",
+      lead: "Agenda, atendimentos de banho e tosa, clientes e pets, vendas, estoque e financeiro em uma plataforma de gestão interna, pensada para o dia a dia do pet shop.",
+      main: { src: "hero.webp", w: 1400, h: 875, alt: "Tela inicial do Pata System no computador" },
+      phone: { src: "hero-phone.webp", w: 360, h: 779, alt: "Tela inicial do Pata System no celular" }
+    },
+    problems: [
+      ["Agenda cheia de buracos", "Horários anotados no papel e no WhatsApp geram encaixes duplicados, pets esquecidos e a equipe sem saber quem chega agora."],
+      ["Cuidados do pet na memória", "Alergias, comportamento e preferências de cada animal ficam na cabeça de quem atendeu da última vez."],
+      ["Estoque e caixa sem controle", "Sem lotes, validade e fechamento de caixa organizados, falta produto, vence produto e a conta do mês não bate."]
+    ],
+    featuresTitle: "Tudo o que o seu pet shop precisa",
+    featuresLead: "Ferramentas de gestão interna para o dono, a recepção, o caixa e os tosadores.",
+    features: [
+      ["cal", "Agenda por profissional", "Visão por dia e por semana, com horários, bloqueios e capacidade. Confirme, remarque ou cancele com motivo."],
+      ["scissors", "Atendimentos do início ao fim", "Do check-in à entrega, com etapas e checklist, alertas de cuidados do pet e registro de quem retirou."],
+      ["user", "Clientes e pets", "Ficha do tutor e de cada pet, com alergias, comportamento, preferências e histórico de atendimentos."],
+      ["bag", "Vendas e caixa", "Venda no balcão, pagamento em dinheiro, Pix ou cartão, abertura e fechamento de caixa com conferência."],
+      ["box", "Estoque com lotes e validade", "Controle de produtos, lotes, validade, entradas e saídas, com alertas de estoque baixo e vencendo."],
+      ["chart", "Financeiro", "Contas a receber e a pagar, fluxo de caixa e o que já foi recebido separado do que ainda está em aberto."],
+      ["file", "Relatórios", "Vendas por período e outros relatórios de gestão, com exportação em CSV, XLSX e PDF."],
+      ["team", "Equipe e permissões", "Convide os funcionários e defina o que cada função pode ver e fazer."]
+    ],
+    screens: [
+      ["agenda.webp", "Agenda", "Horários organizados por dia e por profissional."],
+      ["atendimentos.webp", "Atendimentos", "Cada banho e tosa, da chegada à entrega."],
+      ["pets.webp", "Ficha do pet", "Cuidados, preferências e histórico do animal."],
+      ["vendas.webp", "Vendas", "Venda no balcão com produtos e serviços."],
+      ["estoque.webp", "Estoque", "Produtos, lotes, validade e alertas."],
+      ["financeiro.webp", "Financeiro", "Caixa, valores a receber e a pagar."],
+      ["relatorios.webp", "Relatórios", "Vendas por período, com exportação."],
+      ["equipe.webp", "Equipe", "Funcionários, convites e permissões."]
+    ],
+    screenW: 1000, screenH: 625,
+    screensLead: "Telas reais do Pata System, no tema escuro. Os nomes e valores exibidos são de demonstração.",
+    pricingTitle: "Escolha a licença do seu pet shop",
+    checkout: "https://pay.hotmart.com/T108849764Y?off=",
+    offers: ["zvfz3lfs", "ns994f27", "ytt9uf3n", "1egl1j0e"],
+    marketplaces: [],
+    important: [
+      "Produto digital, sem envio físico.",
+      "Todas as licenças têm as mesmas funcionalidades; muda apenas o período de acesso.",
+      "Cada pet shop possui seus próprios dados e usuários.",
+      "O Pata System é para a gestão interna do pet shop: o tutor do pet não usa o sistema nem cria conta.",
+      "Os pagamentos de clientes são registrados manualmente no sistema; ele não cobra pelo cartão por você.",
+      "A compra não inclui código-fonte ou personalização exclusiva."
+    ],
+    accessWho: "a conta do seu pet shop",
+    flow: { pricingNote: "As vendas do Pata System ainda não foram abertas. Use o botão para pedir o aviso de abertura ou fale com a equipe pelo e-mail pata@lucksrei.com." },
+    faq: [
+      ["O que é o Pata System?", "É um sistema de gestão para pet shops e banho e tosa. Reúne agenda, atendimentos, clientes e pets, serviços, vendas, caixa, estoque com lotes e validade, financeiro, relatórios, equipe e permissões."],
+      ...COMMON_FAQ_PAY,
+      ["Como recebo meu acesso?", "Depois da confirmação do pagamento, a Lucksrei cria a conta do seu pet shop e envia as instruções de acesso para o e-mail usado na compra. A ativação é manual e pode não ser imediata. Nós nunca enviamos senhas."],
+      ["Os funcionários podem acessar?", "Sim. O proprietário convida os funcionários e define o que cada função pode ver e fazer. Não há cadastro público: cada pessoa entra com o código recebido no convite."],
+      ["Os tutores dos pets precisam criar conta?", "Não. O Pata System é de uso interno: quem usa são o proprietário e a equipe autorizada."],
+      ["Preciso instalar algo?", "O aplicativo Android está na <a href=\"https://play.google.com/store/apps/details?id=com.lucksrei.pata_system\">Google Play</a>. A versão para iPhone ainda não está disponível."],
+      ["O sistema envia mensagens para os clientes?", "Não. Você pode ligar ou abrir o WhatsApp a partir da ficha do cliente, manualmente; o sistema não envia mensagens automáticas."],
+      ["O que acontece quando a licença vence?", "Ao vencer, o acesso fica bloqueado até a renovação. Os dados não são apagados por causa do vencimento: ficam preservados até a renovação ou até um pedido de exclusão. Veja a <a href=\"https://lucksrei.com/projects/pata/licensing/\">página de licenciamento</a>."],
+      ["Como funciona o reembolso?", "O reembolso segue as regras da plataforma em que você comprou e os direitos previstos em lei, como o de desistência em compras feitas fora do estabelecimento (art. 49 do Código de Defesa do Consumidor). Veja os <a href=\"https://lucksrei.com/projects/pata/terms/\">Termos de Uso</a>."],
+      ["Como falar com o suporte?", "Pelo e-mail <a href=\"mailto:pata@lucksrei.com\">pata@lucksrei.com</a>. Veja também a <a href=\"https://lucksrei.com/projects/pata/support/\">página de suporte</a>."]
+    ]
   }
 ];

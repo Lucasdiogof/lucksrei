@@ -3,14 +3,16 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { ORIGIN, MAIN, SUPPORT_EMAIL, LEGAL, PLANS, PRODUCTS, brl, check, icon } from "./data.mjs";
+import { ORIGIN, MAIN, SUPPORT_EMAIL, LEGAL, PLANS, PRODUCTS as ALL, brl, check, icon } from "./data.mjs";
+// Pending products get their own noindex page only: no catalog card, nav link or sitemap entry until they are on sale.
+const PRODUCTS = ALL.filter((x) => !x.pending);
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
 const out = path.join(root, "systems");
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const perDay = (p) => "R$ " + (p.cents / p.days / 100).toFixed(2).replace(".", ",");
 
-const head = ({ title, description, canonical, ogTitle, ogDescription, ogImage, ogW, ogH, theme, jsonld }) => `<!doctype html>
+const head = ({ title, description, canonical, ogTitle, ogDescription, ogImage, ogW, ogH, theme, jsonld, noindex }) => `<!doctype html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
@@ -18,7 +20,8 @@ const head = ({ title, description, canonical, ogTitle, ogDescription, ogImage, 
 <meta name="theme-color" content="#17181A">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
-<link rel="canonical" href="${canonical}">
+<link rel="canonical" href="${canonical}">${noindex ? `
+<meta name="robots" content="noindex">` : ""}
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
@@ -79,7 +82,7 @@ function productPage(p) {
     "@context": "https://schema.org", "@type": "Product", name: p.name,
     description: p.description, brand: { "@type": "Brand", name: "Lucksrei Systems" },
     url: canonical, image: ORIGIN + base + p.og,
-    offers: PLANS.map((pl, i) => ({ "@type": "Offer", name: `Licença de ${pl.days} dias`, price: (pl.cents / 100).toFixed(2), priceCurrency: "BRL", availability: "https://schema.org/InStock", url: offerUrl(i) }))
+    ...(p.pending ? {} : { offers: PLANS.map((pl, i) => ({ "@type": "Offer", name: `Licença de ${pl.days} dias`, price: (pl.cents / 100).toFixed(2), priceCurrency: "BRL", availability: "https://schema.org/InStock", url: offerUrl(i) })) })
   };
   const hero = p.hero;
   const heroImgs = hero.main
@@ -97,7 +100,9 @@ function productPage(p) {
             <li>${check} ${p.platforms ?? "Web, Android e iPhone"}</li>
             <li>${check} Pagamento único, sem renovação</li>
           </ul>
-          <a href="${offerUrl(i)}" class="btn btn-primary" rel="noopener" ${track("checkout_link_click", ` data-days="${pl.days}" data-price="${(pl.cents / 100).toFixed(2)}"`)}>Comprar ${pl.days} dias</a>
+          ${p.pending
+            ? `<a href="mailto:${p.supportEmail}?subject=${encodeURIComponent(`${p.name}: aviso de abertura das vendas`)}" class="btn btn-primary" ${track("cta_click", ' data-where="waitlist"')}>Quero ser avisado</a>`
+            : `<a href="${offerUrl(i)}" class="btn btn-primary" rel="noopener" ${track("checkout_link_click", ` data-days="${pl.days}" data-price="${(pl.cents / 100).toFixed(2)}"`)}>Comprar ${pl.days} dias</a>`}
         </div>`).join("");
   const feats = p.features.map(([ic, t, d]) => `
           <div class="feature-card"><div class="feature-icon">${icon(ic)}</div><h3>${esc(t)}</h3><p>${esc(d)}</p></div>`).join("");
@@ -112,7 +117,7 @@ function productPage(p) {
   const market = p.marketplaces.map(([n, u]) => `<a href="${u}" rel="noopener" ${track("marketplace_click", ` data-marketplace="${esc(n.split(" (")[0].toLowerCase().replace(/ /g, "-"))}"`)}>${esc(n)}</a>`).join("");
   const important = p.important.map((x) => `<li>${esc(x)}</li>`).join("");
 
-  return head({ title: p.title, description: p.description, canonical, ogTitle: p.ogTitle, ogDescription: p.ogDescription, ogImage: ORIGIN + base + p.og, ogW: p.ogW, ogH: p.ogH, theme: p.theme, jsonld }) + `
+  return head({ title: p.title, description: p.description, canonical, ogTitle: p.ogTitle, ogDescription: p.ogDescription, ogImage: ORIGIN + base + p.og, ogW: p.ogW, ogH: p.ogH, theme: p.theme, jsonld, noindex: p.pending }) + `
 <header>
   <a href="#" class="logo" aria-label="${esc(p.name)}"><img src="${base}${p.logo.src}" alt="${esc(p.name)}" width="${p.logo.w}" height="${p.logo.h}"></a>
   <nav class="nav" aria-label="Seções"><a href="#funcionalidades">Funcionalidades</a><a href="#telas">Telas</a><a href="#planos">Planos</a><a href="#faq">Dúvidas</a></nav>
@@ -170,12 +175,12 @@ function productPage(p) {
     <div class="pricing-grid">${plans}
     </div>
     <p class="pricing-note">${p.flow?.pricingNote ?? "O pagamento é processado pela plataforma de venda escolhida (por exemplo, a Hotmart). Depois da confirmação, a Lucksrei ativa a licença manualmente e envia as instruções por e-mail."}</p>
-    <div class="alt-buy">
+    ${p.marketplaces.length ? `<div class="alt-buy">
       <h3>Prefere comprar por outra plataforma?</h3>
       <p>As licenças também estão disponíveis em:</p>
       <div class="alt-links">${market}</div>${p.flow?.altNote ? `
       <p class="pricing-note">${p.flow.altNote}</p>` : ""}
-    </div>
+    </div>` : ""}
   </section>
 
   <section class="info-section" id="como-funciona">
@@ -194,8 +199,8 @@ function productPage(p) {
         </div>
         <div class="info-box">
           <h3>Onde usar</h3>
-          <p>Acesse pelo navegador no computador, Android ou iPhone, sem instalar nada: <a href="${p.appUrl}" rel="noopener" ${track("app_link_click")}>${p.appUrl.replace("https://", "")}</a> (endereço de acesso do sistema, para quem já tem conta).</p>
-          <p class="info-p">${p.store ? `Aplicativos: <a href="${p.store.android}" rel="noopener" ${track("store_click", ' data-store="google-play"')}>Google Play</a> · <a href="${p.store.ios}" rel="noopener" ${track("store_click", ' data-store="app-store"')}>App Store</a>` : "Aplicativos para Android e iPhone: em breve nas lojas."}</p>
+          ${p.appUrl ? `<p>Acesse pelo navegador no computador, Android ou iPhone, sem instalar nada: <a href="${p.appUrl}" rel="noopener" ${track("app_link_click")}>${p.appUrl.replace("https://", "")}</a> (endereço de acesso do sistema, para quem já tem conta).</p>` : ""}
+          <p class="info-p">${p.store ? `Aplicativos: <a href="${p.store.android}" rel="noopener" ${track("store_click", ' data-store="google-play"')}>Google Play</a>${p.store.ios ? ` · <a href="${p.store.ios}" rel="noopener" ${track("store_click", ' data-store="app-store"')}>App Store</a>` : " (versão para iPhone em breve)"}` : "Aplicativos para Android e iPhone: em breve nas lojas."}</p>
           <h3 class="h3-gap">Informações importantes</h3>
           <ul>${important}</ul>
         </div>
@@ -305,7 +310,7 @@ const csp = "default-src 'self'; script-src 'self' https://www.googletagmanager.
 const files = {
   "index.html": indexPage(),
   "404.html": notFound,
-  ...Object.fromEntries(PRODUCTS.map((p) => [`${p.slug}/index.html`, productPage(p)])),
+  ...Object.fromEntries(ALL.map((p) => [`${p.slug}/index.html`, productPage(p)])),
   "robots.txt": `User-agent: *\nAllow: /\n\nSitemap: ${ORIGIN}/sitemap.xml\n`,
   "sitemap.xml": `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${["/", ...PRODUCTS.map((p) => `/${p.slug}/`)].map((u) => `  <url><loc>${ORIGIN}${u}</loc></url>`).join("\n")}\n</urlset>\n`,
   "_headers": `# Headers of the sistemas.lucksrei.com Worker. To enable GA4/Google Ads/Meta Pixel, see docs/systems/TRACKING.md (CSP additions are listed there).
