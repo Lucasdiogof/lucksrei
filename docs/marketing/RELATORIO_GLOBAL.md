@@ -5,9 +5,9 @@ Atualizado: 08/12/2026. Estado: **rascunhos prontos, nada ativo, nenhum gasto no
 ## 1. Orçamento (teto global R$ 500, rateio por produto; vale para investimentos futuros salvo alteração expressa do dono)
 | Produto | % | R$ | Plataforma | Consumido | Saldo | Resultado | CAC | Receita | ROI |
 |---|---|---|---|---|---|---|---|---|---|
-| AprovAura | 70 | 350 (112 ENEM + 98 concursos + 70 otimização + 70 reserva) | Meta | 0 | 350 | — | — | — | — |
+| AprovAura | 70 | 350 (210 validação + 70 otimização + 70 reserva) | Meta | 0 | 350 | — | — | — | — |
 | Beard System | 10 | 50 | Meta (Instagram) | 0 | 50 | — | — | — | — |
-| Tech System | 10 | 50 | a decidir (Google pesquisa x Meta) | 0 | 50 | — | — | — | — |
+| Tech System | 10 | 50 | Meta (Google só em 2ª rodada, ver PESQUISA_CONCORRENTES_PALAVRAS_CHAVE.md) | 0 | 50 | — | — | — | — |
 | Pata System | 10 | 50 | Meta (Instagram + Facebook) | 0 | 50 | — | — | — | — |
 "—" = sem dado (não é zero). Gastos antigos fora desta conta: Beard R$ 80,23 e StockPort R$ 19,23 (testes pausados de nov/2026, conta Lucksrei Systems — Ads) e R$ 105 em Google (`bd-search1`, nov/2026). Verba de um produto nunca migra para outro automaticamente.
 
@@ -27,14 +27,15 @@ Criativo atual dos 3 sistemas: imagem OG oficial de cada página (1200x628), tex
 - Receita dos sistemas só vem da Hotmart (transação aprovada); o site registra interações, nunca conversão.
 - AprovAura: ver `aura/docs/marketing/OPERACAO_AQUISICAO_R500.md` (assinantes pagos ainda não atribuíveis até AAB com marcos + migration `0400`).
 
-## 4. Bloqueios que dependem do dono
-1. **Hotmart x "não usar marketplaces":** as páginas de Beard/Tech/Pata terminam em checkout Hotmart. Confirmar que a regra vale só para anúncios (não para o checkout da página). Se valer para o checkout, falta outro meio de cobrança.
-2. **Pata:** anúncio para `/pata/` hoje leva a lista de espera. Autorizar "Finalizar cadastro" da Hotmart e, após aprovação, ligar os checkouts (e republicar).
-3. **Pages:** só existe Page do Beard e da AprovAura; Tech e Pata usam a Page "Lucksrei" no rascunho. Criar Pages próprias ou aceitar.
-4. **Caixa/pagamento:** R$ 500 pré-pagos na conta Systems (pelo que consta; conferir no Faturamento); conta AprovAura — Ads sem pagamento (AprovAura está no guarda-chuva Systems).
-5. **AprovAura:** artes novas (cr01–cr04) e anúncios; AAB 1.4.0 com marcos de funil e migrations `0300`/`0400`; menores de idade (16–24) exigem texto adequado.
-6. **Tech — Google x Meta:** não há dados de palavra-chave nesta rodada; decidir entre testar pesquisa Google (R$ 50, intenção de busca) ou Meta. O CLAUDE.md do Tech proíbe tráfego pago sem autorização expressa; esta instrução é considerada preparação em rascunho, ativação só com ok final.
-7. Implantar o ajuste de mensuração (deploy do Worker) e commitar as mudanças locais do repositório `lucksrei`.
+## 4. Estado e bloqueios (atualizado 08/12, decisões do dono incorporadas)
+Decisões vigentes: AprovAura -> Google Play/App Store/web, sem Hotmart/marketplaces. Beard/Tech/Pata -> anúncios SÓ para sistemas.lucksrei.com/<produto>/ (nunca direto à Hotmart; Hotmart segue como cobrança). Pages: AprovAura e Beard próprias; Tech e Pata usam "Lucksrei". Todos em Meta na 1ª rodada. Nada ativado, nenhum gasto. Datas 12–20/01/2027 provisórias.
+Concluído: mensuração corrigida e implantada (tech/pata/bd01/tc01/pt01/cr01-03 reconhecidos; validado em produção por POST /m: visita por produto, campanha, criativo, origem, referrer e clique de checkout; navegador embutido do Claude é filtrado como bot de propósito); migrations AprovAura `0300` (cron 180 dias) e `0400` (marcos paywall/assinatura) aplicadas em produção após ensaio com rollback e validadas (constraint, view, cron, RPC); commits e push; pesquisa de concorrentes/palavras-chave em PESQUISA_CONCORRENTES_PALAVRAS_CHAVE.md; conta Systems: ativa, com forma de pagamento, gasto histórico R$ 99,46 (a API não mostra saldo/limite pré-pago; conferir em Faturamento).
+Bloqueios que dependem do dono:
+1. **Hotmart:** a sessão expirou (pede senha; não posso digitar senha). Entrar de novo no painel; depois finalizo o cadastro do Pata (produto 9185294) e, após aprovação, ligo os checkouts e valido a jornada.
+2. **AprovAura:** o AAB 1.4.0 com marcos de funil precisa ser refeito e publicado na Play (decisão de gerar/publicar AAB é sua); sem ele, assinantes não são atribuíveis. Artes oficiais cr01–cr04 com UI real ainda a produzir.
+3. **Ativação** de qualquer campanha e a data de lançamento: só após criativos oficiais, mensuração e fluxos comerciais validados.
+Anúncios atuais usam a imagem OG provisória; trocar por artes oficiais antes de ativar.
 
 ## 5. Histórico de alterações
 - 08/12: rateio 70/10/10/10 definido pelo dono; AprovAura campanha 350 → 210 (fase 1); anúncios cr01 criados em rascunho para Beard, Tech e Pata; landing Pata publicada em pré-venda; produto Hotmart Pata em rascunho; ajuste local de mensuração (não implantado).
+- 08/12 (decisões): mensuração implantada (Worker de90cd5b) e validada; commits e8bc0d6/38b2a67/c262766 no main; migrations Aura 0300/0400 aplicadas; teto AprovAura R$350 = 210/70/70; Hotmart travada por login expirado.
