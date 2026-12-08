@@ -226,7 +226,7 @@ export const PRODUCTS = [
   {
     // pending: true = page is generated (noindex) but kept out of the catalog, nav and sitemap, and the plan buttons are not purchase links.
     // To go live: create the Hotmart product, then set checkout + offers (30/90/180/365, same order as PLANS), drop `pending`, and add the tests in tests/systems.test.js.
-    slug: "pata", theme: "pata", name: "Pata System", pending: true,
+    slug: "pata", theme: "pata", name: "Pata System",
     tagline: "Gestão completa para pet shops",
     audience: "Pet shops e banho e tosa",
     store: { android: "https://play.google.com/store/apps/details?id=com.lucksrei.pata_system" },
@@ -286,7 +286,6 @@ export const PRODUCTS = [
       "A compra não inclui código-fonte ou personalização exclusiva."
     ],
     accessWho: "a conta do seu pet shop",
-    flow: { pricingNote: "As vendas do Pata System ainda não foram abertas. Use o botão para pedir o aviso de abertura ou fale com a equipe pelo e-mail pata@lucksrei.com." },
     faq: [
       ["O que é o Pata System?", "É um sistema de gestão para pet shops e banho e tosa. Reúne agenda, atendimentos, clientes e pets, serviços, vendas, caixa, estoque com lotes e validade, financeiro, relatórios, equipe e permissões."],
       ...COMMON_FAQ_PAY,

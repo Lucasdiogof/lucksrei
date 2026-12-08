@@ -12,7 +12,8 @@ cp.execFileSync(process.execPath, [path.join(root, "tools/systems/build.mjs"), "
 
 var plans = {
   beard: { base: "M108332227C", offs: { 30: "v3744m8m", 90: "266mk4ak", 180: "6swonc53", 365: "ohpz770b" } },
-  tech: { base: "G108540478S", offs: { 30: "9sd1hisj", 90: "uw2vrhwa", 180: "26y1jwtc", 365: "tqbkw02l" } }
+  tech: { base: "G108540478S", offs: { 30: "9sd1hisj", 90: "uw2vrhwa", 180: "26y1jwtc", 365: "tqbkw02l" } },
+  pata: { base: "T108849764Y", offs: { 30: "zvfz3lfs", 90: "ns994f27", 180: "ytt9uf3n", 365: "1egl1j0e" } }
 };
 var prices = { 30: "R$ 29,90", 90: "R$ 79,90", 180: "R$ 149,90", 365: "R$ 269,90" };
 var perDay = { 30: "R$ 1,00", 90: "R$ 0,89", 180: "R$ 0,83", 365: "R$ 0,74" };
@@ -29,7 +30,7 @@ Object.keys(plans).forEach(function (slug) {
   assert.strictEqual((html.match(/pay\.hotmart\.com/g) || []).length, 8, slug + ": 4 links + 4 JSON-LD offers");
   assert(html.indexOf('rel="canonical" href="https://sistemas.lucksrei.com/' + slug + '/"') > -1, slug + " canonical");
   assert.strictEqual((html.match(/<h1>/g) || []).length, 1, slug + " one h1");
-  assert(html.indexOf("Prefere comprar por outra plataforma?") > -1, slug + " alt platforms");
+  assert.strictEqual(html.indexOf("Prefere comprar por outra plataforma?") > -1, slug !== "pata", slug + " alt platforms (Pata is Hotmart-only)");
   assert(html.indexOf("renovação automática") > -1 && html.indexOf("ativação") > -1, slug + " payment rules");
   assert.strictEqual(html.indexOf('href="https://beard.lucksrei.com"') > -1, slug === "beard", slug + " app url only on its own page");
   assert.strictEqual(html.indexOf('href="https://tech.lucksrei.com"') > -1, slug === "tech", slug + " tech app url only on its own page");
@@ -76,7 +77,7 @@ assert(/class="lead">[^<]*comissões/.test(read("beard/index.html")), "beard: he
   var hero = read(s + "/index.html").split('<section class="hero">')[1].split("</section>")[0];
   assert(hero.indexOf('loading="lazy"') === -1 && hero.indexOf('fetchpriority="high"') > -1, s + " hero image eager");
 });
-assert.strictEqual(read("sitemap.xml").split("<loc>").length, 4, "sitemap has 3 urls");
+assert.strictEqual(read("sitemap.xml").split("<loc>").length, 5, "sitemap has 4 urls");
 assert(read("robots.txt").indexOf("Sitemap: https://sistemas.lucksrei.com/sitemap.xml") > -1, "robots");
 assert(read("_headers").indexOf("script-src 'self' https://www.googletagmanager.com https://connect.facebook.net;") > -1 && read("_headers").indexOf("unsafe-inline") === -1, "strict CSP");
 var cfgSrc = read("assets/js/tracking-config.js");
@@ -159,16 +160,12 @@ assert.strictEqual(u.searchParams.get("off"), "v3744m8m", "offer preserved");
 // StockPort withdrawn (2026-11-13): no page, no link, no sitemap entry.
 assert(!fs.existsSync(path.join(S, "stockport/index.html")), "stockport page removed");
 ["index.html", "beard/index.html", "404.html", "sitemap.xml"].forEach(function (f) { assert(!/stockport|Y108188423I/i.test(read(f)), f + ": no StockPort reference"); });
-// Pata System (pending, no Hotmart product yet): page exists but is noindex, has no purchase links, and stays out of catalog/sitemap/other pages.
+// Pata System (on sale since Hotmart approval, 2026-12-08): purchase links are covered by `plans`; here only what is specific to it.
 var pata = read("pata/index.html");
-assert(pata.indexOf('<meta name="robots" content="noindex">') > -1, "pata: noindex while pending");
-assert(!/pay\.hotmart|checkout_link_click|"offers"/.test(pata), "pata: no purchase links or offers while pending");
 assert.strictEqual((pata.match(/<h1>/g) || []).length, 1, "pata: one h1");
 [30, 90, 180, 365].forEach(function (d) { assert(pata.indexOf(prices[d]) > -1, "pata price " + d); });
-assert(pata.indexOf("pata@lucksrei.com") > -1 && pata.indexOf("Quero ser avisado") > -1, "pata: waitlist by e-mail");
 assert(!/beard|barbear|tech system/i.test(pata.slice(0, pata.indexOf("<footer"))), "pata: no other product's name outside the footer links");
 ["pata/index.html"].forEach(function (f) { ["mais vendido", "mais popular", "depoimento", "clientes satisfeitos", "garantia de resultado"].forEach(function (t) { assert(read(f).toLowerCase().indexOf(t) === -1, f + ": termo proibido " + t); }); });
-["index.html", "sitemap.xml", "beard/index.html", "tech/index.html"].forEach(function (f) { assert(read(f).indexOf("/pata/") === -1, f + ": pata not listed yet"); });
 ["logo.webp", "hero.webp", "hero-phone.webp", "og.png", "agenda.webp", "atendimentos.webp", "pets.webp", "vendas.webp", "estoque.webp", "financeiro.webp", "relatorios.webp", "equipe.webp"].forEach(function (n) {
   assert(fs.existsSync(path.join(root, "assets/img/pata", n)) && fs.existsSync(path.join(S, "assets/img/pata", n)), "pata asset " + n);
 });
