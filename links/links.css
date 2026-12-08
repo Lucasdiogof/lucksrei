@@ -39,3 +39,4 @@ details.pl{margin-top:10px;border:1px solid var(--bd);border-radius:12px;backgro
 details.pl .plans,details.pl .note{margin-left:16px;margin-right:16px}details.pl .note{padding-bottom:14px}
 @media (prefers-reduced-motion:reduce){.chev{transition:none}}
 details.pl .plans{width:auto}
+details.app{scroll-margin-top:16px}
