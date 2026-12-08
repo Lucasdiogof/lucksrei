@@ -25,3 +25,6 @@ h2{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold
 .row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 footer{margin-top:34px;text-align:center;font-size:13px;color:var(--dim)}
 footer a{color:var(--dim)}
+
+.ph{display:flex;align-items:center;gap:14px;margin-bottom:12px}.ph img{width:56px;height:56px;border-radius:14px;flex:none;background:#000}.ph h3{margin:0}.ph .sub{margin:2px 0 0}.status{margin:0 0 6px;padding:10px 12px;border:1px dashed var(--gold);border-radius:12px;color:var(--gold2);font-size:14px}
+.row{margin-top:2px}
