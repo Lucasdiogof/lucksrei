@@ -301,6 +301,91 @@ ${footer(productNav)}
 ` + foot("");
 }
 
+const WA_PROF = "https://wa.me/5562982795032?text=" + encodeURIComponent("Olá! Sou professor(a) e quero ser parceiro(a) do AprovAura.");
+const MAIL_PROF = `mailto:${SUPPORT_EMAIL}?subject=${encodeURIComponent("Parceria de professor - AprovAura")}&body=${encodeURIComponent("Olá! Sou professor(a) e quero ser parceiro(a) do AprovAura.\n\nNome:\nMatéria / curso:\nQuantos alunos você atende:\nCidade:")}`;
+
+function professoresPage() {
+  const canonical = ORIGIN + "/professores/";
+  const cta = (where) => `<a class="btn btn-primary" href="${WA_PROF}" target="_blank" rel="noopener" data-track="cta_click" data-product="aprovaura-prof" data-where="${where}-whatsapp">Quero meu acesso pelo WhatsApp</a><a class="btn btn-ghost" href="${MAIL_PROF}" data-track="cta_click" data-product="aprovaura-prof" data-where="${where}-email">Enviar e-mail</a>`;
+  const logo = `<img src="/assets/img/aprovaura/logo.webp" alt="AprovAura" width="560" height="153">`;
+  return head({
+    title: "Seja professor parceiro do AprovAura | Lucksrei",
+    description: "Inscreva-se como professor parceiro do AprovAura: Premium grátis, painel para acompanhar seus alunos e 50% do valor líquido das assinaturas, com repasse por Pix todo dia 1º.",
+    canonical, ogTitle: "Seja professor parceiro do AprovAura", ogDescription: "50% do valor líquido das assinaturas dos seus alunos, repasse por Pix todo dia 1º e painel do professor.",
+    ogImage: ORIGIN + "/assets/ads/aprovaura/prof-01.jpg", ogW: 1122, ogH: 1402, theme: "lucksrei", noindex: true,
+    jsonld: { "@context": "https://schema.org", "@type": "WebPage", name: "Professor parceiro do AprovAura", url: canonical }
+  }) + `
+<header>
+  <a href="#topo" class="logo" aria-label="AprovAura">${logo}</a>
+  <a href="#contato" class="btn btn-primary">Quero ser parceiro</a>
+</header>
+
+<main id="conteudo">
+  <section class="hero-band" id="topo">
+    <div class="hero hero-institutional">
+      <div class="hero-content">
+        <p class="eyebrow">AprovAura para professores</p>
+        <h1>Seja professor parceiro do AprovAura: Premium grátis, painel dos seus alunos e 50% de comissão.</h1>
+        <p class="lead">O AprovAura é um app de estudos para ENEM, vestibulares e concursos, com mais de 20.000 questões comentadas, simulados, redação e revisão de erros. Basta se inscrever: a gente envia seu acesso ao painel do professor para você acompanhar seus alunos, libera o Premium para você e, a cada aluno vinculado que assina, você recebe 50% do valor líquido.</p>
+        <div class="hero-actions">${cta("hero")}</div>
+      </div>
+      <div class="hero-products" aria-label="Destaques do AprovAura">
+        <div class="hero-product"><span>Banco de questões</span><b>Mais de 20.000 questões comentadas</b></div>
+        <div class="hero-product"><span>Treino completo</span><b>Simulados, redação e revisão de erros</b></div>
+        <div class="hero-product"><span>Acompanhamento</span><b>Progresso por matéria e por objetivo</b></div>
+        <div class="hero-product"><span>Onde usar</span><b>Android, iOS e Web</b></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="info-section" id="como-funciona">
+    <div class="container">
+      <div class="section-title"><h2>Tudo sobre a parceria</h2><p>O que o aluno tem no app, o que você acompanha e quanto você recebe.</p></div>
+      <div class="info-grid">
+        <div class="info-box"><h3>O que o aluno tem no app</h3>
+          <ul><li>Mais de 20.000 questões comentadas, organizadas por matéria e tópico.</li><li>Simulados e modo prova.</li><li>Redação com temas, editor e correção.</li><li>Revisão de erros para estudar o que ainda falta.</li><li>Progresso por matéria e por objetivo (ENEM, vestibulares e concursos).</li></ul>
+        </div>
+        <div class="info-box"><h3>O que você acompanha</h3>
+          <ul><li>Painel do professor com alunos vinculados, assinaturas ativas, comissões e histórico.</li><li>Estatísticas de desempenho dos alunos que optaram por compartilhar com você.</li><li>Link pessoal para divulgar aos seus alunos.</li></ul>
+          <p>O compartilhamento é sempre opcional e só com as autorizações aplicáveis (para menores, autorização do responsável). Você nunca vê redação completa, senhas, dados financeiros ou respostas individuais desnecessárias. O aluno pode revogar quando quiser.</p>
+        </div>
+        <div class="info-box"><h3>O que você ganha</h3>
+          <ul><li>Premium do AprovAura liberado para você, professor.</li><li>Acesso ao painel do professor, enviado por nós assim que você se inscreve.</li><li>50% do valor líquido de cada assinatura Premium paga pelos alunos vinculados.</li><li>Repasse por Pix todo dia 1º, sem valor mínimo.</li></ul>
+          <p>O valor líquido depende das taxas da plataforma de pagamento e de impostos, e não há garantia de quantos alunos assinam.</p>
+        </div>
+        <div class="info-box"><h3>Como funciona o vínculo</h3>
+          <ol><li>Inscreva-se pelo WhatsApp ou por e-mail, é só mandar seu nome e sua matéria.</li><li>A gente envia seu acesso ao painel e libera o seu Premium.</li><li>O aluno acessa pelo seu link ou escolhe seu nome no cadastro. Também pode fazer isso depois, em Minha conta &gt; Professor indicador.</li><li>Você acompanha seus alunos no painel e as assinaturas Premium deles passam a ser associadas a você.</li></ol>
+        </div>
+      </div>
+      <p class="soon">O AprovAura não promete aprovação em prova.</p>
+    </div>
+  </section>
+
+  <section class="support" id="contato">
+    <div class="container">
+      <div class="section-title"><h2>Quero meu acesso de professor</h2><p>Mande seu nome, sua matéria e quantos alunos você atende. A gente responde com o seu acesso.</p></div>
+      <div class="hero-actions">${cta("contato")}</div>
+      <div class="alt-links"><a href="mailto:${SUPPORT_EMAIL}">${SUPPORT_EMAIL}</a><a href="${LEGAL.terms}">Termos de uso</a><a href="${LEGAL.privacy}">Privacidade</a></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-content">
+    <div class="footer-brand">${logo}</div>
+    <p>Parceria para professores.</p>
+    <nav class="footer-links" aria-label="Rodapé">
+      <a href="${LEGAL.support}">Suporte</a>
+      <a href="${LEGAL.terms}">Termos</a>
+      <a href="${LEGAL.privacy}">Privacidade</a>
+      <a href="mailto:${SUPPORT_EMAIL}">${SUPPORT_EMAIL}</a>
+    </nav>
+    <div class="copyright">© 2026 Lucksrei. AprovAura é um produto Lucksrei. Todos os direitos reservados.</div>
+  </div>
+</footer>
+` + foot("");
+}
+
 const notFound = head({ title: "Página não encontrada | Lucksrei Systems", description: "Página não encontrada.", canonical: ORIGIN + "/", ogTitle: "Lucksrei Systems", ogDescription: "Sistemas de gestão", ogImage: ORIGIN + "/assets/img/lucksrei/og.jpg", ogW: 1200, ogH: 630, theme: "lucksrei", jsonld: {} }).replace('<link rel="canonical" href="' + ORIGIN + '/">', '<meta name="robots" content="noindex">') + `
 <header><a href="/" class="logo" aria-label="Lucksrei Systems"><img src="/assets/img/lucksrei/lucksrei-sm.webp" alt="Lucksrei" width="140" height="30"><span class="logo-text">Systems</span></a></header>
 <main id="conteudo" class="nf"><h1>Página não encontrada</h1><p>O endereço não existe. Veja os sistemas disponíveis.</p><p><a class="btn btn-primary" href="/">Ir para o catálogo</a></p></main>
@@ -310,6 +395,7 @@ const csp = "default-src 'self'; script-src 'self' https://www.googletagmanager.
 const files = {
   "index.html": indexPage(),
   "404.html": notFound,
+  "professores/index.html": professoresPage(),
   ...Object.fromEntries(ALL.map((p) => [`${p.slug}/index.html`, productPage(p)])),
   "robots.txt": `User-agent: *\nAllow: /\n\nSitemap: ${ORIGIN}/sitemap.xml\n`,
   "sitemap.xml": `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${["/", ...PRODUCTS.map((p) => `/${p.slug}/`)].map((u) => `  <url><loc>${ORIGIN}${u}</loc></url>`).join("\n")}\n</urlset>\n`,

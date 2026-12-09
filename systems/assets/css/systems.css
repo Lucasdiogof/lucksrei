@@ -200,3 +200,7 @@ footer{background:var(--bar);color:#fff;padding:3.5rem 2rem 2rem;text-align:cent
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.pricing-card,.feature-card,.product-card{transform:none!important}}
 
 @media (min-width:641px){.sticky-cta{display:none!important}}
+
+.support .hero-actions{justify-content:center;margin-bottom:1.5rem}
+.footer-brand{margin:0 auto 1rem;width:210px;max-width:60%}
+.footer-brand img{display:block;width:100%;height:auto}
