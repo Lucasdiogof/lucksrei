@@ -2514,6 +2514,22 @@
             1280
           ]
         }
+      },
+      "study-trails": {
+        "locales": ["pt-BR", "en", "es"],
+        "dims": {"pt-BR": [576, 1280], "en": [576, 1280], "es": [576, 1280]}
+      },
+      "flash-hub": {
+        "locales": ["pt-BR", "en", "es"],
+        "dims": {"pt-BR": [576, 1280], "en": [576, 1280], "es": [576, 1280]}
+      },
+      "flash-subjects": {
+        "locales": ["pt-BR", "en", "es"],
+        "dims": {"pt-BR": [576, 1280], "en": [576, 1280], "es": [576, 1280]}
+      },
+      "flash-topics": {
+        "locales": ["pt-BR", "en", "es"],
+        "dims": {"pt-BR": [576, 1280], "en": [576, 1280], "es": [576, 1280]}
       }
     },
     "blocks": {
@@ -2571,6 +2587,12 @@
         "sub-como-funciona",
         "sub-cancelar",
         "sub-cancelada"
+      ],
+      "j8": [
+        "study-trails",
+        "flash-hub",
+        "flash-subjects",
+        "flash-topics"
       ]
     }
   },
