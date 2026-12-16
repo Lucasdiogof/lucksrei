@@ -183,6 +183,7 @@
   "home.sobre.h2": "Desarrollador móvil, con foco en Flutter",
   "home.sobre.p2": "Trabajo con Flutter desde 2019, en apps Android e iOS, con Clean Architecture, pruebas y BLoC/Cubit. Mi trabajo no se queda en la interfaz: también me ocupo de la integración con el backend, los datos offline, los flavors, el pipeline de build y la publicación en las tiendas. También participé en la migración de apps nativas a Flutter.",
   "home.sobre.p3": "Pasé por fintech, agrotech, sistemas de gobierno y productos propios. Antes del móvil trabajé con backend y web en Java, lo que me ayuda a pensar la app junto con la API, la base de datos y la publicación.",
+  "home.sobre.p4": "Además de las apps Flutter, construyo productos digitales completos por mi cuenta: backends en Supabase y Cloudflare, sistemas de gestión multiempresa, plataformas white label, pagos y suscripciones, funciones con IA y los pipelines de datos que las sustentan, todos publicados y mantenidos en producción. Estoy abierto a oportunidades en España (presencial, híbrido o remoto), incluida la reubicación.",
   "home.sobre.span1": "Sobre mí",
 
   /* ---- apps ---- */
