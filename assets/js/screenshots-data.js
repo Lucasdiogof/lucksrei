@@ -22,6 +22,18 @@
   var BASE = "/assets/img";
   var DATA = 
 {
+  "fanhubclubs": {
+    "dir": "fan-hub-clubs",
+    "slots": {
+      "vilanova-home": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [738,1640], "en": [738,1640], "es": [738,1640] } },
+      "vilanova-arena": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [738,1640], "en": [738,1640], "es": [738,1640] } },
+      "bragantino-home": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [738,1640], "en": [738,1640], "es": [738,1640] } },
+      "bragantino-arena": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [738,1640], "en": [738,1640], "es": [738,1640] } },
+      "novorizontino-home": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [738,1640], "en": [738,1640], "es": [738,1640] } },
+      "novorizontino-arena": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [738,1640], "en": [738,1640], "es": [738,1640] } }
+    },
+    "blocks": {}
+  },
   "fanhub": {
     "dir": "fan-hub",
     "slots": {
