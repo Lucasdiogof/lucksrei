@@ -108,6 +108,7 @@ Internal notes, in Portuguese:
 - [docs/security.md](docs/security.md): API surface, limits, headers, Turnstile, rollback
 - [docs/visitor-analytics.md](docs/visitor-analytics.md): visitor counting and the map
 - [docs/hero-v3.md](docs/hero-v3.md): the pixel-art hero scene
+- [docs/lucksrei-2.0-inventario.md](docs/lucksrei-2.0-inventario.md): project inventory, published figures with sources and dates, pending items (Portuguese)
 
 ## License
 
