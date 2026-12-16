@@ -1572,16 +1572,10 @@
         "history"
       ],
       "j4": [
-        "central",
-        "clubs",
-        "club-detail",
-        "players",
-        "player-detail",
         "playstyles",
         "chemistry",
         "evolutions",
-        "controls",
-        "market"
+        "controls"
       ],
       "j5": [
         "account",
