@@ -1247,7 +1247,7 @@
   "journey.jardimfeliz.4.intro": "A catalog of plants and 114 foods, three games to learn and a calendar with the next care tasks.",
   "jardimfeliz.crumb": "<a href=\"/\">Lucksrei</a> / <a href=\"/#projetos\">Projects</a> / Jardim Feliz",
   "jardimfeliz.lead": "Care for your plants at your own pace: build your garden, understand each plant's signs, identify species from a photo and follow care on the calendar.",
-  "jardimfeliz.overview": "Jardim Feliz helps plant lovers not forget a thing. Each plant becomes a character with its own mood; the app suggests what to check and when, helps you understand symptoms and keeps photos, measurements and notes in the journal. It also has a plant and food catalog, learning games and the weather forecast for your city. It runs in the browser (installable as an app) and keeps working offline after the first visit. No ads and no tracking.",
+  "jardimfeliz.overview": "Jardim Feliz helps plant lovers not forget a thing. Each plant becomes a character with its own mood; the app suggests what to check and when, helps you understand symptoms and keeps photos, measurements and notes in the journal. It also has a plant and food catalog, learning games and the weather forecast for your city. Available on Google Play, the App Store and the web (installable as an app), it keeps working offline, with an optional account for backup and sync. No ads and no tracking.",
   "jardimfeliz.f1": "<strong>My Garden</strong>All your plants in one place, each with its own character and mood.",
   "jardimfeliz.f2": "<strong>Plant page</strong>Soil check, watering log, next check, routines and history.",
   "jardimfeliz.f3": "<strong>Plant health</strong>Mark the symptoms, answer a few questions and understand the possible causes, with care guidance.",
@@ -1258,7 +1258,7 @@
   "jardimfeliz.f8": "<strong>Calendar and reminders</strong>Next care tasks, routines and the weather forecast for your city.",
   "jardimfeliz.f9": "<strong>Works offline</strong>Installable in the browser and usable without internet after the first visit.",
   "jardimfeliz.f10": "<strong>Privacy</strong>No ads, no advertising identifiers and no tracking across apps.",
-  "jardimfeliz.disclosure": "Jardim Feliz is educational and does not replace agronomic advice. The screens show the app in this page's language, with sample plants.",
+  "jardimfeliz.disclosure": "Jardim Feliz is educational and does not replace agronomic advice. The screens show the app in this page's language, with sample plants. A community module (feed, profiles and moderation) is built but not enabled in the published app.",
   "jardimfeliz.nav": "<a class=\"btn btn-ghost\" href=\"/projects/busaogyn/\">← BusãoGyn</a> <a class=\"btn btn-primary\" href=\"/apps/\">All apps →</a>",
   "busaogyn.logo_alt": "BusãoGyn logo: a green bus inside a ring with a map pin",
 };

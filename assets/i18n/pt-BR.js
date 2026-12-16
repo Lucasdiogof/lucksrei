@@ -1247,7 +1247,7 @@
   "journey.jardimfeliz.4.intro": "Catálogo de plantas e de 114 alimentos, três jogos para aprender e o calendário com os próximos cuidados.",
   "jardimfeliz.crumb": "<a href=\"/\">Lucksrei</a> / <a href=\"/#projetos\">Projetos</a> / Jardim Feliz",
   "jardimfeliz.lead": "Cuide das suas plantas no seu ritmo: monte o seu jardim, entenda os sinais de cada planta, identifique espécies por foto e acompanhe os cuidados no calendário.",
-  "jardimfeliz.overview": "O Jardim Feliz ajuda quem gosta de plantas a não esquecer de nada. Cada planta vira um personagem com humor próprio; o app sugere o que verificar e quando, ajuda a entender sintomas e guarda fotos, medidas e anotações no diário. Também traz catálogo de plantas e alimentos, jogos educativos e a previsão do tempo da sua cidade. Funciona no navegador (instalável como app) e continua funcionando sem internet depois do primeiro acesso. Sem anúncios e sem rastreamento.",
+  "jardimfeliz.overview": "O Jardim Feliz ajuda quem ama plantas a não esquecer de nada. Cada planta vira um personagem com humor próprio; o app sugere o que verificar e quando, ajuda a entender sintomas e guarda fotos, medidas e anotações no diário. Também tem catálogo de plantas e alimentos, jogos para aprender e a previsão do tempo da sua cidade. Disponível no Google Play, na App Store e na web (instalável como app), continua funcionando offline, com conta opcional para backup e sincronização. Sem anúncios e sem rastreamento.",
   "jardimfeliz.f1": "<strong>Meu Jardim</strong>Todas as suas plantas em um só lugar, cada uma com personagem e humor próprios.",
   "jardimfeliz.f2": "<strong>Ficha da planta</strong>Verificação de solo, registro de rega, próxima verificação, rotinas e histórico.",
   "jardimfeliz.f3": "<strong>Saúde da planta</strong>Marque os sintomas, responda algumas perguntas e entenda as possíveis causas, com orientações de cuidado.",
@@ -1258,7 +1258,7 @@
   "jardimfeliz.f8": "<strong>Calendário e lembretes</strong>Próximos cuidados, rotinas e a previsão do tempo da sua cidade.",
   "jardimfeliz.f9": "<strong>Funciona offline</strong>Instalável no navegador e utilizável sem internet depois do primeiro acesso.",
   "jardimfeliz.f10": "<strong>Privacidade</strong>Sem anúncios, sem identificadores de publicidade e sem rastreamento entre apps.",
-  "jardimfeliz.disclosure": "O Jardim Feliz é educativo e não substitui orientação agronômica. As telas mostram o app no idioma desta página, com plantas de exemplo.",
+  "jardimfeliz.disclosure": "O Jardim Feliz é educativo e não substitui orientação agronômica. As telas mostram o app no idioma desta página, com plantas de exemplo. Um módulo de comunidade (feed, perfis e moderação) está desenvolvido, mas não está ativado no app publicado.",
   "jardimfeliz.nav": "<a class=\"btn btn-ghost\" href=\"/projects/busaogyn/\">← BusãoGyn</a> <a class=\"btn btn-primary\" href=\"/apps/\">Todos os apps →</a>",
   "busaogyn.logo_alt": "Logo do BusãoGyn: um ônibus verde dentro de um anel com um pin de mapa",
 };
