@@ -196,9 +196,9 @@
   /* ---- apps ---- */
   "apps.a11y.div_arialabel1": "Filtrar aplicaciones",
   "apps.case": "Ver case study →",
-  "apps.case_aria": "Ver el case study de {name}",
+  "apps.case_aria": "Ver case study: {name}",
   "apps.page": "Ver página del producto →",
-  "apps.page_aria": "Ver la página del producto {name}",
+  "apps.page_aria": "Ver página del producto: {name}",
   "apps.downloads": "descargas",
   "apps.ecosystem": "Ecosistema Cooper Pay",
   "apps.filter.all": "Todos",

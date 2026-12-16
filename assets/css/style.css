@@ -851,7 +851,7 @@ main > [data-legal] .legal-body .legal-sec > h2{ margin-top: 0; }
 .apps-filter:hover{ color: var(--text); }
 .apps-filter:focus-visible{ outline: none; color: var(--accent); }
 .apps-filter[aria-pressed="true"]{ color: var(--text); }
-.apps-filter[aria-pressed="true"] .count{ color: var(--accent); }
+.apps-filter[aria-pressed="true"] .count{ color: var(--text); }
 /* barra única que desliza; ponta cortada no ângulo do L da logo */
 .apps-bar{
   position: absolute; left: 0; bottom: -1px; height: 3px; background: var(--accent); pointer-events: none;
