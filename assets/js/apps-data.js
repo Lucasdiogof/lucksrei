@@ -28,7 +28,7 @@
  * Nenhum número de downloads/avaliação foi confirmado até aqui: tudo null.
  *
  * TOTAIS ESPERADOS (conferidos por tests/apps-data.test.js e no console da página):
- *   own 8 + systems 2 + professional 9 + cooper 20 = 39.
+ *   own 8 + systems 3 + professional 9 + cooper 20 = 40.
  */
 (function () {
   "use strict";
@@ -43,7 +43,7 @@
   }
 
   window.LUCKSREI_APPS = {
-    expected: { own: 8, systems: 2, professional: 9, cooper: 20, total: 39 },
+    expected: { own: 8, systems: 3, professional: 9, cooper: 20, total: 40 },
     featured: ['fan-hub', 'toro', 'iza', 'aprovaura', 'cooper-pay'],
     // textos dos grupos: apps.filter.<id>, apps.group.<id>.title|intro (assets/i18n)
     groups: [{ id: 'own' }, { id: 'systems' }, { id: 'professional' }, { id: 'cooper' }],
@@ -77,10 +77,13 @@
 
       /* ---- Lucksrei Systems: sistemas genéricos para pequenos negócios. Novo sistema = mais um registro group 'systems' (+ logo em assets/img/apps/<id>.webp). Não entram na home. ---- */
       { id: 'beard', name: 'Beard System', subtitle: { en: 'Scheduling, clients, commissions and cash for barbershops', 'pt-BR': 'Agenda, clientes, comissões e caixa para barbearias', es: 'Agenda, clientes, comisiones y caja para barberías' }, group: 'systems', sector: 'management',
-        logo: '/assets/img/apps/beard.webp', platforms: ['android', 'ios', 'web'], androidUrl: 'https://play.google.com/store/apps/details?id=com.lucksrei.beard.system', iosUrl: 'https://apps.apple.com/br/app/beard-system/id6828040621', webUrl: 'https://beard.lucksrei.com',
+        logo: '/assets/img/apps/beard.webp', platforms: ['android', 'ios', 'web'], androidUrl: 'https://play.google.com/store/apps/details?id=com.lucksrei.beard.system', iosUrl: 'https://apps.apple.com/br/app/beard-system/id6828040621', webUrl: 'https://beard.lucksrei.com', pageUrl: '/beard/',
         downloads: null, rating: null, reviewCount: null, technologies: ['Flutter', 'Supabase', 'PostgreSQL', 'RLS'] },
       { id: 'tech', name: 'Tech System', subtitle: { en: 'Repair shop management', 'pt-BR': 'Gestão de Assistências Técnicas', es: 'Gestión de Servicios Técnicos' }, group: 'systems', sector: 'management',
         logo: '/assets/img/apps/tech.webp', platforms: ['android', 'ios', 'web'], androidUrl: 'https://play.google.com/store/apps/details?id=com.lucksrei.tech_system', iosUrl: 'https://apps.apple.com/br/app/tech-system/id6836102371', webUrl: 'https://tech.lucksrei.com', pageUrl: '/tech/',
+        downloads: null, rating: null, reviewCount: null },
+      { id: 'pata', name: 'Pata System', subtitle: { en: 'Pet shop management', 'pt-BR': 'Gestão para pet shops', es: 'Gestión para pet shops' }, group: 'systems', sector: 'management',
+        logo: '/assets/img/apps/pata.webp', platforms: ['android'], androidUrl: 'https://play.google.com/store/apps/details?id=com.lucksrei.pata_system', pageUrl: 'https://sistemas.lucksrei.com/pata/',
         downloads: null, rating: null, reviewCount: null },
 
       /* ---- profissionais (do mais recente para o mais antigo, pelo fim do período) ---- */

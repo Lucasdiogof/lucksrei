@@ -11,9 +11,9 @@ var failures = [];
 function check(ok, msg) { if (!ok) failures.push(msg); }
 function count(g) { return d.apps.filter(function (a) { return a.group === g; }).length; }
 
-check(d.apps.length === 39, "total deve ser 39, é " + d.apps.length);
+check(d.apps.length === 40, "total deve ser 40, é " + d.apps.length);
 check(count("own") === 8, "own deve ser 8, é " + count("own"));
-check(count("systems") === 2, "systems deve ser 2 (Beard + Tech; StockPort retirado em 2026-11-13), é " + count("systems"));
+check(count("systems") === 3, "systems deve ser 3 (Beard + Tech + Pata; StockPort retirado em 2026-11-13), é " + count("systems"));
 check(count("professional") === 9, "professional deve ser 9, é " + count("professional"));
 check(count("cooper") === 20, "cooper deve ser 20, é " + count("cooper"));
 var ids = {};
@@ -35,11 +35,11 @@ d.apps.forEach(function (a) {
   });
 });
 
-// logos publicadas: 39 WebP, todas referenciadas, nenhuma via /src/
-var published = fs.readdirSync(path.join(root, "assets/img/apps")).filter(function (n) { return /\.webp$/.test(n) && n !== "pata.webp"; }); // pata.webp serve só a página /links; o Pata não está no portfólio de apps
-check(published.length === 39, "logos publicadas devem ser 39, são " + published.length);
+// logos publicadas: 40 WebP, todas referenciadas, nenhuma via /src/
+var published = fs.readdirSync(path.join(root, "assets/img/apps")).filter(function (n) { return /\.webp$/.test(n); });
+check(published.length === 40, "logos publicadas devem ser 40, são " + published.length);
 var referenced = d.apps.filter(function (a) { return a.logo; }).map(function (a) { return path.basename(a.logo); });
-check(referenced.length === 39, "apps com logo devem ser 39, são " + referenced.length);
+check(referenced.length === 40, "apps com logo devem ser 40, são " + referenced.length);
 published.forEach(function (n) { check(referenced.indexOf(n) >= 0, "logo publicada sem app: " + n); });
 d.apps.forEach(function (a) {
   if (a.logo && a.group === "cooper") check(path.basename(a.logo, ".webp") === a.id, "logo/id divergem em " + a.id);
