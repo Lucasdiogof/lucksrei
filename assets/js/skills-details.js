@@ -14,9 +14,9 @@
 
   return {
     "go-router": {
-      en: ["Declarative routing for Flutter.","Defines nested routes, URL parameters, redirections and deep-link navigation using Flutter Router APIs.","Declarative navigation in Tabela Fone, Match Queue, Goiás App, La Pelve and AprovAura."],
-      "pt-BR": ["Navegação declarativa no Flutter.","Define rotas aninhadas, parâmetros, redirecionamentos e deep links com as APIs Router do Flutter.","Navegação declarativa no Tabela Fone, Match Queue, Goiás App, La Pelve e AprovAura."],
-      es: ["Navegación declarativa en Flutter.","Define rutas anidadas, parámetros, redirecciones y enlaces profundos con las API Router de Flutter.","Navegación declarativa en Tabela Fone, Match Queue, Goiás App, La Pelve y AprovAura."]
+      en: ["Declarative routing for Flutter.","Defines nested routes, URL parameters, redirections and deep-link navigation using Flutter Router APIs.","Declarative navigation in Tabela Fone, Match Queue, Fan Hub, La Pelve and AprovAura."],
+      "pt-BR": ["Navegação declarativa no Flutter.","Define rotas aninhadas, parâmetros, redirecionamentos e deep links com as APIs Router do Flutter.","Navegação declarativa no Tabela Fone, Match Queue, Fan Hub, La Pelve e AprovAura."],
+      es: ["Navegación declarativa en Flutter.","Define rutas anidadas, parámetros, redirecciones y enlaces profundos con las API Router de Flutter.","Navegación declarativa en Tabela Fone, Match Queue, Fan Hub, La Pelve y AprovAura."]
     },
     "freezed": {
       en: ["Immutable models and unions in Dart.","Generates copyWith, equality, serialization helpers and sealed union-style data models for Dart applications.","Used for models and state handling in Tabela Fone."],
@@ -114,9 +114,9 @@
       es: ["Renderizado open source de mapas vectoriales.","Muestra mapas interactivos con estilos personalizados y capas geográficas.","Utilizado en mapas y ubicación de autobuses de BusãoGyn."]
     },
     "pdf": {
-      en: ["Generate printable application documents.","Creates structured reports, receipts and shareable documents with attention to typography and data integrity.","Printable reports and exports in AGR Fiscal and Goiás App."],
-      "pt-BR": ["Geração de documentos imprimíveis.","Cria relatórios, recibos e documentos compartilháveis com cuidado tipográfico e integridade de dados.","Relatórios e exportações para impressão no AGR Fiscal e Goiás App."],
-      es: ["Generación de documentos imprimibles.","Crea informes, recibos y documentos compartibles cuidando tipografía e integridad de datos.","Informes y exportaciones imprimibles en AGR Fiscal y Goiás App."]
+      en: ["Generate printable application documents.","Creates structured reports, receipts and shareable documents with attention to typography and data integrity.","Printable reports and exports in AGR Fiscal and Fan Hub."],
+      "pt-BR": ["Geração de documentos imprimíveis.","Cria relatórios, recibos e documentos compartilháveis com cuidado tipográfico e integridade de dados.","Relatórios e exportações para impressão no AGR Fiscal e Fan Hub."],
+      es: ["Generación de documentos imprimibles.","Crea informes, recibos y documentos compartibles cuidando tipografía e integridad de datos.","Informes y exportaciones imprimibles en AGR Fiscal y Fan Hub."]
     },
     "webview": {
       en: ["Embedded browser experiences in mobile apps.","Renders external web pages inside the app while handling navigation, permissions and web session isolation.","Used for viewing job portals in OrbiJob."],
@@ -169,9 +169,9 @@
       es: ["Proveedor de dependencias y estado para Flutter.","Paquete de Flutter que expone valores y estado al árbol de widgets y reconstruye solo los widgets que dependen de ellos.","Utilizado para estado de presentación Flutter y exposición de dependencias, incluido el proyecto EMATER-GO Mobi."]
     },
     "clean-architecture": {
-      en: ["Layered architecture with clear boundaries.", "An architecture style that separates presentation, domain and data so business rules do not depend on frameworks, databases or the UI.", "The structure of the Flutter apps at Cooper Tec, Agrosmart and Toro Investimentos, and of the Goiás App (domain, data and presentation layers), keeping features testable and easier to evolve."],
-      "pt-BR": ["Arquitetura em camadas com limites claros.", "Estilo de arquitetura que separa apresentação, domínio e dados para que as regras de negócio não dependam de frameworks, bancos de dados ou da UI.", "A estrutura dos apps Flutter na Cooper Tec, na Agrosmart e na Toro Investimentos, e do Goiás App (camadas de domínio, dados e apresentação), mantendo as features testáveis e mais fáceis de evoluir."],
-      es: ["Arquitectura en capas con límites claros.", "Estilo de arquitectura que separa presentación, dominio y datos para que las reglas de negocio no dependan de frameworks, bases de datos ni de la UI.", "La estructura de las apps Flutter en Cooper Tec, Agrosmart y Toro Investimentos, y de Goiás App (capas de dominio, datos y presentación), manteniendo las features testeables y más fáciles de evolucionar."]
+      en: ["Layered architecture with clear boundaries.", "An architecture style that separates presentation, domain and data so business rules do not depend on frameworks, databases or the UI.", "The structure of the Flutter apps at Cooper Tec, Agrosmart and Toro Investimentos, and of the Fan Hub (domain, data and presentation layers), keeping features testable and easier to evolve."],
+      "pt-BR": ["Arquitetura em camadas com limites claros.", "Estilo de arquitetura que separa apresentação, domínio e dados para que as regras de negócio não dependam de frameworks, bancos de dados ou da UI.", "A estrutura dos apps Flutter na Cooper Tec, na Agrosmart e na Toro Investimentos, e do Fan Hub (camadas de domínio, dados e apresentação), mantendo as features testáveis e mais fáceis de evoluir."],
+      es: ["Arquitectura en capas con límites claros.", "Estilo de arquitectura que separa presentación, dominio y datos para que las reglas de negocio no dependan de frameworks, bases de datos ni de la UI.", "La estructura de las apps Flutter en Cooper Tec, Agrosmart y Toro Investimentos, y de Fan Hub (capas de dominio, datos y presentación), manteniendo las features testeables y más fáciles de evolucionar."]
     },
     solid: {
       en: ["Five principles of object-oriented design.", "Single responsibility, open/closed, Liskov substitution, interface segregation and dependency inversion.", "Guides how I split classes and layers in Dart: small single-purpose classes, abstractions at layer boundaries and dependencies pointing inward, which keeps features testable."],
@@ -199,9 +199,9 @@
       es: ["Hablar con backends por HTTP.","Estilo arquitectónico de servicios web que expone recursos por HTTP, normalmente intercambiando JSON.","Integraciones HTTP y JSON con servicios de backend, incluidas las aplicaciones públicas EMATER-GO Mobi y AGR Fiscal."]
     },
     supabase: {
-      en: ["Open-source backend on top of PostgreSQL.","A backend platform with a Postgres database, authentication, storage and real-time features.","Backend for Match Queue, Goiás App, La Pelve, AprovAura, OrbiJob, Bebômetro and Tabela Fone."],
-      "pt-BR": ["Backend open source sobre PostgreSQL.","Plataforma de backend com banco Postgres, autenticação, storage e recursos em tempo real.","Backend de Match Queue, Goiás App, La Pelve, AprovAura, OrbiJob, Bebômetro e Tabela Fone."],
-      es: ["Backend de código abierto sobre PostgreSQL.","Plataforma de backend con base de datos Postgres, autenticación, storage y funciones en tiempo real.","Backend de Match Queue, Goiás App, La Pelve, AprovAura, OrbiJob, Bebômetro y Tabela Fone."]
+      en: ["Open-source backend on top of PostgreSQL.","A backend platform with a Postgres database, authentication, storage and real-time features.","Backend for Match Queue, Fan Hub, La Pelve, AprovAura, OrbiJob, Bebômetro and Tabela Fone."],
+      "pt-BR": ["Backend open source sobre PostgreSQL.","Plataforma de backend com banco Postgres, autenticação, storage e recursos em tempo real.","Backend de Match Queue, Fan Hub, La Pelve, AprovAura, OrbiJob, Bebômetro e Tabela Fone."],
+      es: ["Backend de código abierto sobre PostgreSQL.","Plataforma de backend con base de datos Postgres, autenticación, storage y funciones en tiempo real.","Backend de Match Queue, Fan Hub, La Pelve, AprovAura, OrbiJob, Bebômetro y Tabela Fone."]
     },
     postgresql: {
       en: ["Relational database.","An open-source relational database known for reliability, SQL compliance and extensibility.","Relational storage underlying seven Supabase-based apps, including Tabela Fone and OrbiJob."],
@@ -259,9 +259,9 @@
       es: ["Alojamiento y colaboración de código.", "Plataforma para alojar repositorios Git, revisar código y automatizar workflows.", "Donde alojo y reviso código. Mi perfil público está en github.com/Lucasdiogof."]
     },
     sql: {
-      en: ["The language of relational data.","The standard language for querying and modifying data in relational databases.","SQL migrations in Match Queue, Goiás App, La Pelve, OrbiJob and Bebômetro."],
-      "pt-BR": ["A linguagem dos dados relacionais.","Linguagem padrão para consultar e modificar dados em bancos relacionais.","Migrações SQL no Match Queue, Goiás App, La Pelve, OrbiJob e Bebômetro."],
-      es: ["El lenguaje de los datos relacionales.","Lenguaje estándar para consultar y modificar datos en bases de datos relacionales.","Migraciones SQL en Match Queue, Goiás App, La Pelve, OrbiJob y Bebômetro."]
+      en: ["The language of relational data.","The standard language for querying and modifying data in relational databases.","SQL migrations in Match Queue, Fan Hub, La Pelve, OrbiJob and Bebômetro."],
+      "pt-BR": ["A linguagem dos dados relacionais.","Linguagem padrão para consultar e modificar dados em bancos relacionais.","Migrações SQL no Match Queue, Fan Hub, La Pelve, OrbiJob e Bebômetro."],
+      es: ["El lenguaje de los datos relacionales.","Lenguaje estándar para consultar y modificar datos en bases de datos relacionales.","Migraciones SQL en Match Queue, Fan Hub, La Pelve, OrbiJob y Bebômetro."]
     },
     javascript: {
       en: ["The language of the web.", "The scripting language that runs in every browser, and on servers and edge runtimes.", "Used in web work such as this portfolio, which is plain HTML, CSS and JavaScript served by a Cloudflare Worker."],
@@ -269,9 +269,9 @@
       es: ["El lenguaje de la web.", "El lenguaje de scripting que corre en todos los navegadores, en servidores y en runtimes de borde.", "Usado en trabajos web como este portafolio, hecho en HTML, CSS y JavaScript puros y servido por un Cloudflare Worker."]
     },
     typescript: {
-      en: ["JavaScript with types.","A typed superset of JavaScript that compiles to plain JavaScript.","Typed server and edge code in Goiás App, BusãoGyn and OrbiJob, including API adapters and Cloudflare Workers."],
-      "pt-BR": ["JavaScript com tipos.","Superconjunto tipado de JavaScript que compila para JavaScript puro.","Código tipado de servidor e edge no Goiás App, BusãoGyn e OrbiJob, incluindo adaptadores de API e Cloudflare Workers."],
-      es: ["JavaScript con tipos.","Superconjunto tipado de JavaScript que compila a JavaScript puro.","Código tipado de servidor y edge en Goiás App, BusãoGyn y OrbiJob, incluidos adaptadores de API y Cloudflare Workers."]
+      en: ["JavaScript with types.","A typed superset of JavaScript that compiles to plain JavaScript.","Typed server and edge code in Fan Hub, BusãoGyn and OrbiJob, including API adapters and Cloudflare Workers."],
+      "pt-BR": ["JavaScript com tipos.","Superconjunto tipado de JavaScript que compila para JavaScript puro.","Código tipado de servidor e edge no Fan Hub, BusãoGyn e OrbiJob, incluindo adaptadores de API e Cloudflare Workers."],
+      es: ["JavaScript con tipos.","Superconjunto tipado de JavaScript que compila a JavaScript puro.","Código tipado de servidor y edge en Fan Hub, BusãoGyn y OrbiJob, incluidos adaptadores de API y Cloudflare Workers."]
     },
     react: {
       en: ["The library behind modern web UIs.", "A JavaScript library for building component-based user interfaces, with a declarative model close to Flutter widgets.", "Used in the Samara Rúbia website, built on React 19 with Next.js."],
@@ -299,9 +299,9 @@
       es: ["Correo transaccional por API.", "Servicio de envío de correo con API simple y SMTP, usado en mensajes de cuenta e invitación con dominio de envío verificado.", "Correos de activación de cuenta e invitación enviados por las Edge Functions de Beard System."]
     },
     "web-pwa": {
-      en: ["Flutter apps that also run in the browser.","Flutter Web runs Dart in the browser. Installable PWA support requires extra app-specific configuration.","Web builds for Match Queue, Goiás App, La Pelve, AprovAura, BusãoGyn, OrbiJob and Bebômetro, at different release stages."],
-      "pt-BR": ["Apps Flutter que também rodam no navegador.","Flutter Web executa Dart no navegador. A instalação como PWA exige configuração específica em cada aplicativo.","Builds Web de Match Queue, Goiás App, La Pelve, AprovAura, BusãoGyn, OrbiJob e Bebômetro, em diferentes fases de publicação."],
-      es: ["Apps Flutter que también funcionan en el navegador.","Flutter Web ejecuta Dart en el navegador. La instalación como PWA exige configuración específica de cada aplicación.","Builds Web de Match Queue, Goiás App, La Pelve, AprovAura, BusãoGyn, OrbiJob y Bebômetro, en distintas etapas de publicación."]
+      en: ["Flutter apps that also run in the browser.","Flutter Web runs Dart in the browser. Installable PWA support requires extra app-specific configuration.","Web builds for Match Queue, Fan Hub, La Pelve, AprovAura, BusãoGyn, OrbiJob and Bebômetro, at different release stages."],
+      "pt-BR": ["Apps Flutter que também rodam no navegador.","Flutter Web executa Dart no navegador. A instalação como PWA exige configuração específica em cada aplicativo.","Builds Web de Match Queue, Fan Hub, La Pelve, AprovAura, BusãoGyn, OrbiJob e Bebômetro, em diferentes fases de publicação."],
+      es: ["Apps Flutter que también funcionan en el navegador.","Flutter Web ejecuta Dart en el navegador. La instalación como PWA exige configuración específica de cada aplicación.","Builds Web de Match Queue, Fan Hub, La Pelve, AprovAura, BusãoGyn, OrbiJob y Bebômetro, en distintas etapas de publicación."]
     },
     "deep-links": {
       en: ["Links that open a specific screen of the app.","Android App Links and iOS Universal Links route a URL straight into the right screen, with a web fallback when the app is not installed.","Team invite links in Match Queue and app navigation in Tabela Fone."],
@@ -324,9 +324,9 @@
       es: ["Reglas de acceso aplicadas por la base de datos.","Función de PostgreSQL que filtra filas por usuario con políticas, para que cada uno solo lea y escriba sus propios datos, sin importar lo que envíe el cliente.","Las políticas de PostgreSQL protegen datos de usuarios y empresas en Match Queue, La Pelve, OrbiJob y Bebômetro, además de la interfaz."]
     },
     "cloudflare-workers": {
-      en: ["Serverless code at the edge.","Cloudflare's serverless platform runs JavaScript/TypeScript close to the user, with storage options such as KV and D1.","Web hosting and edge work for Match Queue, Goiás App, La Pelve, AprovAura, BusãoGyn, OrbiJob and Bebômetro."],
-      "pt-BR": ["Código serverless na borda.","Plataforma serverless da Cloudflare que roda JavaScript/TypeScript perto do usuário, com opções de armazenamento como KV e D1.","Hospedagem Web e serviços edge para Match Queue, Goiás App, La Pelve, AprovAura, BusãoGyn, OrbiJob e Bebômetro."],
-      es: ["Código serverless en el borde.","Plataforma serverless de Cloudflare que ejecuta JavaScript/TypeScript cerca del usuario, con opciones de almacenamiento como KV y D1.","Hospedaje Web y servicios edge para Match Queue, Goiás App, La Pelve, AprovAura, BusãoGyn, OrbiJob y Bebômetro."]
+      en: ["Serverless code at the edge.","Cloudflare's serverless platform runs JavaScript/TypeScript close to the user, with storage options such as KV and D1.","Web hosting and edge work for Match Queue, Fan Hub, La Pelve, AprovAura, BusãoGyn, OrbiJob and Bebômetro."],
+      "pt-BR": ["Código serverless na borda.","Plataforma serverless da Cloudflare que roda JavaScript/TypeScript perto do usuário, com opções de armazenamento como KV e D1.","Hospedagem Web e serviços edge para Match Queue, Fan Hub, La Pelve, AprovAura, BusãoGyn, OrbiJob e Bebômetro."],
+      es: ["Código serverless en el borde.","Plataforma serverless de Cloudflare que ejecuta JavaScript/TypeScript cerca del usuario, con opciones de almacenamiento como KV y D1.","Hospedaje Web y servicios edge para Match Queue, Fan Hub, La Pelve, AprovAura, BusãoGyn, OrbiJob y Bebômetro."]
     },
     crashlytics: {
       en: ["Crash reports from real users.","Firebase's crash reporting tool: groups crashes and errors with stack traces, device data and the affected app version.","Crashlytics in Match Queue dependencies, plus Toro Investimentos and the Agrosmart ecosystem."],
@@ -339,14 +339,14 @@
       es: ["Comportamiento de la app cambiado sin nueva versión.","Servicio de Firebase que entrega parámetros a las apps instaladas, usado para feature flags, lanzamientos graduales y ajustes sin pasar por las tiendas.","Configuración remota en los stacks móviles de IZA y Toro Investimentos."]
     },
     "firebase-messaging": {
-      en: ["Push notifications for Android and iOS.","Firebase Cloud Messaging delivers notifications and data messages to devices, using APNs on iOS.","Push integrations in Match Queue, Goiás App, OrbiJob, IZA Seguradora and GPOL."],
-      "pt-BR": ["Notificações push para Android e iOS.","O Firebase Cloud Messaging entrega notificações e mensagens de dados aos aparelhos, usando o APNs no iOS.","Integrações de push no Match Queue, Goiás App, OrbiJob, IZA Seguradora e GPOL."],
-      es: ["Notificaciones push para Android e iOS.","Firebase Cloud Messaging entrega notificaciones y mensajes de datos a los dispositivos, usando APNs en iOS.","Integraciones push en Match Queue, Goiás App, OrbiJob, IZA Seguradora y GPOL."]
+      en: ["Push notifications for Android and iOS.","Firebase Cloud Messaging delivers notifications and data messages to devices, using APNs on iOS.","Push integrations in Match Queue, Fan Hub, OrbiJob, IZA Seguradora and GPOL."],
+      "pt-BR": ["Notificações push para Android e iOS.","O Firebase Cloud Messaging entrega notificações e mensagens de dados aos aparelhos, usando o APNs no iOS.","Integrações de push no Match Queue, Fan Hub, OrbiJob, IZA Seguradora e GPOL."],
+      es: ["Notificaciones push para Android e iOS.","Firebase Cloud Messaging entrega notificaciones y mensajes de datos a los dispositivos, usando APNs en iOS.","Integraciones push en Match Queue, Fan Hub, OrbiJob, IZA Seguradora y GPOL."]
     },
     sentry: {
-      en: ["Error and performance monitoring.","A monitoring platform that captures errors, stack traces and performance data from apps and backends, with alerts and release tracking.","Monitoring at Toro Investimentos and a Sentry Flutter integration in Goiás App."],
-      "pt-BR": ["Monitoramento de erros e performance.","Plataforma de monitoramento que captura erros, stack traces e dados de performance de apps e backends, com alertas e acompanhamento por versão.","Monitoramento na Toro Investimentos e integração Sentry Flutter no Goiás App."],
-      es: ["Monitoreo de errores y rendimiento.","Plataforma de monitoreo que captura errores, stack traces y datos de rendimiento de apps y backends, con alertas y seguimiento por versión.","Monitoreo en Toro Investimentos e integración Sentry Flutter en Goiás App."]
+      en: ["Error and performance monitoring.","A monitoring platform that captures errors, stack traces and performance data from apps and backends, with alerts and release tracking.","Monitoring at Toro Investimentos and a Sentry Flutter integration in Fan Hub."],
+      "pt-BR": ["Monitoramento de erros e performance.","Plataforma de monitoramento que captura erros, stack traces e dados de performance de apps e backends, com alertas e acompanhamento por versão.","Monitoramento na Toro Investimentos e integração Sentry Flutter no Fan Hub."],
+      es: ["Monitoreo de errores y rendimiento.","Plataforma de monitoreo que captura errores, stack traces y datos de rendimiento de apps y backends, con alertas y seguimiento por versión.","Monitoreo en Toro Investimentos e integración Sentry Flutter en Fan Hub."]
     },
     "app-store-connect": {
       en: ["Publishing and testing on the App Store.","Apple's portal for app records, builds, TestFlight beta testing, review submissions and App Store releases.","Store releases of Cooper Pay products, Match Queue, La Pelve and AprovAura, excluding apps not yet published."],
