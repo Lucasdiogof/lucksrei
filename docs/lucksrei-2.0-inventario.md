@@ -59,7 +59,7 @@ Valores anteriores do Goiás (inventário de 03/12/2026: 578 quiz, 3.852 partida
 
 ## Pendências que dependem do dono
 
-1. **Versão pública do AprovAura**: confirmar que o app publicado nas lojas já exibe trilhas, fichas e flashcards (a consulta confirma o banco, não a versão do app).
+1. ~~Versão do AprovAura~~ **Confirmado em 16/12/2026**: o build 1.6.0 (versionCode 20) no emulador exibe trilhas de estudo, fichas teóricas, flashcards por matéria/tópico, revisão de erros e simulados, sem blocos extras. Não confirma a versão publicada nas lojas (o emulador roda um build local).
 2. Alinhar Termos e página `about` do AprovAura com o limite diário de redação (3).
 3. Fan Hub: nome público do Novorizontino ("FURIA" no app, "Grêmio" nas partidas); uso de escudos e fotos sem contrato; divulgar o domínio do Novorizontino; números atuais de Vila Nova, Bragantino e Novorizontino; logotipo próprio do Fan Hub (provisório: marca tipográfica neutra em `assets/img/apps/fan-hub.webp`); os vídeos em loop do case e da home ainda mostram a demo do Goiás.
 4. TabelaFone: aval do empregador para um case; confirmar versão publicada e a contribuição (git: ~19% dos commits, 10/2026–12/2026).
