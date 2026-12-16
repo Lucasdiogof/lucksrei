@@ -2053,3 +2053,7 @@ html[data-theme="light"][data-amb="contact"] .page-hero h1::after{ background: l
 .metric-grid .feature-item strong{ font-size: 22px; font-family: var(--font-mono); color: var(--gold-soft); }
 @media (max-width: 980px){ .club-grid{ grid-template-columns: repeat(2,1fr); } }
 @media (max-width: 480px){ .club-grid{ grid-template-columns: 1fr; } }
+a.feature-item{ display: block; color: inherit; text-decoration: none; transition: border-color .2s var(--ease), background .2s var(--ease); }
+a.feature-item:hover, a.feature-item:focus-visible{ border-color: var(--border-gold-hover); background: var(--panel-hover); }
+#sistemas .feature-grid{ grid-template-columns: repeat(3,1fr); }
+@media (max-width: 860px){ #sistemas .feature-grid{ grid-template-columns: 1fr; } }

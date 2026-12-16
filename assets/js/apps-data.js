@@ -28,7 +28,7 @@
  * Nenhum número de downloads/avaliação foi confirmado até aqui: tudo null.
  *
  * TOTAIS ESPERADOS (conferidos por tests/apps-data.test.js e no console da página):
- *   own 7 + systems 2 + professional 9 + cooper 20 = 38.
+ *   own 8 + systems 2 + professional 9 + cooper 20 = 39.
  */
 (function () {
   "use strict";
@@ -43,7 +43,7 @@
   }
 
   window.LUCKSREI_APPS = {
-    expected: { own: 7, systems: 2, professional: 9, cooper: 20, total: 38 },
+    expected: { own: 8, systems: 2, professional: 9, cooper: 20, total: 39 },
     featured: ['fan-hub', 'toro', 'iza', 'aprovaura', 'cooper-pay'],
     // textos dos grupos: apps.filter.<id>, apps.group.<id>.title|intro (assets/i18n)
     groups: [{ id: 'own' }, { id: 'systems' }, { id: 'professional' }, { id: 'cooper' }],
