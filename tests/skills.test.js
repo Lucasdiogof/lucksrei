@@ -97,14 +97,14 @@ check(/Cooper Pay Corporate/.test(T.flavors.en[2]) && /PJ/.test(T.flavors.en[2])
 // nenhum texto pode soar como falta de experiência
 check(!/No specific|not attributed|attributed to it|Nenhuma empresa|nenhuma empresa|ninguna empresa|Aquí no se le atribuye|no experience|sem experiência/i.test(JSON.stringify(T)), "texto que transmite falta de experiência");
 // vínculos de projetos conferidos com as páginas de estudo de caso e /apps
-check(["flutter", "dart", "android", "ios", "supabase", "postgresql"].every(function (s) { return has(s, "projects", "fan-hub"); }), "Goiás App: Flutter, Dart, Android, iOS, Supabase, PostgreSQL");
-check(has("clean-architecture", "projects", "fan-hub"), "Goiás App documenta Clean Architecture");
+check(["flutter", "dart", "android", "ios", "supabase", "postgresql"].every(function (s) { return has(s, "projects", "fan-hub"); }), "Fan Hub: Flutter, Dart, Android, iOS, Supabase, PostgreSQL");
+check(has("clean-architecture", "projects", "fan-hub"), "Fan Hub documenta Clean Architecture");
 check(!has("android", "projects", "match-queue") && has("ios", "projects", "match-queue"), "Match Queue só iOS");
 // Os chips do catálogo são declarações públicas verificáveis; os repositórios próprios também fornecem evidências independentes.
 check(["tabela-fone","vai","gpol","busaogyn","orbijob","bebometro"].every(function (p) { return !!D.PROJECTS[p]; }), "novos projetos ausentes da seção de skills");
 check(has("bloc","projects","tabela-fone") && has("rest-api","projects","emater") && has("firebase","projects","iza"), "BLoC/REST/Firebase com vínculos evidenciados");
-check(D.PROJECTS["fan-hub"].name === "Goiás App" && D.PROJECTS["fan-hub"].href === "/projects/fan-hub/", "FanHub como nome do produto, URL preservada");
-check(/Goiás App/.test(T.supabase.en[2]), "Supabase deve usar o nome atual Goiás App");
+check(D.PROJECTS["fan-hub"].name === "Fan Hub" && D.PROJECTS["fan-hub"].href === "/projects/fan-hub/", "FanHub como nome do produto, URL preservada");
+check(/Fan Hub/.test(T.supabase.en[2]), "Supabase deve usar o nome atual Fan Hub");
 check(ids.hive.projects.length === 0 && has("sembast","projects","agrosmart"), "Hive com vínculo de experiência; Sembast presente nos projetos Agrosmart");
 // skills sem evidência não recebem empresa nem projeto
 ["solid", "javascript"].forEach(function (s) { check(ids[s].exp.length === 0 && ids[s].projects.length === 0, s + " sem evidência não pode ter vínculos"); });

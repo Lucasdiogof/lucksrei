@@ -73,7 +73,7 @@ export const PRODUCTS = [
     features: [
       ["cal", "Agenda organizada", "Visualização diária e semanal por profissional, com horários, disponibilidade e remarcações ou cancelamentos feitos pela equipe."],
       ["user", "Clientes e histórico", "Cadastre seus clientes e consulte o histórico de atendimentos."],
-      ["scissors", "Serviços e profissionais", "Cadastre serviços e profissionais e configure a disponibilidade de cada um."],
+      ["scissors", "Serviços, produtos e profissionais", "Cadastre serviços, produtos com controle de estoque e profissionais, e configure a disponibilidade de cada um."],
       ["card", "Caixa e pagamentos", "Controle as movimentações, registre recebimentos e pagamentos e faça o fechamento do caixa."],
       ["chart", "Controle financeiro", "Acompanhe receitas, valores recebidos e a receber, com gráficos e relatórios."],
       ["pct", "Comissões", "Acompanhe por profissional os valores gerados, pendentes e pagos."],
@@ -134,7 +134,7 @@ export const PRODUCTS = [
     appUrl: "https://tech.lucksrei.com",
     store: { android: "https://play.google.com/store/apps/details?id=com.lucksrei.tech_system", ios: "https://apps.apple.com/br/app/tech-system/id6836102371" },
     supportEmail: "tech@lucksrei.com",
-    platforms: "Web, no computador e no celular",
+    platforms: "Web, Android e iOS",
     title: "Tech System: sistema para assistência técnica com ordens de serviço, estoque e financeiro | Lucksrei Systems",
     description: "Software de gestão para assistência técnica: ordens de serviço, clientes e equipamentos, estoque de peças, agenda, financeiro e garantias. Licença de 30 a 365 dias, pagamento único, sem renovação automática.",
     ogTitle: "Tech System: gestão completa para assistências técnicas",
@@ -257,7 +257,7 @@ export const PRODUCTS = [
       ["user", "Clientes e pets", "Ficha do tutor e de cada pet, com alergias, comportamento, preferências e histórico de atendimentos."],
       ["bag", "Vendas e caixa", "Venda no balcão, pagamento em dinheiro, Pix ou cartão, abertura e fechamento de caixa com conferência."],
       ["box", "Estoque com lotes e validade", "Controle de produtos, lotes, validade, entradas e saídas, com alertas de estoque baixo e vencendo."],
-      ["chart", "Financeiro", "Contas a receber e a pagar, fluxo de caixa e o que já foi recebido separado do que ainda está em aberto."],
+      ["chart", "Financeiro", "Contas a receber e a pagar, fluxo de caixa, visão por competência e por caixa, conciliação e comissões, com o recebido separado do que ainda está em aberto."],
       ["file", "Relatórios", "Vendas por período e outros relatórios de gestão, com exportação em CSV, XLSX e PDF."],
       ["team", "Equipe e permissões", "Convide os funcionários e defina o que cada função pode ver e fazer."]
     ],

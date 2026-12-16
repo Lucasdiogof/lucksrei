@@ -22,6 +22,18 @@
   var BASE = "/assets/img";
   var DATA = 
 {
+  "fanhubclubs": {
+    "dir": "fan-hub-clubs",
+    "slots": {
+      "vilanova-home": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [738,1640], "en": [738,1640], "es": [738,1640] } },
+      "vilanova-arena": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [738,1640], "en": [738,1640], "es": [738,1640] } },
+      "bragantino-home": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [738,1640], "en": [738,1640], "es": [738,1640] } },
+      "bragantino-arena": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [738,1640], "en": [738,1640], "es": [738,1640] } },
+      "novorizontino-home": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [738,1640], "en": [738,1640], "es": [738,1640] } },
+      "novorizontino-arena": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [738,1640], "en": [738,1640], "es": [738,1640] } }
+    },
+    "blocks": {}
+  },
   "fanhub": {
     "dir": "fan-hub",
     "slots": {
@@ -32,18 +44,9 @@
           "es"
         ],
         "dims": {
-          "pt-BR": [
-            738,
-            1600
-          ],
-          "en": [
-            738,
-            1600
-          ],
-          "es": [
-            738,
-            1600
-          ]
+          "pt-BR": [738, 1640],
+          "en": [738, 1640],
+          "es": [738, 1640]
         }
       },
       "calendar": {
@@ -116,18 +119,9 @@
           "es"
         ],
         "dims": {
-          "pt-BR": [
-            590,
-            1280
-          ],
-          "en": [
-            738,
-            1600
-          ],
-          "es": [
-            738,
-            1600
-          ]
+          "pt-BR": [738, 1640],
+          "en": [738, 1640],
+          "es": [738, 1640]
         }
       },
       "standings": {
@@ -368,18 +362,9 @@
           "es"
         ],
         "dims": {
-          "pt-BR": [
-            590,
-            1280
-          ],
-          "en": [
-            738,
-            1600
-          ],
-          "es": [
-            738,
-            1600
-          ]
+          "pt-BR": [738, 1640],
+          "en": [738, 1640],
+          "es": [738, 1640]
         }
       },
       "player": {
@@ -662,18 +647,9 @@
           "es"
         ],
         "dims": {
-          "pt-BR": [
-            590,
-            1280
-          ],
-          "en": [
-            738,
-            1600
-          ],
-          "es": [
-            738,
-            1600
-          ]
+          "pt-BR": [738, 1640],
+          "en": [738, 1640],
+          "es": [738, 1640]
         }
       },
       "challenges": {
@@ -809,18 +785,9 @@
           "en"
         ],
         "dims": {
-          "pt-BR": [
-            590,
-            1280
-          ],
-          "es": [
-            738,
-            1600
-          ],
-          "en": [
-            738,
-            1600
-          ]
+          "pt-BR": [738, 1640],
+          "en": [738, 1640],
+          "es": [738, 1640]
         }
       },
       "trajectory": {
@@ -851,18 +818,9 @@
           "es"
         ],
         "dims": {
-          "pt-BR": [
-            590,
-            1280
-          ],
-          "en": [
-            738,
-            1600
-          ],
-          "es": [
-            738,
-            1600
-          ]
+          "pt-BR": [738, 1640],
+          "en": [738, 1640],
+          "es": [738, 1640]
         }
       },
       "other-competitions": {
@@ -872,18 +830,9 @@
           "es"
         ],
         "dims": {
-          "pt-BR": [
-            738,
-            1597
-          ],
-          "en": [
-            738,
-            1597
-          ],
-          "es": [
-            738,
-            1597
-          ]
+          "pt-BR": [738, 1640],
+          "en": [738, 1640],
+          "es": [738, 1640]
         }
       },
       "socio-plan": {
@@ -1623,16 +1572,10 @@
         "history"
       ],
       "j4": [
-        "central",
-        "clubs",
-        "club-detail",
-        "players",
-        "player-detail",
         "playstyles",
         "chemistry",
         "evolutions",
-        "controls",
-        "market"
+        "controls"
       ],
       "j5": [
         "account",
@@ -2514,6 +2457,22 @@
             1280
           ]
         }
+      },
+      "study-trails": {
+        "locales": ["pt-BR", "en", "es"],
+        "dims": {"pt-BR": [576, 1280], "en": [576, 1280], "es": [576, 1280]}
+      },
+      "flash-hub": {
+        "locales": ["pt-BR", "en", "es"],
+        "dims": {"pt-BR": [576, 1280], "en": [576, 1280], "es": [576, 1280]}
+      },
+      "flash-subjects": {
+        "locales": ["pt-BR", "en", "es"],
+        "dims": {"pt-BR": [576, 1280], "en": [576, 1280], "es": [576, 1280]}
+      },
+      "flash-topics": {
+        "locales": ["pt-BR", "en", "es"],
+        "dims": {"pt-BR": [576, 1280], "en": [576, 1280], "es": [576, 1280]}
       }
     },
     "blocks": {
@@ -2571,6 +2530,12 @@
         "sub-como-funciona",
         "sub-cancelar",
         "sub-cancelada"
+      ],
+      "j8": [
+        "study-trails",
+        "flash-hub",
+        "flash-subjects",
+        "flash-topics"
       ]
     }
   },

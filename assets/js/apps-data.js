@@ -28,7 +28,7 @@
  * Nenhum número de downloads/avaliação foi confirmado até aqui: tudo null.
  *
  * TOTAIS ESPERADOS (conferidos por tests/apps-data.test.js e no console da página):
- *   own 7 + systems 2 + professional 9 + cooper 20 = 38.
+ *   own 8 + systems 3 + professional 9 + cooper 20 = 40.
  */
 (function () {
   "use strict";
@@ -43,14 +43,14 @@
   }
 
   window.LUCKSREI_APPS = {
-    expected: { own: 7, systems: 2, professional: 9, cooper: 20, total: 38 },
+    expected: { own: 8, systems: 3, professional: 9, cooper: 20, total: 40 },
     featured: ['fan-hub', 'toro', 'iza', 'aprovaura', 'cooper-pay'],
     // textos dos grupos: apps.filter.<id>, apps.group.<id>.title|intro (assets/i18n)
     groups: [{ id: 'own' }, { id: 'systems' }, { id: 'professional' }, { id: 'cooper' }],
 
     apps: [
       /* ---- meus produtos ---- */
-      { id: 'fan-hub', name: 'Goiás App', subtitle: { en: 'Goiás fan app', 'pt-BR': 'App do torcedor do Goiás', es: 'App de la hinchada del Goiás' }, group: 'own', sector: 'sports',
+      { id: 'fan-hub', name: 'Fan Hub', subtitle: { en: 'White-label fan platform for football clubs', 'pt-BR': 'Plataforma white label de torcedor para clubes', es: 'Plataforma white label de hinchas para clubes' }, group: 'own', sector: 'sports',
         logo: '/assets/img/apps/fan-hub.webp', platforms: ['android', 'ios', 'web'], androidUrl: null, iosUrl: null, webUrl: 'https://goias.lucksrei.com',
         downloads: null, rating: null, reviewCount: null, technologies: ['Flutter', 'Supabase', 'Cloudflare Workers', 'TypeScript', 'Firebase'], caseUrl: '/projects/fan-hub/' },
       { id: 'match-queue', name: 'Match Queue', subtitle: { en: 'Matchmaking for competitive teams', 'pt-BR': 'Matchmaking para times competitivos', es: 'Matchmaking para equipos competitivos' }, group: 'own', sector: 'games',
@@ -72,15 +72,18 @@
         logo: '/assets/img/apps/bebometro.webp', platforms: ['android', 'ios', 'web'], androidUrl: 'https://play.google.com/store/apps/details?id=com.lucksrei.bebometro', iosUrl: 'https://apps.apple.com/br/app/bebometro/id6822493482', webUrl: 'https://bebometro.lucksrei.com',
         downloads: null, rating: null, reviewCount: null, period: '2026-10/present', technologies: ['Flutter', 'Supabase', 'Cloudflare Workers'], caseUrl: '/projects/bebometro/' },
       { id: 'jardim-feliz', name: 'Jardim Feliz', subtitle: { en: 'Smart care for your plants', 'pt-BR': 'Cuidados inteligentes para as suas plantas', es: 'Cuidados inteligentes para tus plantas' }, group: 'own', sector: 'lifestyle',
-        logo: '/assets/img/apps/jardim-feliz.webp', platforms: ['web'], webUrl: 'https://jardimfeliz.lucksrei.com',
+        logo: '/assets/img/apps/jardim-feliz.webp', platforms: ['android', 'ios', 'web'], androidUrl: 'https://play.google.com/store/apps/details?id=com.lucksrei.jardimfeliz', iosUrl: 'https://apps.apple.com/br/app/id6833977420', webUrl: 'https://jardimfeliz.lucksrei.com',
         downloads: null, rating: null, reviewCount: null, period: '2026-11/present', caseUrl: '/projects/jardim-feliz/' },
 
       /* ---- Lucksrei Systems: sistemas genéricos para pequenos negócios. Novo sistema = mais um registro group 'systems' (+ logo em assets/img/apps/<id>.webp). Não entram na home. ---- */
       { id: 'beard', name: 'Beard System', subtitle: { en: 'Scheduling, clients, commissions and cash for barbershops', 'pt-BR': 'Agenda, clientes, comissões e caixa para barbearias', es: 'Agenda, clientes, comisiones y caja para barberías' }, group: 'systems', sector: 'management',
-        logo: '/assets/img/apps/beard.webp', platforms: ['android', 'ios', 'web'], androidUrl: 'https://play.google.com/store/apps/details?id=com.lucksrei.beard.system', iosUrl: 'https://apps.apple.com/br/app/beard-system/id6828040621', webUrl: 'https://beard.lucksrei.com',
+        logo: '/assets/img/apps/beard.webp', platforms: ['android', 'ios', 'web'], androidUrl: 'https://play.google.com/store/apps/details?id=com.lucksrei.beard.system', iosUrl: 'https://apps.apple.com/br/app/beard-system/id6828040621', webUrl: 'https://beard.lucksrei.com', pageUrl: '/beard/',
         downloads: null, rating: null, reviewCount: null, technologies: ['Flutter', 'Supabase', 'PostgreSQL', 'RLS'] },
       { id: 'tech', name: 'Tech System', subtitle: { en: 'Repair shop management', 'pt-BR': 'Gestão de Assistências Técnicas', es: 'Gestión de Servicios Técnicos' }, group: 'systems', sector: 'management',
         logo: '/assets/img/apps/tech.webp', platforms: ['android', 'ios', 'web'], androidUrl: 'https://play.google.com/store/apps/details?id=com.lucksrei.tech_system', iosUrl: 'https://apps.apple.com/br/app/tech-system/id6836102371', webUrl: 'https://tech.lucksrei.com', pageUrl: '/tech/',
+        downloads: null, rating: null, reviewCount: null },
+      { id: 'pata', name: 'Pata System', subtitle: { en: 'Pet shop management', 'pt-BR': 'Gestão para pet shops', es: 'Gestión para pet shops' }, group: 'systems', sector: 'management',
+        logo: '/assets/img/apps/pata.webp', platforms: ['android'], androidUrl: 'https://play.google.com/store/apps/details?id=com.lucksrei.pata_system', pageUrl: 'https://sistemas.lucksrei.com/pata/',
         downloads: null, rating: null, reviewCount: null },
 
       /* ---- profissionais (do mais recente para o mais antigo, pelo fim do período) ---- */

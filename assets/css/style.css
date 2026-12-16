@@ -2041,3 +2041,29 @@ html[data-theme="light"][data-amb="contact"] .page-hero h1::after{ background: l
   #projetos .work-item:last-child:nth-child(odd){ grid-column: 1 / -1; }
   #projetos .work-item:last-child:nth-child(odd):has(.work-plate.has-video){ grid-template-columns: 238px minmax(0,1fr); }
 }
+
+/* Fan Hub: demos por clube */
+.club-grid{ display: grid; grid-template-columns: repeat(4,1fr); gap: 16px; margin-top: 22px; }
+.club-card{ margin: 0; border: 1px solid var(--border-subtle); border-radius: 14px; overflow: hidden; background: var(--bg-soft); }
+.club-card img{ display: block; width: 100%; height: auto; }
+.club-card figcaption{ display: flex; flex-direction: column; gap: 2px; padding: 12px 14px 14px; font-size: 13px; color: var(--text-faint); font-family: var(--font-mono); }
+.club-card figcaption strong{ color: var(--text); font-family: var(--font); font-size: 14.5px; font-weight: 600; }
+.club-card figcaption a{ color: var(--gold); }
+.club-cap{ font-size: 13px !important; color: var(--text-faint) !important; font-family: var(--font-mono); margin-top: 14px; }
+.metric-grid .feature-item strong{ font-size: 22px; font-family: var(--font-mono); color: var(--gold-soft); }
+@media (max-width: 980px){ .club-grid{ grid-template-columns: repeat(2,1fr); } }
+@media (max-width: 480px){ .club-grid{ grid-template-columns: 1fr; } }
+a.feature-item{ display: block; color: inherit; text-decoration: none; transition: border-color .2s var(--ease), background .2s var(--ease); }
+a.feature-item:hover, a.feature-item:focus-visible{ border-color: var(--border-gold-hover); background: var(--panel-hover); }
+#sistemas .feature-grid{ grid-template-columns: repeat(3,1fr); }
+@media (max-width: 860px){ #sistemas .feature-grid{ grid-template-columns: 1fr; } }
+
+/* Fan Hub: faixa de telas dos apps por clube */
+.club-shots-title{ margin: 34px 0 0; font-size: 18px; }
+.club-shots{ display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; margin-top: 16px; }
+.club-shots-item{ margin: 0; }
+.club-shots-pair{ display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.club-shots-pair img{ display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--border-subtle); background: var(--bg-soft); }
+.club-shots-pair img[hidden]{ display: none; }
+.club-shots-item figcaption{ margin-top: 8px; font-size: 13px; color: var(--text-faint); font-family: var(--font-mono); }
+@media (max-width: 720px){ .club-shots{ grid-template-columns: 1fr; } .club-shots-pair{ max-width: 360px; } }

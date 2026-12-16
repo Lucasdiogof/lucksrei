@@ -22,7 +22,7 @@
   "use strict";
 
   var LIMITS = { nameMin: 2, nameMax: 80, emailMax: 254, messageMin: 10, messageMax: 2000 };
-  var SUBJECTS = ["hiring", "collab", "other"];
+  var SUBJECTS = ["hiring", "collab", "other", "fanhub", "systems"];
   var EMAIL_RE = /^[A-Za-z0-9.!#$%&'*+\/=?^_`{|}~-]+@[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?(?:\.[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?)*\.[A-Za-z]{2,}$/;
 
   function clean(v) { return String(v == null ? "" : v).replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/g, "").trim(); }
@@ -125,6 +125,8 @@
     var fields = ["name", "email", "subject", "message"];
     var els = {};
     fields.forEach(function (f) { els[f] = form.elements[f]; });
+    // ?topic=fan-hub|systems pré-seleciona o assunto (o valor é validado contra as opções do select)
+    try { var topic = new root.URLSearchParams(root.location.search).get("topic"); var map = { "fan-hub": "fanhub", systems: "systems" }; if (map[topic] && els.subject) els.subject.value = map[topic]; } catch (e) { /* sem query: segue vazio */ }
     var errEls = {};
     fields.forEach(function (f) { errEls[f] = form.querySelector("#cf-" + f + "-err"); });
     var count = form.querySelector("#cf-message-count");

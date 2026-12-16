@@ -24,7 +24,7 @@ import { API_HEADERS, overLimit, shortHash } from "./security.mjs";
 import { getTurnstileSecret, parseHostnames, turnstileRequired, verifyTurnstile } from "./turnstile.mjs";
 
 export const LIMITS = { nameMin: 2, nameMax: 80, emailMax: 254, messageMin: 10, messageMax: 2000, bodyMax: 8192, minFillMs: 2000, maxAgeMs: 24 * 3600 * 1000 };
-export const SUBJECTS = { hiring: "Hiring Opportunity", collab: "Mobile Project Collaboration", other: "Other Inquiry" };
+export const SUBJECTS = { hiring: "Hiring Opportunity", collab: "Mobile Project Collaboration", other: "Other Inquiry", fanhub: "Fan Hub demo for a club", systems: "Business systems (Beard, Tech, Pata)" };
 const EMAIL_RE = /^[A-Za-z0-9.!#$%&'*+\/=?^_`{|}~-]+@[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?(?:\.[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?)*\.[A-Za-z]{2,}$/;
 const DEFAULT_TO = "marketing@lucksrei.com";
 const DEFAULT_FROM = "marketing@lucksrei.com";
