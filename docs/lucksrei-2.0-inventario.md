@@ -20,20 +20,36 @@ Auditoria de 16/12/2026 (somente leitura nos repositórios locais e consultas HT
 | Nu Cofre | ferramenta pessoal privada | só web privado | **não divulgar** |
 | lucksrei-app-factory / web-template | ferramentas internas | privadas | não divulgadas como produto |
 
-## Indicadores publicados e fontes
+## Indicadores: números exatos (internos) e o que o site publica
 
-| Valor | Onde | Fonte e data |
-| --- | --- | --- |
-| 578 perguntas de quiz ativas; 3.852 partidas no Passaporte; 170 estádios (demo Goiás) | Fan Hub | inventário somente leitura do banco da demo, 03/12/2026 (`docs/goias/inventario-final-pos-lote14.md` do repo do Fan Hub) |
-| 2.900 testes Flutter + 395 de backend | Fan Hub | matriz de homologação de 07/12/2026 |
-| 103 migrations SQL; 4 projetos Supabase | Fan Hub | contagem no repo em 16/12/2026 |
-| 16.577 questões servíveis; 998 nós; 82 matérias | AprovAura | leitura de produção de 12/12/2026 (preflight 1.6.0), soma das estatísticas por nó; exclui ocultas, staging e candidatas |
+Regra: o site mostra números comerciais arredondados; os valores exatos ficam só aqui, com fonte e data.
 
-Regra: indicador novo só entra com fonte e data. Os cabeçalhos dos blocos "Indicadores verificáveis" repetem a data no próprio texto.
+**AprovAura** — consulta direta de produção (Supabase) em **16/12/2026, 01h57 BRT**, feita pelo ChatGPT (fornecida pelo dono; não verificada de forma independente nesta auditoria). Fontes: `servable_questions`, `questions`, `flashcards`, `theory_sheets`, `learning_tracks`, `question_provenance` e tabelas de tradução.
+
+| Exato (interno) | Publicado no site |
+| --- | --- |
+| 19.217 questões servíveis (100% com explicação); 19.661 brutas (**não divulgar como disponíveis**) | "19 mil+ questões" (passar a "20 mil+" ao atingir a marca) |
+| 4.884 flashcards publicados, todos com traduções EN/ES aprovadas | "4.800+ flashcards" |
+| 963 fichas teóricas publicadas | "950+ fichas teóricas" |
+| 52 trilhas publicadas | "50+ trilhas de aprendizagem" |
+| 16.577 questões traduzidas para EN e para ES | "3 idiomas" |
+| Origem: 8.632 oficiais autorizadas; 6.800 autorais; 1.202 autorais baseadas em referências; 2.583 sem origem registrada | só "questões de provas oficiais anteriores e questões autorais" (sem proporções; nunca "todas oficiais") |
+| Config comercial: enforcement ligado, emergência desligada, teste de 72 h, limite diário de redação = 3 | preço/teste de 72 h (já publicados); o limite diário **não** é citado |
+| IA: Groq (prioridade 1) e Cloudflare (prioridade 2) habilitados; Google desabilitado; última correção de redação em 10/12/2026 | "Groq, com Cloudflare Workers AI como alternativa" |
+
+**Fan Hub** — consulta direta ao Supabase do Vila Nova em **16/12/2026** (fonte: ChatGPT; tabelas `passport_matches`, `quiz_questions`, `people`):
+
+| Exato (interno) | Publicado no site |
+| --- | --- |
+| 2.836 partidas no Passaporte; 1.684 com estádio vinculado; 130 estádios distintos | "2.800+ partidas", "130 estádios vinculados" |
+| 654 perguntas ativas no quiz; 304 identidades históricas | "650+ perguntas de quiz", "300+ identidades históricas" |
+| 2.900 testes Flutter + 395 de backend (matriz de 07/12/2026); 103 migrations; 4 projetos Supabase | "3.000+ testes automatizados", "4 projetos Supabase independentes" |
+
+Valores anteriores do Goiás (inventário de 03/12/2026: 578 quiz, 3.852 partidas, 170 estádios) deixaram de ser publicados.
 
 ## O que NÃO foi publicado (e por quê)
 
-- AprovAura: "questões oficiais" (o acervo é predominantemente autoral), áudio/TTS (não existe), Stripe (não existe; pagamentos são Play Billing, StoreKit e Mercado Pago), fichas, trilhas e flashcards como "disponíveis" (0 publicados em 12/12), número de flashcards, o nome da operação interna de conteúdo.
+- AprovAura: "todas as questões são oficiais", número bruto de questões, distribuição de origem, áudio/TTS (não existe), Stripe (não existe; pagamentos são Play Billing, StoreKit e Mercado Pago), limite diário de redação, o nome da operação interna de conteúdo. **Conflito a resolver:** os Termos publicados dizem "não há limite diário por usuário" e a configuração atual tem limite de 3 por dia (também em `/projects/aura/about/`); não alterei textos legais.
 - Beard: módulo fiscal (implementado, mas desligado; sem emissão em produção). Pata/Tech: sem fiscal.
 - Fan Hub: loja, ingressos e sócio-torcedor são demonstração (sem gateway nem integração oficial); nenhuma alegação de parceria com clubes; link da demo do Novorizontino (noindex, sem proteção) não é divulgado.
 - Jardim Feliz: comunidade/feed/moderação desligados em produção (declarado no case); taxa de acerto da identificação.
@@ -43,15 +59,17 @@ Regra: indicador novo só entra com fonte e data. Os cabeçalhos dos blocos "Ind
 
 ## Pendências que dependem do dono
 
-1. **Números novos**: o checkpoint de AprovAura ("mais de 19 mil questões", 4.884 flashcards) é posterior à última leitura documentada; é preciso uma leitura de produção com data para atualizar `aprovaura.metrics.*`.
-2. Premium e correção de redação por IA estão ativos hoje? (docs registram modelo comercial e IA desligados em 11/2026).
-3. Fan Hub: nome público do Novorizontino ("FURIA" no app, "Grêmio" nas partidas); uso de escudos e fotos sem contrato; divulgar o domínio do Novorizontino; números atuais de Vila Nova, Bragantino e Novorizontino; logo do Fan Hub (hoje o logo do catálogo ainda é o do Goiás).
+1. **Versão pública do AprovAura**: confirmar que o app publicado nas lojas já exibe trilhas, fichas e flashcards (a consulta confirma o banco, não a versão do app).
+2. Alinhar Termos e página `about` do AprovAura com o limite diário de redação (3).
+3. Fan Hub: nome público do Novorizontino ("FURIA" no app, "Grêmio" nas partidas); uso de escudos e fotos sem contrato; divulgar o domínio do Novorizontino; números atuais de Vila Nova, Bragantino e Novorizontino; logotipo próprio do Fan Hub (provisório: marca tipográfica neutra em `assets/img/apps/fan-hub.webp`); os vídeos em loop do case e da home ainda mostram a demo do Goiás.
 4. TabelaFone: aval do empregador para um case; confirmar versão publicada e a contribuição (git: ~19% dos commits, 10/2026–12/2026).
 5. Pata no Play (aprovado?), Beard 1.5.x nas lojas, Jano (não listado, existe).
 6. Capturas: AprovAura (identidade nova, 3 idiomas), Tech, Fan Hub por clube/idioma, Jardim Feliz iOS reais (as pastas atuais são mockups), BusãoGyn onboarding novo (só após merge).
 7. Métricas da home (30+ apps, 2M+ downloads, 100k+ avaliações): são acumulados de apps em que trabalhei, não confirmados nesta auditoria.
 8. READMEs desatualizados nos repositórios dos apps (dizem "não está no Play").
 9. Reserva System: não existe em nenhum repositório local.
+10. Match Queue: o case destaca catálogo de cartas e preços de mercado (Central e Market); a auditoria recomenda reduzir esse destaque por causa das fontes de terceiros. Decisão do dono.
+11. Capturas que exigem login (Arena, Passaporte, Quiz e Ranking nas demos do Fan Hub; todas as telas autenticadas do AprovAura, incluindo trilhas, fichas e flashcards; Tech e Beard atuais): conta de demonstração autorizada.
 
 ## Como atualizar daqui para frente
 
