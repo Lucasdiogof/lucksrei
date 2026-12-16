@@ -64,11 +64,11 @@ Valores anteriores do Goiás (inventário de 03/12/2026: 578 quiz, 3.852 partida
 3. Fan Hub: nome público do Novorizontino ("FURIA" no app, "Grêmio" nas partidas); uso de escudos e fotos sem contrato; divulgar o domínio do Novorizontino; números atuais de Vila Nova, Bragantino e Novorizontino; logotipo próprio do Fan Hub (provisório: marca tipográfica neutra em `assets/img/apps/fan-hub.webp`); os vídeos em loop do case e da home ainda mostram a demo do Goiás.
 4. TabelaFone: aval do empregador para um case; confirmar versão publicada e a contribuição (git: ~19% dos commits, 10/2026–12/2026).
 5. Pata no Play (aprovado?), Beard 1.5.x nas lojas, Jano (não listado, existe).
-6. Capturas: AprovAura (identidade nova, 3 idiomas), Tech, Fan Hub por clube/idioma, Jardim Feliz iOS reais (as pastas atuais são mockups), BusãoGyn onboarding novo (só após merge).
+6. Capturas: Tech segue com arte de marketing (conta de teste sem dados; decisão do dono em 16/12: manter); Beard e Pata têm capturas reais em tema escuro (refazer no claro exige base de demonstração com dados); Jardim Feliz iOS reais (as pastas atuais são mockups); BusãoGyn onboarding novo (só após merge). Fan Hub: telas do Goiás atualizadas e faixa dos outros 3 clubes (home e Arena) nos 3 idiomas; demais telas antigas do iPhone (08/10) permanecem.
 7. Métricas da home (30+ apps, 2M+ downloads, 100k+ avaliações): são acumulados de apps em que trabalhei, não confirmados nesta auditoria.
 8. READMEs desatualizados nos repositórios dos apps (dizem "não está no Play").
 9. Reserva System: não existe em nenhum repositório local.
-10. Match Queue: o case destaca catálogo de cartas e preços de mercado (Central e Market); a auditoria recomenda reduzir esse destaque por causa das fontes de terceiros. Decisão do dono.
+10. ~~Match Queue~~ **Resolvido em 16/12/2026**: catálogo de cartas e preços do Market removidos do case (passo 4 agora é "Guias do jogo"); os arquivos das telas seguem no repositório.
 11. Capturas que exigem login (Arena, Passaporte, Quiz e Ranking nas demos do Fan Hub; todas as telas autenticadas do AprovAura, incluindo trilhas, fichas e flashcards; Tech e Beard atuais): conta de demonstração autorizada.
 
 ## Como atualizar daqui para frente
@@ -77,3 +77,9 @@ Valores anteriores do Goiás (inventário de 03/12/2026: 578 quiz, 3.852 partida
 - Textos: `assets/i18n/{en,pt-BR,es}.js`; `tests/i18n.test.js` confere paridade e chaves usadas.
 - Capturas das demos do Fan Hub: `assets/img/fan-hub/clubs/*.webp` (recorte do topo + acesso rápido da home web de cada demo, 780×590, tema escuro).
 - Contato: `?topic=fan-hub` ou `?topic=systems` pré-seleciona o assunto do formulário.
+
+## Atualizações de 16/12/2026 (fim da rodada)
+
+- Página de apps: Pata System adicionado em Lucksrei Systems (só Android; Play respondendo 200); "Ver página do produto" para Beard e Pata. A página de vendas do Pata segue marcada como pendente (sem produto Hotmart).
+- Jardim Feliz: Android, iOS e Web na página de apps e no case.
+- Capturas: preferência do dono de usar sempre o tema claro.
