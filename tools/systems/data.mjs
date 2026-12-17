@@ -59,7 +59,7 @@ export const PRODUCTS = [
     og: "og.png", ogW: 1200, ogH: 628,
     hero: {
       h1: "Sua barbearia em um só sistema.",
-      lead: "Agenda, clientes, comissões, caixa e financeiro em uma plataforma de gestão interna, pensada para o dia a dia da barbearia.",
+      lead: "Agenda, clientes, comissões, caixa, financeiro e emissão de nota fiscal em uma plataforma de gestão interna, pensada para o dia a dia da barbearia.",
       main: { src: "hero-financeiro.webp", w: 1400, h: 875, alt: "Tela de financeiro do Beard System no computador" },
       phone: { src: "hero-agenda.webp", w: 360, h: 779, alt: "Tela de agenda do Beard System no celular" }
     },
@@ -77,6 +77,7 @@ export const PRODUCTS = [
       ["card", "Caixa e pagamentos", "Controle as movimentações, registre recebimentos e pagamentos e faça o fechamento do caixa."],
       ["chart", "Controle financeiro", "Acompanhe receitas, valores recebidos e a receber, com gráficos e relatórios."],
       ["pct", "Comissões", "Acompanhe por profissional os valores gerados, pendentes e pagos."],
+      ["card", "Emissão de nota fiscal", "Emita a nota fiscal dos atendimentos e vendas direto no sistema."],
       ["team", "Equipe e permissões", "Convide os usuários da barbearia e defina papéis e permissões de acesso para cada perfil."],
       ["mail", "Avisos por e-mail", "Se a barbearia habilitar, clientes com e-mail cadastrado podem receber avisos e lembretes informativos dos atendimentos."]
     ],
@@ -95,7 +96,11 @@ export const PRODUCTS = [
     offers: ["v3744m8m", "266mk4ak", "6swonc53", "ohpz770b"],
     marketplaces: [
       ["Whop", "https://whop.com/lucksrei/beard-system-gestao-completa-para-barbearias"],
-      ["Payhip", "https://payhip.com/b/zN4ko"]
+      ["Payhip", "https://payhip.com/b/zN4ko"],
+      ["Mercado Livre (30 dias)", "https://produto.mercadolivre.com.br/MLB-7946300952"],
+      ["Mercado Livre (90 dias)", "https://produto.mercadolivre.com.br/MLB-5517113181"],
+      ["Mercado Livre (180 dias)", "https://produto.mercadolivre.com.br/MLB-5517140615"],
+      ["Mercado Livre (365 dias)", "https://produto.mercadolivre.com.br/MLB-5517128969"]
     ],
     important: [
       "Produto digital, sem envio físico.",
@@ -229,9 +234,9 @@ export const PRODUCTS = [
     slug: "pata", theme: "pata", name: "Pata System",
     tagline: "Gestão completa para pet shops",
     audience: "Pet shops e banho e tosa",
-    store: { android: "https://play.google.com/store/apps/details?id=com.lucksrei.pata_system" },
+    store: { android: "https://play.google.com/store/apps/details?id=com.lucksrei.pata_system", ios: "https://apps.apple.com/br/app/pata-system/id6844302938" },
     supportEmail: "pata@lucksrei.com",
-    platforms: "Aplicativo Android (iPhone em breve)",
+    platforms: "Web, Android e iPhone",
     title: "Pata System: sistema para pet shop com agenda, atendimentos, estoque e financeiro | Lucksrei Systems",
     description: "Software de gestão para pet shop e banho e tosa: agenda, atendimentos, clientes e pets, vendas, caixa, estoque e financeiro. Licença de 30 a 365 dias, pagamento único, sem renovação automática.",
     ogTitle: "Pata System: gestão completa para pet shops",
@@ -276,7 +281,17 @@ export const PRODUCTS = [
     pricingTitle: "Escolha a licença do seu pet shop",
     checkout: "https://pay.hotmart.com/T108849764Y?off=",
     offers: ["zvfz3lfs", "ns994f27", "ytt9uf3n", "1egl1j0e"],
-    marketplaces: [],
+    marketplaces: [
+      ["Whop (30 dias)", "https://whop.com/checkout/plan_DkHHY24gefVzr"],
+      ["Whop (90 dias)", "https://whop.com/checkout/plan_tBmEmIbM0V7HW"],
+      ["Whop (180 dias)", "https://whop.com/checkout/plan_F6KIAc2L8qXz5"],
+      ["Whop (365 dias)", "https://whop.com/checkout/plan_jfBCjlO6bkKbZ"],
+      ["Payhip", "https://payhip.com/b/ryR3T"],
+      ["Mercado Livre (30 dias)", "https://produto.mercadolivre.com.br/MLB-8181413334"],
+      ["Mercado Livre (90 dias)", "https://produto.mercadolivre.com.br/MLB-8181402912"],
+      ["Mercado Livre (180 dias)", "https://produto.mercadolivre.com.br/MLB-8181393902"],
+      ["Mercado Livre (365 dias)", "https://produto.mercadolivre.com.br/MLB-8181433346"]
+    ],
     important: [
       "Produto digital, sem envio físico.",
       "Todas as licenças têm as mesmas funcionalidades; muda apenas o período de acesso.",
@@ -292,7 +307,7 @@ export const PRODUCTS = [
       ["Como recebo meu acesso?", "Depois da confirmação do pagamento, a Lucksrei cria a conta do seu pet shop e envia as instruções de acesso para o e-mail usado na compra. A ativação é manual e pode não ser imediata. Nós nunca enviamos senhas."],
       ["Os funcionários podem acessar?", "Sim. O proprietário convida os funcionários e define o que cada função pode ver e fazer. Não há cadastro público: cada pessoa entra com o código recebido no convite."],
       ["Os tutores dos pets precisam criar conta?", "Não. O Pata System é de uso interno: quem usa são o proprietário e a equipe autorizada."],
-      ["Preciso instalar algo?", "O aplicativo Android está na <a href=\"https://play.google.com/store/apps/details?id=com.lucksrei.pata_system\">Google Play</a>. A versão para iPhone ainda não está disponível."],
+      ["Preciso instalar algo?", "Não é obrigatório: o acesso também é pelo navegador, em <a href=\"https://pata.lucksrei.com\">pata.lucksrei.com</a>. O aplicativo está na <a href=\"https://play.google.com/store/apps/details?id=com.lucksrei.pata_system\">Google Play</a> e na <a href=\"https://apps.apple.com/br/app/pata-system/id6844302938\">App Store</a>."],
       ["O sistema envia mensagens para os clientes?", "Não. Você pode ligar ou abrir o WhatsApp a partir da ficha do cliente, manualmente; o sistema não envia mensagens automáticas."],
       ["O que acontece quando a licença vence?", "Ao vencer, o acesso fica bloqueado até a renovação. Os dados não são apagados por causa do vencimento: ficam preservados até a renovação ou até um pedido de exclusão. Veja a <a href=\"https://lucksrei.com/projects/pata/licensing/\">página de licenciamento</a>."],
       ["Como funciona o reembolso?", "O reembolso segue as regras da plataforma em que você comprou e os direitos previstos em lei, como o de desistência em compras feitas fora do estabelecimento (art. 49 do Código de Defesa do Consumidor). Veja os <a href=\"https://lucksrei.com/projects/pata/terms/\">Termos de Uso</a>."],

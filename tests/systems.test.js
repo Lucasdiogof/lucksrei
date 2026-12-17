@@ -30,7 +30,7 @@ Object.keys(plans).forEach(function (slug) {
   assert.strictEqual((html.match(/pay\.hotmart\.com/g) || []).length, 8, slug + ": 4 links + 4 JSON-LD offers");
   assert(html.indexOf('rel="canonical" href="https://sistemas.lucksrei.com/' + slug + '/"') > -1, slug + " canonical");
   assert.strictEqual((html.match(/<h1>/g) || []).length, 1, slug + " one h1");
-  assert.strictEqual(html.indexOf("Prefere comprar por outra plataforma?") > -1, slug !== "pata", slug + " alt platforms (Pata is Hotmart-only)");
+  assert.strictEqual(html.indexOf("Prefere comprar por outra plataforma?") > -1, true, slug + " alt platforms");
   assert(html.indexOf("renovação automática") > -1 && html.indexOf("ativação") > -1, slug + " payment rules");
   assert.strictEqual(html.indexOf('href="https://beard.lucksrei.com"') > -1, slug === "beard", slug + " app url only on its own page");
   assert.strictEqual(html.indexOf('href="https://tech.lucksrei.com"') > -1, slug === "tech", slug + " tech app url only on its own page");
