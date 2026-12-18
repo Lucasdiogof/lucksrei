@@ -25,12 +25,27 @@
   "fanhubclubs": {
     "dir": "fan-hub-clubs",
     "slots": {
-      "vilanova-home": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [738,1640], "en": [738,1640], "es": [738,1640] } },
-      "vilanova-arena": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [738,1640], "en": [738,1640], "es": [738,1640] } },
-      "bragantino-home": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [738,1640], "en": [738,1640], "es": [738,1640] } },
-      "bragantino-arena": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [738,1640], "en": [738,1640], "es": [738,1640] } },
-      "novorizontino-home": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [738,1640], "en": [738,1640], "es": [738,1640] } },
-      "novorizontino-arena": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [738,1640], "en": [738,1640], "es": [738,1640] } }
+      "vilanova-home": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [336,747], "en": [336,747], "es": [336,747] } },
+      "vilanova-arena": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [336,747], "en": [336,747], "es": [336,747] } },
+      "bragantino-home": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [336,747], "en": [336,747], "es": [336,747] } },
+      "bragantino-arena": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [336,747], "en": [336,747], "es": [336,747] } },
+      "novorizontino-home": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [336,747], "en": [336,747], "es": [336,747] } },
+      "novorizontino-arena": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [336,747], "en": [336,747], "es": [336,747] } },
+      "vilanova-ranking": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [336,747], "en": [336,747], "es": [336,747] } },
+      "vilanova-squad": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [336,747], "en": [336,747], "es": [336,747] } },
+      "vilanova-competitions": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [336,747], "en": [336,747], "es": [336,747] } },
+      "vilanova-passport": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [336,747], "en": [336,747], "es": [336,747] } },
+      "vilanova-matches": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [336,747], "en": [336,747], "es": [336,747] } },
+      "bragantino-ranking": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [336,747], "en": [336,747], "es": [336,747] } },
+      "bragantino-squad": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [336,747], "en": [336,747], "es": [336,747] } },
+      "bragantino-competitions": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [336,747], "en": [336,747], "es": [336,747] } },
+      "bragantino-passport": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [336,747], "en": [336,747], "es": [336,747] } },
+      "bragantino-matches": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [336,747], "en": [336,747], "es": [336,747] } },
+      "novorizontino-ranking": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [336,747], "en": [336,747], "es": [336,747] } },
+      "novorizontino-squad": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [336,747], "en": [336,747], "es": [336,747] } },
+      "novorizontino-competitions": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [336,747], "en": [336,747], "es": [336,747] } },
+      "novorizontino-passport": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [336,747], "en": [336,747], "es": [336,747] } },
+      "novorizontino-matches": { "locales": ["pt-BR","en","es"], "dims": { "pt-BR": [336,747], "en": [336,747], "es": [336,747] } }
     },
     "blocks": {}
   },

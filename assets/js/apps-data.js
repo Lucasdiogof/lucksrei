@@ -51,7 +51,7 @@
     apps: [
       /* ---- meus produtos ---- */
       { id: 'fan-hub', name: 'Fan Hub', subtitle: { en: 'White-label fan platform for football clubs', 'pt-BR': 'Plataforma white label de torcedor para clubes', es: 'Plataforma white label de hinchas para clubes' }, group: 'own', sector: 'sports',
-        logo: '/assets/img/apps/fan-hub.webp', platforms: ['android', 'ios', 'web'], androidUrl: null, iosUrl: null, webUrl: 'https://goias.lucksrei.com',
+        logo: '/assets/img/apps/fan-hub.webp', platforms: [], androidUrl: null, iosUrl: null, webUrl: null,
         downloads: null, rating: null, reviewCount: null, technologies: ['Flutter', 'Supabase', 'Cloudflare Workers', 'TypeScript', 'Firebase'], caseUrl: '/projects/fan-hub/' },
       { id: 'match-queue', name: 'Match Queue', subtitle: { en: 'Matchmaking for competitive teams', 'pt-BR': 'Matchmaking para times competitivos', es: 'Matchmaking para equipos competitivos' }, group: 'own', sector: 'games',
         logo: '/assets/img/apps/match-queue.webp', platforms: ['android', 'ios', 'web'], androidUrl: 'https://play.google.com/store/apps/details?id=com.lucasdiogof.fifaqueue', iosUrl: 'https://apps.apple.com/br/app/match-queue/id6810790338', webUrl: 'https://matchqueue.lucksrei.com',
