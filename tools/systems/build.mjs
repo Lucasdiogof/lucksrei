@@ -301,7 +301,7 @@ ${footer(productNav)}
 ` + foot("");
 }
 
-const WA_PROF = "https://wa.me/5562982795032?text=" + encodeURIComponent("Olá! Sou professor(a) e quero ser parceiro(a) do AprovAura.");
+const WA_PROF = "https://wa.me/556293284874?text=" + encodeURIComponent("Olá! Sou professor(a) e quero ser parceiro(a) do AprovAura.");
 const MAIL_PROF = `mailto:${SUPPORT_EMAIL}?subject=${encodeURIComponent("Parceria de professor - AprovAura")}&body=${encodeURIComponent("Olá! Sou professor(a) e quero ser parceiro(a) do AprovAura.\n\nNome:\nMatéria / curso:\nQuantos alunos você atende:\nCidade:")}`;
 
 function professoresPage() {
