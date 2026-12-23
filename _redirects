@@ -7,3 +7,7 @@
 /account-deletion/beard  /projects/beard/account-deletion/  301
 /data-deletion/beard  /projects/beard/data-deletion/  301
 /licensing/beard  /projects/beard/licensing/  301
+
+# lucksrei.com/aprovaura mostra a pagina do AprovAura (o link curto de download fica em /go/aprovaura/).
+/aprovaura  /aprovaura/  301
+/aprovaura/  /projects/aura/  200

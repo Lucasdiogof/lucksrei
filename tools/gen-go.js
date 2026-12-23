@@ -1,4 +1,4 @@
-// Gera go/<id>/index.html (e aprovaura/index.html) a partir de assets/js/apps-data.js. Uso: node tools/gen-go.js
+// Gera go/<id>/index.html a partir de assets/js/apps-data.js. Uso: node tools/gen-go.js
 const fs = require('fs'), path = require('path'), vm = require('vm');
 const root = path.join(__dirname, '..');
 const win = {}; vm.runInNewContext(fs.readFileSync(path.join(root, 'assets/js/apps-data.js'), 'utf8'), { window: win });
@@ -25,7 +25,7 @@ ${a.androidUrl ? `  <a class="btn" data-os="android" href="${esc(a.androidUrl)}"
 const apps = win.LUCKSREI_APPS.apps.filter((a) => a.group === 'own' || a.group === 'systems');
 for (const a of apps) {
   if (!(a.androidUrl || a.iosUrl || a.webUrl)) continue;
-  for (const dir of a.id === 'aprovaura' ? ['go/aprovaura', 'aprovaura'] : ['go/' + a.id]) {
+  for (const dir of ['go/' + a.id]) {
     fs.mkdirSync(path.join(root, dir), { recursive: true });
     fs.writeFileSync(path.join(root, dir, 'index.html'), page(a));
   }
